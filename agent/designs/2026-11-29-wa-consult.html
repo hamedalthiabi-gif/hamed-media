@@ -3,30 +3,51 @@
 @font-face{font-family:Ar;src:url(../brand/plex-400.ttf);font-weight:400}
 @font-face{font-family:La;src:url(../brand/plex-latin-400.ttf)}
 *{margin:0;box-sizing:border-box}html,body{width:1080px;height:1350px;overflow:hidden}
-body{font-family:Ar,La;background:#f4efe8;color:#002544;position:relative}
-.q{position:absolute;left:-60px;top:40px;font-size:1250px;font-weight:600;line-height:1;color:#002544;opacity:.96}
-.qd{position:absolute;left:166px;top:880px;width:232px;height:232px;border-radius:50%;background:#BB6841;box-shadow:0 0 0 22px #BB684129}
-.logo{position:absolute;top:60px;right:80px;width:190px}
-.tag{position:absolute;top:66px;left:80px;font-size:23px;font-weight:600;color:#f4efe8;background:#BB6841;border-radius:999px;padding:8px 24px;z-index:2}
-.t{position:absolute;right:80px;top:250px;width:470px;font-size:76px;font-weight:600;line-height:1.18}
-.t em{font-style:normal;color:#BB6841;display:block}
-.b{position:absolute;right:80px;width:420px;padding:22px 28px;border-radius:30px 30px 30px 6px;font-size:30px;font-weight:600;box-shadow:0 22px 40px -28px #002544aa}
-.b1{top:640px;background:#fff;color:#002544}
-.b2{top:760px;right:150px;background:#002544;color:#fff;border-radius:30px 30px 6px 30px}
-.b small{display:block;font-size:20px;font-weight:400;color:#8a7f73;margin-bottom:4px}
-.b2 small{color:#e9b394}
-.meta{position:absolute;right:80px;top:930px;font-size:28px;color:#4d5d6c;line-height:1.5;width:430px}
-.meta b{color:#002544}
-.wa{position:absolute;right:80px;bottom:70px;text-align:right}
-.wa span{display:block;font-size:24px;font-weight:600;color:#BB6841}
-.wa b{font-family:La;font-weight:400;font-size:40px;direction:ltr;display:inline-block}
+body{font-family:Ar,La;background:#001a31;color:#fff;position:relative}
+.photo{position:absolute;inset:0;background:url(n-consult.webp) center/cover;filter:grayscale(1) contrast(1.1);opacity:.16}
+.tint{position:absolute;inset:0;background:radial-gradient(75% 60% at 90% 80%,#BB6841dd 0%,#BB684100 70%),linear-gradient(180deg,#001a31f0 0%,#002544d9 45%,#00254499 100%)}
+.arc{position:absolute;border-radius:50%;border:2px solid #BB684166}
+.a1{width:1100px;height:1100px;left:-560px;top:560px}
+.a2{width:800px;height:800px;left:-410px;top:710px;border-color:#BB684133}
+.logo{position:absolute;top:58px;right:76px;width:190px;z-index:3}
+.tag{position:absolute;top:66px;left:76px;z-index:3;font-size:23px;font-weight:600;background:#BB6841;color:#fff;border-radius:999px;padding:8px 24px}
+.h{position:absolute;right:76px;left:76px;top:170px;z-index:3;font-size:84px;font-weight:600;line-height:1.12;letter-spacing:-.5px}
+.h em{font-style:normal;color:#BB6841}
+.phone{position:absolute;left:96px;top:470px;width:480px;height:640px;border-radius:58px;background:#0b2238;border:10px solid #13314f;box-shadow:0 60px 90px -30px #000c,0 0 0 2px #ffffff14 inset;transform:rotate(-6deg);overflow:hidden;z-index:2}
+.bar{height:110px;background:#002544;display:flex;align-items:center;gap:16px;padding:30px 26px 0}
+.av{width:58px;height:58px;border-radius:50%;background:#f6f3ef;display:flex;align-items:center;justify-content:center}
+.av img{width:46px}
+.bar b{font-size:24px}.bar small{display:block;font-size:17px;color:#9fb3c6;font-weight:400}
+.chat{padding:34px 22px;display:flex;flex-direction:column;gap:22px;background:repeating-linear-gradient(45deg,#0d2740 0 14px,#0b2238 14px 28px);height:100%}
+.m{max-width:86%;padding:18px 22px;border-radius:22px;font-size:28px;font-weight:600;line-height:1.35}
+.in{align-self:flex-start;background:#f6f3ef;color:#002544;border-top-left-radius:6px}
+.out{align-self:flex-end;background:#BB6841;color:#fff;border-top-right-radius:6px}
+.typing{align-self:flex-start;background:#f6f3ef;border-radius:22px;padding:18px 22px;display:flex;gap:8px}
+.typing i{width:12px;height:12px;border-radius:50%;background:#002544;opacity:.5}
+.side{position:absolute;right:76px;top:640px;width:380px;z-index:3}
+.side .k{font-size:34px;font-weight:600;line-height:1.35}
+.side .k em{font-style:normal;color:#BB6841}
+.chips{margin-top:26px;display:flex;flex-direction:column;gap:14px;align-items:flex-start}
+.chips span{border:1.5px solid #ffffff55;border-radius:999px;padding:9px 26px;font-size:24px;font-weight:600;background:#ffffff0d}
+.cta{position:absolute;right:76px;left:76px;bottom:70px;z-index:3;background:#f6f3ef;border-radius:28px;padding:24px 34px;display:flex;align-items:center;justify-content:space-between;box-shadow:0 30px 60px -30px #000a}
+.cta span{font-size:30px;font-weight:600;color:#002544}
+.cta b{font-family:La;font-weight:400;font-size:40px;direction:ltr;color:#BB6841}
 </style></head><body>
-<div class="q">؟</div><div class="qd"></div>
-<img class="logo" src="../../hamed-site/logo_navy.png">
+<div class="photo"></div><div class="tint"></div>
+<div class="arc a1"></div><div class="arc a2"></div>
+<img class="logo" src="../../hamed-site/logo_white.png">
 <div class="tag">الجلسات الاستشارية</div>
-<div class="t">لكل منظمة سؤال<em>لم تجد له جوابًا بعد</em></div>
-<div class="b b1"><small>قد يكون في</small>التسويق</div>
-<div class="b b2"><small>وقد يكون في</small>الاستدامة المالية</div>
-<div class="meta"><b>نبدأ من واقع منظمتك</b><br>حضوريًا أو عن بُعد</div>
-<div class="wa"><span>سؤالك يبدأ من هنا</span><b>+966 55 407 0212</b></div>
+<div class="h">لكل منظمة سؤال<br><em>لم تجد له جوابًا بعد</em></div>
+<div class="phone">
+ <div class="bar"><div class="av"><img src="../../hamed-site/logo_navy.png"></div><div><b>الجلسات الاستشارية</b><small>حضوريًا أو عن بُعد</small></div></div>
+ <div class="chat">
+  <div class="m out">قد يكون في التسويق</div>
+  <div class="m out">وقد يكون في الاستدامة المالية</div>
+  <div class="m in">نبدأ من واقع منظمتك، ونناقش تحدياتها كما هي</div>
+  <div class="typing"><i></i><i></i><i></i></div>
+ </div>
+</div>
+<div class="side"><div class="k">جلسة استشارية<br>في <em>التسويق</em><br><em>والاستدامة المالية</em></div>
+<div class="chips"><span>حضوريًا</span><span>عن بُعد</span></div></div>
+<div class="cta"><span>سؤالك يبدأ من هنا</span><b>+966 55 407 0212</b></div>
 </body></html>
