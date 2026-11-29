@@ -1,5 +1,51 @@
 [
  {
+  "id": "6b0bced9c2c05b6cf4d6f5e2",
+  "allowedActions": [
+   "viewPost",
+   "sharePostLink",
+   "copyPostLink",
+   "updatePostTags",
+   "addPostNote",
+   "duplicatePost",
+   "updateShopGridLink"
+  ],
+  "channelId": "6a4bdb7040483446287754cf",
+  "channelService": "linkedin",
+  "contentItemId": null,
+  "dueAt": "2026-11-29T10:00:00.000Z",
+  "externalLink": "https://www.linkedin.com/feed/update/urn:li:share:7532745287099154434",
+  "ideaId": null,
+  "isCustomScheduled": true,
+  "metricsUpdatedAt": "2026-11-29T07:06:01.416Z",
+  "notificationStatus": null,
+  "schedulingType": "automatic",
+  "sentAt": "2026-11-29T10:00:28.658Z",
+  "sharedNow": false,
+  "shareMode": "customScheduled",
+  "status": "sent",
+  "text": "أي مصادر دخل تناسب طبيعة منظمتك؟\n\nفي دراستنا المحكّمة مع @omaralkhairi على 370 منظمة غير ربحية في 13 منطقة بالمملكة، جاءت «محدودية تنوع مصادر التمويل» في مقدمة التحديات بنسبة 86%، و92% من المنظمات تؤكد أهمية الجمع بين الأدوات التقليدية والمبتكرة.\n\nوترصد الدراسة خمس أدوات تمويل مبتكرة تتجه إليها المنظمات وتوصي بها:\n١. التمويل الجماعي عبر المنصات الرقمية\n٢. الصكوك الوقفية\n٣. التمويل القائم على النتائج\n٤. الشراكات الاستثمارية مع القطاع الخاص\n٥. المتاجر الإلكترونية\n\nو82% من المنظمات ترى أن الأدوات المبتكرة تعزز الاستقلال المالي وتقلل الاعتماد على التبرعات الموسمية؛ فالتوجه نحو الابتكار واضح، لكن التطبيق ما زال محدودًا.\n\nوفي دراستنا «تطوير أدوات تمويل مبتكرة لتعزيز الاستدامة المالية للمنظمات غير الربحية» توصية بإنشاء وحدة للتمويل المبتكر داخل كل منظمة، تتولى تصميم هذه الأدوات وتجربتها.\nhttps://hamedalthiabi.com/?utm_source=linkedin&utm_medium=social&utm_campaign=site-content#pubs\n\nإن كنت مهتمًا بالقطاع غير الربحي، فقناتنا على واتساب تعرض كل ما يخصه: https://whatsapp.com/channel/0029VaDG6R49Gv7Okjpy860R\n\n#الاستدامة_المالية #تنمية_الموارد #القطاع_غير_الربحي",
+  "via": "buffer",
+  "createdAt": "2026-11-29T07:06:01.232Z",
+  "updatedAt": "2026-11-29T07:06:01.424Z",
+  "metrics": [
+   {
+    "description": "How many people reacted to your post. Includes Like, Celebrate, Support, and more.",
+    "name": "Reactions",
+    "type": "reactions",
+    "unit": "count",
+    "value": 0
+   },
+   {
+    "description": "The number of comments your post received (including nested replies). Shows when your post is starting conversations, not just getting seen.",
+    "name": "Comments",
+    "type": "comments",
+    "unit": "count",
+    "value": 0
+   }
+  ]
+ },
+ {
   "id": "6b065c3b9cddd8483aa7a18b",
   "allowedActions": [
    "viewPost",
@@ -1774,72 +1820,6 @@
     "type": "reach",
     "unit": "count",
     "value": 777
-   }
-  ]
- },
- {
-  "id": "6ad66b42a07c63635f985ee1",
-  "allowedActions": [
-   "viewPost",
-   "sharePostLink",
-   "copyPostLink",
-   "updatePostTags",
-   "addPostNote",
-   "updateShopGridLink"
-  ],
-  "channelId": "6a4bdb7040483446287754cf",
-  "channelService": "linkedin",
-  "contentItemId": null,
-  "dueAt": "2026-10-15T06:37:21.264Z",
-  "externalLink": "https://www.linkedin.com/feed/update/urn:li:share:7516093595238617088",
-  "ideaId": null,
-  "isCustomScheduled": true,
-  "metricsUpdatedAt": "2026-11-28T20:41:20.906Z",
-  "notificationStatus": null,
-  "schedulingType": "automatic",
-  "sentAt": "2026-10-15T06:37:21.264Z",
-  "sharedNow": false,
-  "shareMode": "customScheduled",
-  "status": "sent",
-  "text": "I’m delighted to announce the signing of an agreement to publish my second book, Institutional Funding, sponsored by the Mother of Badr Al Rajhi Charitable Foundation.\n\nThis project brings together a knowledge resource, training packages, and complementary products to help nonprofit leaders and fundraising professionals turn knowledge into practice and strengthen their organizations’ financial sustainability.\n\nMy sincere thanks to the Foundation for supporting this project and investing in knowledge that serves the nonprofit sector.\n\nI look forward to sharing more as the project takes shape.\n\nيسعدني أن أشارككم خبر توقيع اتفاقية إصدار كتابي الثاني «التمويل المؤسسي»، برعاية مؤسسة والدة بدر الراجحي الأهلية.\n\nمشروع معرفي وتطبيقي متكامل يجمع بين كتاب وحقائب تدريبية ومنتجات مساندة؛ لمساعدة قيادات المنظمات غير الربحية والعاملين في تنمية الموارد المالية على تحويل المعرفة إلى ممارسات تعزّز الاستدامة المالية لمنظماتهم.\n\nخالص الشكر للمؤسسة على رعايتها وثقتها، وإيمانها بأهمية الاستثمار في المعرفة لخدمة القطاع غير الربحي.\n\nأتطلع إلى مشاركتكم مراحل هذا المشروع ومخرجاته خلال الفترة المقبلة.\n\n{hashtag|#|التمويل_المؤسسي} {hashtag|#|الاستدامة_المالية} {hashtag|#|القطاع_غير_الربحي}\n#Nonprofit #FinancialSustainability",
-  "via": "network",
-  "createdAt": "2026-10-14T11:12:35.484Z",
-  "updatedAt": "2026-11-28T20:41:20.906Z",
-  "metrics": [
-   {
-    "description": "How many people reacted to your post. Includes Like, Celebrate, Support, and more.",
-    "name": "Reactions",
-    "type": "reactions",
-    "unit": "count",
-    "value": 74
-   },
-   {
-    "description": "The number of comments your post received (including nested replies). Shows when your post is starting conversations, not just getting seen.",
-    "name": "Comments",
-    "type": "comments",
-    "unit": "count",
-    "value": 12
-   },
-   {
-    "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
-    "name": "Eng. Rate",
-    "type": "engagementRate",
-    "unit": "percentage",
-    "value": 2.74
-   },
-   {
-    "description": "How many times your post was shown on screen. This can include multiple views by the same person. Useful for spotting how often your content gets surfaced.",
-    "name": "Impressions",
-    "type": "impressions",
-    "unit": "count",
-    "value": 3137
-   },
-   {
-    "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
-    "name": "Reach",
-    "type": "reach",
-    "unit": "count",
-    "value": 1968
    }
   ]
  },

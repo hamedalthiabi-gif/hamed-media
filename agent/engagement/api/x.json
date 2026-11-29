@@ -1,5 +1,79 @@
 [
  {
+  "id": "6b0bcf1b5e276ead9f0a5a42",
+  "allowedActions": [
+   "viewPost",
+   "sharePostLink",
+   "copyPostLink",
+   "updatePostTags",
+   "addPostNote",
+   "duplicatePost",
+   "updateShopGridLink"
+  ],
+  "channelId": "6a4bdb9c4048344628775568",
+  "channelService": "twitter",
+  "contentItemId": null,
+  "dueAt": "2026-11-29T09:30:00.000Z",
+  "externalLink": "https://x.com/381671037/status/2126971962039623709",
+  "ideaId": null,
+  "isCustomScheduled": true,
+  "metricsUpdatedAt": "2026-11-29T09:30:20.355Z",
+  "notificationStatus": null,
+  "schedulingType": "automatic",
+  "sentAt": "2026-11-29T09:30:07.969Z",
+  "sharedNow": false,
+  "shareMode": "customScheduled",
+  "status": "sent",
+  "text": "«تنوع الإيرادات» محور في مقياسنا المجاني لجاهزية جمعيتك للاستدامة المالية، وأسئلته:\nهل يتجاوز أكبر مصدر تمويل ٤٠٪ من إيراداتكم؟\nهل لديكم مصدر دخل ذاتي (وقف، استثمار، خدمات بمقابل)؟\nهل لديكم برنامج للتبرع الدوري أو الاستقطاع الشهري؟\nhttps://hamedalthiabi.com/?utm_source=x&utm_medium=social&utm_campaign=site-content#store\n#الاستدامة_المالية",
+  "via": "buffer",
+  "createdAt": "2026-11-29T07:07:07.088Z",
+  "updatedAt": "2026-11-29T09:30:20.355Z",
+  "metrics": [
+   {
+    "description": "Also called Likes on X. This shows how many people reacted to your post.",
+    "name": "Reactions",
+    "type": "reactions",
+    "unit": "count",
+    "value": 0
+   },
+   {
+    "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+    "name": "Comments",
+    "type": "comments",
+    "unit": "count",
+    "value": 0
+   },
+   {
+    "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+    "name": "Eng. Rate",
+    "type": "engagementRate",
+    "unit": "percentage",
+    "value": 0
+   },
+   {
+    "description": "Also called Retweets on X. This shows how many times your post was reposted by others. A sign your content is reaching beyond your immediate audience.",
+    "name": "Reposts",
+    "type": "reposts",
+    "unit": "count",
+    "value": 0
+   },
+   {
+    "description": "How many times your post was shown on screen. This can include multiple views by the same person. Useful for spotting how often your content gets surfaced.",
+    "name": "Impressions",
+    "type": "impressions",
+    "unit": "count",
+    "value": 0
+   },
+   {
+    "description": "How many times people clicked on your post or link. Shows when your content drives action beyond the channel it's on.",
+    "name": "Clicks",
+    "type": "clicks",
+    "unit": "count",
+    "value": 0
+   }
+  ]
+ },
+ {
   "id": "6b065c3c5d949f6c2a6f0147",
   "allowedActions": [
    "viewPost",
@@ -17,7 +91,7 @@
   "externalLink": "https://x.com/381671037/status/2125522476096434208",
   "ideaId": null,
   "isCustomScheduled": true,
-  "metricsUpdatedAt": "2026-11-28T10:10:41.854Z",
+  "metricsUpdatedAt": "2026-11-29T09:10:52.455Z",
   "notificationStatus": null,
   "schedulingType": "automatic",
   "sentAt": "2026-11-25T09:30:23.636Z",
@@ -27,14 +101,14 @@
   "text": "ميزانية 2027: إنفاق أقل بنحو 3%، و18.9+ مليار ريال لمشاريع «سخاء» غير الربحية في 2026، ومستهدف مليوني متطوع.\nوالمنظمات التي تبني استدامتها الآن ستقود المرحلة القادمة.\nإن كنت مهتمًا بالقطاع غير الربحي، فقناتنا على واتساب تعرض كل ما يخصه: https://whatsapp.com/channel/0029VaDG6R49Gv7Okjpy860R\n#ميزانية_2027 #القطاع_غير_الربحي ",
   "via": "buffer",
   "createdAt": "2026-11-25T03:55:40.059Z",
-  "updatedAt": "2026-11-28T10:10:41.854Z",
+  "updatedAt": "2026-11-29T09:10:52.455Z",
   "metrics": [
    {
     "description": "Also called Likes on X. This shows how many people reacted to your post.",
     "name": "Reactions",
     "type": "reactions",
     "unit": "count",
-    "value": 29
+    "value": 30
    },
    {
     "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
@@ -48,7 +122,7 @@
     "name": "Eng. Rate",
     "type": "engagementRate",
     "unit": "percentage",
-    "value": 13.09
+    "value": 13.11
    },
    {
     "description": "Also called Retweets on X. This shows how many times your post was reposted by others. A sign your content is reaching beyond your immediate audience.",
@@ -62,7 +136,7 @@
     "name": "Impressions",
     "type": "impressions",
     "unit": "count",
-    "value": 4179
+    "value": 4203
    },
    {
     "description": "How many times people clicked on your post or link. Shows when your content drives action beyond the channel it's on.",
@@ -91,7 +165,7 @@
   "externalLink": "https://x.com/381671037/status/2125114720835228111",
   "ideaId": null,
   "isCustomScheduled": true,
-  "metricsUpdatedAt": "2026-11-28T10:10:41.854Z",
+  "metricsUpdatedAt": "2026-11-29T09:10:52.455Z",
   "notificationStatus": null,
   "schedulingType": "automatic",
   "sentAt": "2026-11-24T06:30:07.180Z",
@@ -101,7 +175,7 @@
   "text": "قرار أول تبرع يحسمه أمران: موثوقية الجهة، وسهولة التنفيذ.\nومع ذلك فهو المرحلة الثالثة فقط من سبع في نموذجنا «رحلة المتبرع»، والأربع التي بعده هي التي تبني الاستدامة.\nhttps://hamedalthiabi.com/pubs/pub11.pdf?utm_source=x&utm_medium=social&utm_campaign=site-content\n#رحلة_المتبرع #القطاع_غير_الربحي",
   "via": "buffer",
   "createdAt": "2026-11-24T03:33:41.860Z",
-  "updatedAt": "2026-11-28T10:10:41.854Z",
+  "updatedAt": "2026-11-29T09:10:52.455Z",
   "metrics": [
    {
     "description": "Also called Likes on X. This shows how many people reacted to your post.",
@@ -122,7 +196,7 @@
     "name": "Eng. Rate",
     "type": "engagementRate",
     "unit": "percentage",
-    "value": 6.89
+    "value": 6.91
    },
    {
     "description": "Also called Retweets on X. This shows how many times your post was reposted by others. A sign your content is reaching beyond your immediate audience.",
@@ -136,7 +210,7 @@
     "name": "Impressions",
     "type": "impressions",
     "unit": "count",
-    "value": 900
+    "value": 912
    },
    {
     "description": "How many times people clicked on your post or link. Shows when your content drives action beyond the channel it's on.",
@@ -165,7 +239,7 @@
   "externalLink": "https://x.com/381671037/status/2124752354159313361",
   "ideaId": null,
   "isCustomScheduled": true,
-  "metricsUpdatedAt": "2026-11-28T10:10:41.854Z",
+  "metricsUpdatedAt": "2026-11-29T09:10:52.455Z",
   "notificationStatus": null,
   "schedulingType": "automatic",
   "sentAt": "2026-11-23T06:30:12.189Z",
@@ -175,7 +249,7 @@
   "text": "طلب التبرع الذي يخبر المتبرع بما يحققه تبرعه نصف الطريق؛ أكمله بطلب غامر يخاطبه بـ«أنت» عن مستفيد واحد، ثم بطلب مباشر.\nوالتفصيل في دليلنا «الدخول إلى قلب القصة»، ولأسئلتك «اسأل حامد»:\nhttps://hamedalthiabi.com/?utm_source=x&utm_medium=social&utm_campaign=site-content\nوقناتنا على واتساب تعرض كل ما يخص القطاع:\nhttps://whatsapp.com/channel/0029VaDG6R49Gv7Okjpy860R",
   "via": "buffer",
   "createdAt": "2026-11-23T05:21:39.409Z",
-  "updatedAt": "2026-11-28T10:10:41.854Z",
+  "updatedAt": "2026-11-29T09:10:52.455Z",
   "metrics": [
    {
     "description": "Also called Likes on X. This shows how many people reacted to your post.",
@@ -196,7 +270,7 @@
     "name": "Eng. Rate",
     "type": "engagementRate",
     "unit": "percentage",
-    "value": 11.14
+    "value": 11.05
    },
    {
     "description": "Also called Retweets on X. This shows how many times your post was reposted by others. A sign your content is reaching beyond your immediate audience.",
@@ -210,7 +284,7 @@
     "name": "Impressions",
     "type": "impressions",
     "unit": "count",
-    "value": 1364
+    "value": 1375
    },
    {
     "description": "How many times people clicked on your post or link. Shows when your content drives action beyond the channel it's on.",
@@ -239,7 +313,7 @@
   "externalLink": "https://x.com/381671037/status/2124389998753399026",
   "ideaId": null,
   "isCustomScheduled": true,
-  "metricsUpdatedAt": "2026-11-28T10:10:41.854Z",
+  "metricsUpdatedAt": "2026-11-29T09:10:52.455Z",
   "notificationStatus": null,
   "schedulingType": "automatic",
   "sentAt": "2026-11-22T06:30:19.960Z",
@@ -249,7 +323,7 @@
   "text": "خمسة أخطاء تُفقدك المتبرع الشهري:\nإيصال بارد بدل الشكر، وبطاقة تنتهي صلاحيتها، ونداءات تُثقله، وتخمين دوافعه بدل سؤاله، وصمت طوال العام.\nوتفاديها في دليلنا «الدعم المستدام»:\nhttps://hamedalthiabi.com/pubs/pub15.pdf?utm_source=x&utm_medium=social&utm_campaign=site-content\n#التبرع_الشهري #الاستدامة_المالية",
   "via": "buffer",
   "createdAt": "2026-11-22T04:46:04.729Z",
-  "updatedAt": "2026-11-28T10:10:41.854Z",
+  "updatedAt": "2026-11-29T09:10:52.455Z",
   "metrics": [
    {
     "description": "Also called Likes on X. This shows how many people reacted to your post.",
@@ -270,7 +344,7 @@
     "name": "Eng. Rate",
     "type": "engagementRate",
     "unit": "percentage",
-    "value": 5.79
+    "value": 5.75
    },
    {
     "description": "Also called Retweets on X. This shows how many times your post was reposted by others. A sign your content is reaching beyond your immediate audience.",
@@ -284,7 +358,7 @@
     "name": "Impressions",
     "type": "impressions",
     "unit": "count",
-    "value": 1399
+    "value": 1408
    },
    {
     "description": "How many times people clicked on your post or link. Shows when your content drives action beyond the channel it's on.",
@@ -312,7 +386,7 @@
   "externalLink": "https://x.com/381671037/status/2123751040948310325",
   "ideaId": null,
   "isCustomScheduled": true,
-  "metricsUpdatedAt": "2026-11-28T10:10:41.854Z",
+  "metricsUpdatedAt": "2026-11-29T09:10:52.455Z",
   "notificationStatus": null,
   "schedulingType": "automatic",
   "sentAt": "2026-11-20T12:11:20.000Z",
@@ -322,7 +396,7 @@
   "text": "تفكّر جمعيتك بتأسيس وحدة للاستثمار الاجتماعي؟ ابدأ بتقييم جاهزيتها.\n\nبرنامج «رَكيز» يؤهّل جمعيتك لتأسيس الوحدة وحوكمتها وتشغيلها خلال ٦ أسابيع.\n\n📅 التدريب الحضوري ١–٣ ديسمبر ٢٠٢٦\n🎁 خصم ١٥٪ لأي منظمة بكود HM1\n\nسجّل جمعيتك 👇\nhttps://t.co/qwLg248jCx\nوليصلك كل ما يهم القطاع تابع",
   "via": "network",
   "createdAt": "2026-11-20T12:11:20.000Z",
-  "updatedAt": "2026-11-28T10:10:41.854Z",
+  "updatedAt": "2026-11-29T09:10:52.455Z",
   "metrics": [
    {
     "description": "Also called Likes on X. This shows how many people reacted to your post.",
@@ -343,7 +417,7 @@
     "name": "Eng. Rate",
     "type": "engagementRate",
     "unit": "percentage",
-    "value": 12.25
+    "value": 12.24
    },
    {
     "description": "Also called Retweets on X. This shows how many times your post was reposted by others. A sign your content is reaching beyond your immediate audience.",
@@ -357,7 +431,7 @@
     "name": "Impressions",
     "type": "impressions",
     "unit": "count",
-    "value": 5159
+    "value": 5163
    },
    {
     "description": "How many times people clicked on your post or link. Shows when your content drives action beyond the channel it's on.",
@@ -385,7 +459,7 @@
   "externalLink": "https://x.com/381671037/status/2123750906306945487",
   "ideaId": null,
   "isCustomScheduled": true,
-  "metricsUpdatedAt": "2026-11-28T10:10:41.854Z",
+  "metricsUpdatedAt": "2026-11-29T09:10:52.455Z",
   "notificationStatus": null,
   "schedulingType": "automatic",
   "sentAt": "2026-11-20T12:10:48.000Z",
@@ -395,7 +469,7 @@
   "text": "تفكّر جمعيتك بتأسيس وحدة للاستثمار الاجتماعي؟ ابدأ بتقييم جاهزيتها.\n\nبرنامج «رَكيز» يؤهّل جمعيتك لتأسيس الوحدة وحوكمتها وتشغيلها خلال ٦ أسابيع.\n\n📅 التدريب الحضوري ١–٣ ديسمبر ٢٠٢٦\n🎁 خصم ١٥٪ لأي منظمة بكود HM1\n\nسجّل جمعيتك 👇\nhttps://t.co/qwLg248jCx\nوليصلك كل ما يهم القطاع تابع",
   "via": "network",
   "createdAt": "2026-11-20T12:10:48.000Z",
-  "updatedAt": "2026-11-28T10:10:41.854Z",
+  "updatedAt": "2026-11-29T09:10:52.455Z",
   "metrics": [
    {
     "description": "Also called Likes on X. This shows how many people reacted to your post.",
@@ -459,7 +533,7 @@
   "externalLink": "https://x.com/381671037/status/2123665195071336624",
   "ideaId": null,
   "isCustomScheduled": true,
-  "metricsUpdatedAt": "2026-11-28T10:10:41.854Z",
+  "metricsUpdatedAt": "2026-11-29T09:10:52.455Z",
   "notificationStatus": null,
   "schedulingType": "automatic",
   "sentAt": "2026-11-20T06:30:13.280Z",
@@ -469,7 +543,7 @@
   "text": "برامج جمعيات الأطفال تمتد سنوات، فهل يمتد دخلها معها؟\nفي #اليوم_العالمي_للطفل: دخل أكثر انتظامًا، وتكلفة أقل، ووصول أوسع.\nثلاثة مسارات تقنية في بحثنا «فنتك التبرعات»، أولها التبرع الشهري الآلي:\nhttps://hamedalthiabi.com/publications/?utm_source=x&utm_medium=social&utm_campaign=site-content\n#الاستدامة_المالية #القطاع_غير_الربحي",
   "via": "buffer",
   "createdAt": "2026-11-20T05:18:13.940Z",
-  "updatedAt": "2026-11-28T10:10:41.854Z",
+  "updatedAt": "2026-11-29T09:10:52.455Z",
   "metrics": [
    {
     "description": "Also called Likes on X. This shows how many people reacted to your post.",
@@ -490,7 +564,7 @@
     "name": "Eng. Rate",
     "type": "engagementRate",
     "unit": "percentage",
-    "value": 4.26
+    "value": 4.25
    },
    {
     "description": "Also called Retweets on X. This shows how many times your post was reposted by others. A sign your content is reaching beyond your immediate audience.",
@@ -504,7 +578,7 @@
     "name": "Impressions",
     "type": "impressions",
     "unit": "count",
-    "value": 657
+    "value": 659
    },
    {
     "description": "How many times people clicked on your post or link. Shows when your content drives action beyond the channel it's on.",
@@ -533,7 +607,7 @@
   "externalLink": "https://x.com/381671037/status/2122940391209017590",
   "ideaId": null,
   "isCustomScheduled": true,
-  "metricsUpdatedAt": "2026-11-28T10:10:41.854Z",
+  "metricsUpdatedAt": "2026-11-29T09:10:52.455Z",
   "notificationStatus": null,
   "schedulingType": "automatic",
   "sentAt": "2026-11-18T06:30:06.579Z",
@@ -543,7 +617,7 @@
   "text": "في أقوى قصص جمع التبرعات، البطل ليس المنظمة، بل المتبرع.\nقبل نشر قصتك القادمة، احذف كل «نحن» و«منظمتنا» لا ضرورة لها، واجعل المتبرع صانع الفرق لا متفرجًا.\nهذه نقطة من عشر في دليلنا «اختبار نبض القصة»:\nhttps://hamedalthiabi.com/publications/?utm_source=x&utm_medium=social&utm_campaign=site-content\n#جمع_التبرعات #القطاع_غير_الربحي",
   "via": "buffer",
   "createdAt": "2026-11-18T04:14:51.250Z",
-  "updatedAt": "2026-11-28T10:10:41.854Z",
+  "updatedAt": "2026-11-29T09:10:52.455Z",
   "metrics": [
    {
     "description": "Also called Likes on X. This shows how many people reacted to your post.",
@@ -578,7 +652,7 @@
     "name": "Impressions",
     "type": "impressions",
     "unit": "count",
-    "value": 1460
+    "value": 1461
    },
    {
     "description": "How many times people clicked on your post or link. Shows when your content drives action beyond the channel it's on.",
@@ -607,7 +681,7 @@
   "externalLink": "https://x.com/381671037/status/2122578027221516356",
   "ideaId": null,
   "isCustomScheduled": true,
-  "metricsUpdatedAt": "2026-11-28T10:10:41.854Z",
+  "metricsUpdatedAt": "2026-11-29T09:10:52.456Z",
   "notificationStatus": null,
   "schedulingType": "automatic",
   "sentAt": "2026-11-17T06:30:12.200Z",
@@ -617,7 +691,7 @@
   "text": "قبل أن تخطط لعام منظمتك، قِس أين تقف اليوم.\n«مؤشر الصمود المالي» أداة مجانية في موقعنا: عشرة أسئلة، ودرجة من ١٠٠، وتقرير يصل إلى بريدك.\nجرّبه مع فريقك:\nhttps://hamedalthiabi.com/services/?utm_source=x&utm_medium=social&utm_campaign=site-content#readiness\n#الاستدامة_المالية #القطاع_غير_الربحي",
   "via": "buffer",
   "createdAt": "2026-11-16T15:47:28.179Z",
-  "updatedAt": "2026-11-28T10:10:41.854Z",
+  "updatedAt": "2026-11-29T09:10:52.456Z",
   "metrics": [
    {
     "description": "Also called Likes on X. This shows how many people reacted to your post.",
@@ -638,7 +712,7 @@
     "name": "Eng. Rate",
     "type": "engagementRate",
     "unit": "percentage",
-    "value": 6.35
+    "value": 6.34
    },
    {
     "description": "Also called Retweets on X. This shows how many times your post was reposted by others. A sign your content is reaching beyond your immediate audience.",
@@ -652,7 +726,7 @@
     "name": "Impressions",
     "type": "impressions",
     "unit": "count",
-    "value": 1749
+    "value": 1750
    },
    {
     "description": "How many times people clicked on your post or link. Shows when your content drives action beyond the channel it's on.",
@@ -680,7 +754,7 @@
   "externalLink": "https://x.com/381671037/status/2122317473399882204",
   "ideaId": null,
   "isCustomScheduled": true,
-  "metricsUpdatedAt": "2026-11-28T10:10:41.854Z",
+  "metricsUpdatedAt": "2026-11-29T09:10:52.456Z",
   "notificationStatus": null,
   "schedulingType": "automatic",
   "sentAt": "2026-11-16T13:14:51.000Z",
@@ -690,7 +764,7 @@
   "text": "كل ريال مرهون بمشروع، ولا دخل حرّ يغطي البنية المؤسسية.\nهكذا تنفّذ المنظمة بكفاءة لكنها لا تنمو.\n\nفي مقالنا: لماذا يجب أن يكون الدخل غير المقيّد أولوية استراتيجية، وما النسبة التي نوصي بها؟ ⬇️\n#الاستدامة_المالية #القطاع_غير_الربحي",
   "via": "network",
   "createdAt": "2026-11-16T13:14:51.000Z",
-  "updatedAt": "2026-11-28T10:10:41.854Z",
+  "updatedAt": "2026-11-29T09:10:52.456Z",
   "metrics": [
    {
     "description": "Also called Likes on X. This shows how many people reacted to your post.",
@@ -725,7 +799,7 @@
     "name": "Impressions",
     "type": "impressions",
     "unit": "count",
-    "value": 903
+    "value": 904
    },
    {
     "description": "How many times people clicked on your post or link. Shows when your content drives action beyond the channel it's on.",
@@ -753,7 +827,7 @@
   "externalLink": "https://x.com/381671037/status/2120873067635151167",
   "ideaId": null,
   "isCustomScheduled": true,
-  "metricsUpdatedAt": "2026-11-28T10:10:41.854Z",
+  "metricsUpdatedAt": "2026-11-29T09:10:52.456Z",
   "notificationStatus": null,
   "schedulingType": "automatic",
   "sentAt": "2026-11-12T13:35:17.000Z",
@@ -763,7 +837,7 @@
   "text": "يسعدني أن أكون ضيفًا في الجلسة الثانية من «قهوة الاستدامة»، بتنظيم من @motawiroon و@darb__sa في حوار حول «نموذج الاستدامة المالية» مع الزميلين د. محمد العنزي وأ. إبراهيم الوهيبي.\n\n🗓 السبت 14 نوفمبر | 12:00 ظهرًا\n\n📍 الرياض – مقهى ميدرا: https://t.co/to8twUqVzM\n\n🔴 البث المباشر:",
   "via": "network",
   "createdAt": "2026-11-12T13:35:17.000Z",
-  "updatedAt": "2026-11-28T10:10:41.854Z",
+  "updatedAt": "2026-11-29T09:10:52.456Z",
   "metrics": [
    {
     "description": "Also called Likes on X. This shows how many people reacted to your post.",
@@ -784,7 +858,7 @@
     "name": "Eng. Rate",
     "type": "engagementRate",
     "unit": "percentage",
-    "value": 8.17
+    "value": 8.16
    },
    {
     "description": "Also called Retweets on X. This shows how many times your post was reposted by others. A sign your content is reaching beyond your immediate audience.",
@@ -798,7 +872,7 @@
     "name": "Impressions",
     "type": "impressions",
     "unit": "count",
-    "value": 832
+    "value": 833
    },
    {
     "description": "How many times people clicked on your post or link. Shows when your content drives action beyond the channel it's on.",
@@ -826,7 +900,7 @@
   "externalLink": "https://x.com/381671037/status/2120775656749367474",
   "ideaId": null,
   "isCustomScheduled": true,
-  "metricsUpdatedAt": "2026-11-28T10:10:41.854Z",
+  "metricsUpdatedAt": "2026-11-29T09:10:52.456Z",
   "notificationStatus": null,
   "schedulingType": "automatic",
   "sentAt": "2026-11-12T07:08:13.000Z",
@@ -836,7 +910,7 @@
   "text": "القيم نفسها\n بتعبيرٍ جديد.\n\nهويتنا 🔸🔹\n#استدامة_العطاء\n#القطاع_غير_الربحي",
   "via": "network",
   "createdAt": "2026-11-12T07:08:13.000Z",
-  "updatedAt": "2026-11-28T10:10:41.854Z",
+  "updatedAt": "2026-11-29T09:10:52.456Z",
   "metrics": [
    {
     "description": "Also called Likes on X. This shows how many people reacted to your post.",
@@ -900,7 +974,7 @@
   "externalLink": "https://x.com/381671037/status/2120429098476482743",
   "ideaId": null,
   "isCustomScheduled": true,
-  "metricsUpdatedAt": "2026-11-28T10:10:41.854Z",
+  "metricsUpdatedAt": "2026-11-29T09:10:52.456Z",
   "notificationStatus": null,
   "schedulingType": "automatic",
   "sentAt": "2026-11-11T08:11:07.598Z",
@@ -910,7 +984,7 @@
   "text": "اليوم بحمد الله، 11/11، تنطلق هويتنا الجديدة 🔸🔹\n\nهويةٌ تعبّر عن قيمنا: الاستدامة، والأثر، والوضوح، والمعرفة العملية.\n\nومعها نُطلق مرجعًا للقطاع غير الربحي:\nموقعٌ إلكتروني يجمع إصداراتنا، ومحتوانا المعرفي، وأدلتنا، ودوراتنا في مكانٍ واحد، لكل من يعمل على استدامة منظمته.⬇️\n\nhttps://hamedalthiabi.com/\n\nعشرون عامًا ونحن في الميدان..\nواليوم صار للميدان عنوان.\n\n#استدامة_العطاء وأثرٌ يمتد\n\n#القطاع_غير_الربحي\n\n\n",
   "via": "buffer",
   "createdAt": "2026-11-11T02:19:03.518Z",
-  "updatedAt": "2026-11-28T10:10:41.854Z",
+  "updatedAt": "2026-11-29T09:10:52.456Z",
   "metrics": [
    {
     "description": "Also called Likes on X. This shows how many people reacted to your post.",
@@ -931,7 +1005,7 @@
     "name": "Eng. Rate",
     "type": "engagementRate",
     "unit": "percentage",
-    "value": 8.17
+    "value": 8.16
    },
    {
     "description": "Also called Retweets on X. This shows how many times your post was reposted by others. A sign your content is reaching beyond your immediate audience.",
@@ -945,7 +1019,7 @@
     "name": "Impressions",
     "type": "impressions",
     "unit": "count",
-    "value": 9540
+    "value": 9543
    },
    {
     "description": "How many times people clicked on your post or link. Shows when your content drives action beyond the channel it's on.",
@@ -973,7 +1047,7 @@
   "externalLink": "https://x.com/381671037/status/2120082651520614617",
   "ideaId": null,
   "isCustomScheduled": true,
-  "metricsUpdatedAt": "2026-11-28T10:10:41.854Z",
+  "metricsUpdatedAt": "2026-11-29T09:10:52.456Z",
   "notificationStatus": null,
   "schedulingType": "automatic",
   "sentAt": "2026-11-10T09:14:28.000Z",
@@ -983,7 +1057,7 @@
   "text": "11/11/2026 - 11:11am 🔶🔷\n#القطاع_غير_الربحي",
   "via": "network",
   "createdAt": "2026-11-10T09:14:28.000Z",
-  "updatedAt": "2026-11-28T10:10:41.854Z",
+  "updatedAt": "2026-11-29T09:10:52.456Z",
   "metrics": [
    {
     "description": "Also called Likes on X. This shows how many people reacted to your post.",
