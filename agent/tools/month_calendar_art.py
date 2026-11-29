@@ -11,6 +11,13 @@ WD = ['أحد', 'اثنين', 'ثلاثاء', 'أربعاء', 'خميس', 'جم�
 MONTH_NAME = lambda lbl: lbl.split()[0]
 
 
+def flake(x, y, s, col, op):
+    arm = 'M50 50 L50 6 M50 20 L40 11 M50 20 L60 11 M50 33 L42 26 M50 33 L58 26'
+    g = ''.join(f'<path d="{arm}" transform="rotate({k * 60} 50 50)"/>' for k in range(6))
+    return (f'<svg class="lf" style="left:{x}px;top:{y}px;width:{s}px;height:{s}px;opacity:{op}" viewBox="0 0 100 100">'
+            f'<g stroke="{col}" stroke-width="4" stroke-linecap="round" fill="none">{g}</g><circle cx="50" cy="50" r="5" fill="{col}"/></svg>')
+
+
 def grid(y, m, events, days):
     first = (calendar.weekday(y, m, 1) + 1) % 7  # الأحد = ٠
     n = calendar.monthrange(y, m)[1]
@@ -57,6 +64,11 @@ def html(d):
         L = [(250, 150, 54, 30, 0, 'maple', 0), (400, 230, 36, -50, 2, 'oak', 1.2),
              (-24, 1700, 96, 20, 1, 'maple', 0), (980, 1690, 60, 110, 3, 'oak', 0)]
         leaves = DEFS + ''.join(leaf(*l) for l in L)
+    elif d.get('touch') == 'winter':
+        # لمسة الشتاء: ندف ثلج خطّية هادئة بالأبيض فوق الكحلي وبالنحاسي على الخلفية الفاتحة
+        F = [(250, 120, 64, '#ffffff', .55), (410, 230, 34, '#ffffff', .4), (150, 290, 26, '#ffffff', .35), (470, 90, 22, '#ffffff', .3),
+             (20, 1690, 92, COP, .55), (120, 1630, 34, COP, .4), (975, 1680, 60, COP, .5), (930, 1620, 26, COP, .35)]
+        leaves = ''.join(flake(*f) for f in F)
     f = lambda w, fn: f"@font-face{{font-family:P;font-weight:{w};src:url(data:font/ttf;base64,{b64(os.path.join(KIT, fn))})}}"
     month = MONTH_NAME(d['month_label'])
     return f'''<!doctype html><html dir="rtl"><head><meta charset="utf-8"><style>
