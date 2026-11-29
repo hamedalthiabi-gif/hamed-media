@@ -2,53 +2,37 @@
 @font-face{font-family:Ar;src:url(../brand/plex-600.ttf);font-weight:600}
 @font-face{font-family:Ar;src:url(../brand/plex-400.ttf);font-weight:400}
 @font-face{font-family:La;src:url(../brand/plex-latin-400.ttf)}
-:root{--n:#002544;--n2:#0b3a63;--c:#BB6841;--ink:#1c2a38;--mut:#5d6b78;--bg:#f6f3ef}
 *{margin:0;box-sizing:border-box}html,body{width:1080px;height:1350px;overflow:hidden}
-body{font-family:Ar,La;background:var(--bg);position:relative;color:var(--ink)}
-.b1{position:absolute;width:900px;height:900px;right:-420px;top:-420px;border-radius:50%;background:radial-gradient(circle,#BB684122,#BB684100 70%)}
-.b2{position:absolute;width:800px;height:800px;left:-360px;bottom:-320px;border-radius:50%;background:radial-gradient(circle,#0025441c,#00254400 70%)}
-.top{position:absolute;top:0;left:0;right:0;height:12px;background:linear-gradient(90deg,var(--n),var(--n2))}
-.bot{position:absolute;bottom:0;left:0;right:0;height:26px;background:linear-gradient(90deg,var(--n),var(--n2))}
-.bot i{position:absolute;right:0;top:0;bottom:0;width:30%;background:var(--c)}
-.logo{position:absolute;top:56px;right:80px;width:210px}
-.tag{position:absolute;top:64px;left:80px;font-size:24px;font-weight:600;color:var(--c);border:2px solid var(--c);border-radius:999px;padding:7px 24px}
-.title{position:absolute;top:175px;right:80px;left:80px;font-weight:600;font-size:62px;color:var(--n);line-height:1.25}
-.title em{font-style:normal;color:var(--c)}
-.heads{display:none;position:absolute;top:372px;right:80px;left:80px;display:flex;justify-content:space-between;font-size:24px;font-weight:600;color:var(--mut)}
-.heads span:first-child{width:470px}.heads span:last-child{width:400px}
-.rows{position:absolute;top:420px;right:80px;left:80px;display:flex;flex-direction:column;gap:22px}
-.row{display:flex;align-items:center;height:104px;gap:24px}
-.nat{flex:1;height:100%;background:#fff;border:1.5px solid #0025441f;border-radius:24px;display:flex;align-items:center;gap:20px;padding:0 26px;font-size:28px;font-weight:600;color:var(--n);line-height:1.35;box-shadow:0 18px 34px -26px #00254488}
-.nat .ic{flex:none;width:64px;height:64px;border-radius:18px;background:#00254410;display:flex;align-items:center;justify-content:center}
-.nat .ic svg{width:34px;height:34px}
-.arr{flex:1;display:flex;align-items:center;justify-content:center}
-.arr svg{width:70px;height:24px}
-.tool{width:400px;height:100%;background:var(--n);border-radius:24px;display:flex;align-items:center;padding:0 30px;font-size:31px;font-weight:600;color:#fff;line-height:1.3;position:relative;overflow:hidden}
-.tool:after{content:"";position:absolute;left:0;top:0;bottom:0;width:10px;background:var(--c)}
-.slog{position:absolute;top:1222px;width:100%;text-align:center;font-size:28px;font-weight:600;color:var(--c)}
-.url{position:absolute;bottom:52px;width:100%;text-align:center;font-family:La,Ar;font-size:25px;color:var(--n);direction:ltr}
-.num{font-family:La;font-weight:400 !important;flex:none;width:104px;height:104px;border-radius:24px;background:var(--n);color:#fff;font-size:44px;font-weight:600;display:flex;align-items:center;justify-content:center;position:relative}
-.num:after{content:"";position:absolute;right:0;top:22px;bottom:22px;width:6px;border-radius:3px;background:var(--c)}
-.sub{position:absolute;top:350px;right:82px;left:80px;font-size:30px;color:var(--mut)}
-.stats{position:absolute;top:1062px;right:80px;left:80px;display:flex;gap:22px}
-.stats div{flex:1;background:#fff;border:1.5px solid #0025441f;border-radius:24px;padding:18px 26px;display:flex;align-items:center;gap:20px}
-.stats b{font-family:La;font-size:58px;font-weight:400;color:var(--c);direction:ltr}
-.stats span{font-size:24px;font-weight:600;color:var(--n);line-height:1.35}
+body{font-family:Ar,La;background:radial-gradient(120% 80% at 50% 62%,#0c3d68 0%,#002544 55%,#001a31 100%);color:#f6f3ef;position:relative}
+.grain{position:absolute;inset:0;background-image:radial-gradient(#ffffff0d 1px,transparent 1.2px);background-size:22px 22px}
+.glow{position:absolute;width:760px;height:760px;left:160px;top:420px;border-radius:50%;background:radial-gradient(circle,#BB684140,#BB684100 62%)}
+.logo{position:absolute;top:58px;right:80px;width:200px}
+.tag{position:absolute;top:66px;left:80px;font-size:23px;font-weight:600;color:#e9b394;border:1.5px solid #BB684199;border-radius:999px;padding:7px 22px}
+.title{position:absolute;top:165px;right:80px;left:80px;font-size:66px;font-weight:600;line-height:1.2}
+.title em{font-style:normal;color:#BB6841}
+svg.w{position:absolute;left:0;top:0}
+.center{position:absolute;left:390px;top:688px;width:300px;text-align:center}
+.center b{display:block;font-family:La;font-weight:400;font-size:104px;line-height:1;color:#fff;direction:ltr;letter-spacing:-2px}
+.center span{display:block;margin-top:10px;font-size:23px;font-weight:600;line-height:1.4;color:#f6f3efcc}
+.lb{position:absolute;font-size:27px;font-weight:600;line-height:1.35;color:#fff}
+.lb i{display:block;font-style:normal;font-family:La;font-size:20px;color:#e9b394;letter-spacing:2px;margin-bottom:2px}
+.foot{position:absolute;left:80px;right:80px;top:1135px;display:flex;align-items:center;gap:26px;padding-top:26px;border-top:1px solid #f6f3ef26}
+.foot b{font-family:La;font-weight:400;font-size:64px;color:#BB6841;direction:ltr}
+.foot span{font-size:25px;font-weight:600;line-height:1.4}
+.url{position:absolute;left:80px;bottom:40px;font-family:La;font-size:23px;color:#f6f3efaa;direction:ltr}
+.slog{position:absolute;right:80px;bottom:38px;font-size:24px;font-weight:600;color:#e9b394}
 </style></head><body>
-<div class="b1"></div><div class="b2"></div><div class="top"></div>
-<img class="logo" src="../../hamed-site/logo_navy.png">
+<div class="grain"></div><div class="glow"></div>
+<img class="logo" src="../../hamed-site/logo_white.png">
 <div class="tag">تنويع الدخل</div>
-<div class="title">أي مصادر دخل<br>تناسب <em>طبيعة منظمتك؟</em></div>
-<div class="sub">خمس أدوات تمويل مبتكرة تتجه إليها المنظمات</div>
-<div class="rows">
-<div class="row"><div class="num">1</div><div class="nat"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#002544" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><circle cx="17" cy="9.5" r="2.4"/><path d="M3 19c0-3.3 2.7-5.5 6-5.5s6 2.2 6 5.5M15 14.2c3 0 6 1.6 6 4.8"/></svg></div>التمويل الجماعي عبر المنصات الرقمية</div></div>
-<div class="row"><div class="num">2</div><div class="nat"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#002544" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V10l7-5 7 5v11"/><path d="M9.5 21v-6h5v6"/></svg></div>الصكوك الوقفية</div></div>
-<div class="row"><div class="num">3</div><div class="nat"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#002544" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V4M4 20h16"/><path d="M8 15l3.5-4 3 2.5L20 7"/></svg></div>التمويل القائم على النتائج</div></div>
-<div class="row"><div class="num">4</div><div class="nat"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#002544" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 12l3 3 5-5"/><path d="M2.5 11.5l4-4 3 1.5 2.5-2 2.5 2 3-1.5 4 4-9.5 8.5z"/></svg></div>الشراكات الاستثمارية مع القطاع الخاص</div></div>
-<div class="row"><div class="num">5</div><div class="nat"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#002544" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h16l-1.3 11.2a2 2 0 0 1-2 1.8H7.3a2 2 0 0 1-2-1.8z"/><path d="M8.5 8V6.5a3.5 3.5 0 0 1 7 0V8"/></svg></div>المتاجر الإلكترونية</div></div>
-</div>
-<div class="stats"><div><b>86%</b><span>محدودية تنوع مصادر<br>التمويل أبرز التحديات</span></div><div><b>82%</b><span>ترى الأدوات المبتكرة<br>تعزز الاستقلال المالي</span></div></div>
+<div class="title">أي مصادر دخل تناسب<br><em>طبيعة منظمتك؟</em></div>
+<svg class="w" width="1080" height="1350" viewBox="0 0 1080 1350">
+<circle cx="540" cy="800" r="336.0" fill="none" stroke="#f6f3ef10" stroke-width="1.5"/>
+<circle cx="540" cy="800" r="162.0" fill="#001a3166" stroke="#f6f3ef1a" stroke-width="1.5"/>
+<path d="M422.9 619.7 A215 215 0 0 1 657.1 619.7" stroke="#BB6841" stroke-width="62" fill="none"/><path d="M675.3 632.9 A215 215 0 0 1 747.7 855.6" stroke="#d68a63" stroke-width="62" fill="none"/><path d="M740.7 877.0 A215 215 0 0 1 551.3 1014.7" stroke="#e9b394" stroke-width="62" fill="none"/><path d="M528.7 1014.7 A215 215 0 0 1 339.3 877.0" stroke="#f3d6c3" stroke-width="62" fill="none"/><path d="M332.3 855.6 A215 215 0 0 1 404.7 632.9" stroke="#9c4f2d" stroke-width="62" fill="none"/><g transform="translate(523.0,568.0) scale(1.42)" fill="none" stroke="#002544" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><circle cx="17" cy="9.5" r="2.4"/><path d="M3 19c0-3.3 2.7-5.5 6-5.5s6 2.2 6 5.5M15 14.2c3 0 6 1.6 6 4.8"/></g><line x1="540.0" y1="540.0" x2="540.0" y2="496.0" stroke="#f6f3ef55" stroke-width="2" stroke-dasharray="3 5"/><circle cx="540.0" cy="496.0" r="5" fill="#BB6841"/><g transform="translate(727.5,716.6) scale(1.42)" fill="none" stroke="#002544" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V10l7-5 7 5v11"/><path d="M9.5 21v-6h5v6"/></g><line x1="787.3" y1="719.7" x2="829.1" y2="706.1" stroke="#f6f3ef55" stroke-width="2" stroke-dasharray="3 5"/><circle cx="829.1" cy="706.1" r="5" fill="#BB6841"/><g transform="translate(649.4,956.9) scale(1.42)" fill="none" stroke="#002544" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V4M4 20h16"/><path d="M8 15l3.5-4 3 2.5L20 7"/></g><line x1="692.8" y1="1010.3" x2="718.7" y2="1045.9" stroke="#f6f3ef55" stroke-width="2" stroke-dasharray="3 5"/><circle cx="718.7" cy="1045.9" r="5" fill="#BB6841"/><g transform="translate(396.6,956.9) scale(1.42)" fill="none" stroke="#002544" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M8 12l3 3 5-5"/><path d="M2.5 11.5l4-4 3 1.5 2.5-2 2.5 2 3-1.5 4 4-9.5 8.5z"/></g><line x1="387.2" y1="1010.3" x2="361.3" y2="1045.9" stroke="#f6f3ef55" stroke-width="2" stroke-dasharray="3 5"/><circle cx="361.3" cy="1045.9" r="5" fill="#BB6841"/><g transform="translate(318.5,716.6) scale(1.42)" fill="none" stroke="#002544" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h16l-1.3 11.2a2 2 0 0 1-2 1.8H7.3a2 2 0 0 1-2-1.8z"/><path d="M8.5 8V6.5a3.5 3.5 0 0 1 7 0V8"/></g><line x1="292.7" y1="719.7" x2="250.9" y2="706.1" stroke="#f6f3ef55" stroke-width="2" stroke-dasharray="3 5"/><circle cx="250.9" cy="706.1" r="5" fill="#BB6841"/></svg>
+<div class="center"><b>86%</b><span>محدودية تنوع مصادر<br>التمويل أبرز التحديات</span></div>
+<div class="lb" style="left:340px;top:388px;width:400px;text-align:center"><i>01</i>التمويل الجماعي<br>عبر المنصات الرقمية</div><div class="lb" style="left:843px;top:666px;width:197px;text-align:left"><i>02</i>الصكوك<br>الوقفية</div><div class="lb" style="left:733px;top:1006px;width:307px;text-align:left"><i>03</i>التمويل القائم<br>على النتائج</div><div class="lb" style="right:733px;top:1006px;width:307px;text-align:right"><i>04</i>الشراكات الاستثمارية<br>مع القطاع الخاص</div><div class="lb" style="right:843px;top:666px;width:197px;text-align:right"><i>05</i>المتاجر<br>الإلكترونية</div>
+<div class="foot"><b>82%</b><span>من المنظمات ترى أن الأدوات المبتكرة<br>تعزز الاستقلال المالي</span></div>
 <div class="slog">استدامة العطاء وأثرٌ يمتد</div>
 <div class="url">hamedalthiabi.com</div>
-<div class="bot"><i></i></div>
 </body></html>
