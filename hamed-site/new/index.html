@@ -1468,7 +1468,10 @@ let EVENTS=[
  {type:"ملتقى",name:"ملتقى القطاع غير الربحي في التعليم والتدريب، النسخة الثالثة",org:"وزارة التعليم",city:"الرياض، جامعة الأميرة نورة بنت عبدالرحمن",from:"2026-10-20",to:"2026-10-21",url:"https://sabq.org/article/k8naqj7"},
  {type:"ملتقى",name:"ملتقى مستقبل القطاع غير الربحي، النسخة الخامسة",org:"برعاية وزير البلديات والإسكان",city:"الرياض، مركز الملك عبدالله المالي",from:"2026-11-02",to:"2026-11-02",url:"https://annahar-news.com/news/single/38396"},
  {type:"مؤتمر ومعرض",name:"مؤتمر ومعرض الحج، النسخة السادسة",org:"وزارة الحج والعمرة",city:"جدة",from:"2026-11-08",to:"2026-11-11",url:"https://sabq.org/article/ms64jk6"},
- {type:"ملتقى",name:"ملتقى الاقتصاد والمجتمع",org:"من ١٢ ظهرًا حتى ٨ مساءً",city:"الرياض، قاعة مداريم كراون",from:"2026-11-17",to:"2026-11-17",url:""}
+ {type:"ملتقى",name:"ملتقى الاقتصاد والمجتمع",org:"من ١٢ ظهرًا حتى ٨ مساءً",city:"الرياض، قاعة مداريم كراون",from:"2026-11-17",to:"2026-11-17",url:""},
+ {type:"ملتقى",name:"ملتقى تكامل للعمل التطوعي 2026: من التمكين إلى الأثر",org:"جمعية وفادة، برعاية أمير منطقة المدينة المنورة",city:"المدينة المنورة، جامعة الأمير مقرن بن عبدالعزيز",from:"2026-12-01",to:"2026-12-02",url:""},
+ {type:"ملتقى",name:"الملتقى الثاني للقطاع غير الربحي",org:"بالتزامن مع اليوم العالمي للتطوع",city:"الرياض، مركز الملك فهد الثقافي",from:"2026-12-09",to:"2026-12-10",url:""},
+ {type:"ملتقى",name:"ملتقى تواصل 12: الذكاء الاصطناعي في القطاع غير الربحي",org:"",city:"جدة، فندق سويس أوتيل الحمراء",from:"2026-12-12",to:"2026-12-13",url:""}
 ];
 let hijriFmt=null; try{hijriFmt=new Intl.DateTimeFormat('en-u-ca-islamic-umalqura-nu-latn',{day:'numeric',month:'numeric'})}catch(e){}
 let hijriTxt=null; try{hijriTxt=new Intl.DateTimeFormat('ar-SA-u-ca-islamic-umalqura',{day:'numeric',month:'long'})}catch(e){}
@@ -1498,7 +1501,7 @@ function dayLi(x){
   return li;
 }
 function fmtRange(e){const a=new Date(e.from+'T00:00'),b=new Date(e.to+'T00:00');return e.from===e.to?DAYS[a.getDay()]+' '+AR(a.getDate())+' '+MONTHS[a.getMonth()]+' '+AR(a.getFullYear()):AR(a.getDate())+'–'+AR(b.getDate())+' '+MONTHS[b.getMonth()]+' '+AR(b.getFullYear())}
-function evLi(e){const li=document.createElement('li');li.innerHTML='<span class="ev-when"><i class="ev-type"></i></span><strong></strong><span class="ev-where"></span><a target="_blank" rel="noopener">التفاصيل</a>';li.querySelector('.ev-when').append(fmtRange(e));li.querySelector('.ev-type').textContent=e.type;li.querySelector('strong').textContent=e.name;li.querySelector('.ev-where').textContent=e.org+' · '+e.city;if(e.url&&/^https?:/.test(e.url))li.querySelector('a').href=e.url;else li.querySelector('a').remove();return li}
+function evLi(e){const li=document.createElement('li');li.innerHTML='<span class="ev-when"><i class="ev-type"></i></span><strong></strong><span class="ev-where"></span><a target="_blank" rel="noopener">التفاصيل</a>';li.querySelector('.ev-when').append(fmtRange(e));li.querySelector('.ev-type').textContent=e.type;li.querySelector('strong').textContent=e.name;li.querySelector('.ev-where').textContent=[e.org,e.city].filter(Boolean).join(' · ');if(e.url&&/^https?:/.test(e.url))li.querySelector('a').href=e.url;else li.querySelector('a').remove();return li}
 function fill(ul,items,empty){ul.innerHTML='';if(!items.length){const li=document.createElement('li');li.className='empty-li';li.textContent=empty;ul.appendChild(li);return}items.forEach(i=>ul.appendChild(i))}
 // home: this month
 const y=today.getFullYear(),m=today.getMonth();
