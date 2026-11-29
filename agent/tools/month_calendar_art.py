@@ -66,8 +66,8 @@ def html(d):
         leaves = DEFS + ''.join(leaf(*l) for l in L)
     elif d.get('touch') == 'winter':
         # لمسة الشتاء: ندف ثلج خطّية هادئة بالأبيض فوق الكحلي وبالنحاسي على الخلفية الفاتحة
-        F = [(250, 120, 64, '#ffffff', .55), (410, 230, 34, '#ffffff', .4), (150, 290, 26, '#ffffff', .35), (470, 90, 22, '#ffffff', .3),
-             (20, 1690, 92, COP, .55), (120, 1630, 34, COP, .4), (975, 1680, 60, COP, .5), (930, 1620, 26, COP, .35)]
+        F = [(250, 110, 60, '#ffffff', .5), (360, 250, 30, '#ffffff', .35), (130, 280, 24, '#ffffff', .3),
+             (40, 1620, 80, COP, .5), (150, 1580, 30, COP, .35), (960, 1560, 52, COP, .45)]
         leaves = ''.join(flake(*f) for f in F)
     f = lambda w, fn: f"@font-face{{font-family:P;font-weight:{w};src:url(data:font/ttf;base64,{b64(os.path.join(KIT, fn))})}}"
     month = MONTH_NAME(d['month_label'])
@@ -82,9 +82,9 @@ body{{background:#f8f5ef;font-family:L,P;color:{NAVY};position:relative}}
 .hero:after{{content:"";position:absolute;left:-90px;top:-90px;width:220px;height:220px;background:{COP};transform:rotate(45deg)}}
 .yr{{position:absolute;left:58px;top:70px;font-family:L;font-size:44px;color:#fff;z-index:2;letter-spacing:2px}}
 .logo{{position:absolute;right:70px;top:64px;width:250px;z-index:2}}
-.big{{position:absolute;right:70px;top:170px;font-weight:700;font-size:92px;line-height:1.1;color:#fff;z-index:2}}
+.big{{position:absolute;right:70px;top:120px;font-weight:700;font-size:92px;line-height:1.1;color:#fff;z-index:2}}
 .big em{{font-style:normal;color:{COP};font-family:L;font-size:72px;margin-right:22px}}
-.sub{{position:absolute;right:72px;top:296px;font-weight:300;font-size:32px;color:#e9dccd;z-index:2}}
+.sub{{position:absolute;right:72px;top:250px;font-weight:300;font-size:32px;color:#e9dccd;z-index:2}}
 .sub b{{font-weight:700;color:#fff}}
 .lf{{position:absolute;z-index:3}}
 .card{{position:absolute;left:70px;right:70px;top:380px;height:{gh}px;background:#fff;box-shadow:0 18px 40px rgba(0,37,68,.10);z-index:4}}
@@ -114,18 +114,18 @@ body{{background:#f8f5ef;font-family:L,P;color:{NAVY};position:relative}}
 .nm{{font-size:27px;font-weight:700;line-height:1.4}}
 .it.day .nm{{font-weight:400;font-size:26px}}
 .sb{{font-size:21px;color:#6b7c8b;margin-top:2px}}
-.foot{{position:absolute;bottom:50px;left:70px;right:70px;display:flex;justify-content:space-between;align-items:center;font-size:25px;font-weight:600;direction:ltr;border-top:2px solid rgba(0,37,68,.15);padding-top:26px}}
+.foot{{position:absolute;bottom:50px;left:70px;right:70px;display:flex;justify-content:space-between;align-items:center;font-size:25px;font-weight:600;direction:ltr;border-top:2px solid rgba(0,37,68,.15);padding-top:44px}}
 .foot span{{display:flex;align-items:center;gap:10px}} .foot i{{width:14px;height:14px;transform:rotate(45deg);background:{COP};display:block}}
 .foot .ar{{direction:rtl;font-family:P}}
+.foot .c{{display:flex;flex-direction:column;gap:10px;font-size:23px}} .flogo{{width:210px}}
 </style></head><body>
 <div class="hero"></div>
-<img class="logo" src="data:image/png;base64,{b64(os.path.join(R, 'logo_white.png'))}">
 <div class="big">{month}<em>{d['year']}</em></div>
 <div class="sub">تقويم <b>القطاع غير الربحي</b></div>
 {leaves}
 <div class="card">{g}<div class="lg"><span><i class="a"></i>ملتقى</span><span><i class="b"></i>يوم دولي</span></div></div>
 <div class="ag">{agenda(d['events'], d['days'])}</div>
-<div class="foot"><span><i></i>hamedalthiabi.com</span><span><i></i>@hamedalthiabi</span></div>
+<div class="foot"><div class="c"><span><i></i>hamedalthiabi.com</span><span><i></i>@hamedalthiabi</span></div><img class="flogo" src="data:image/png;base64,{b64(os.path.join(R, 'logo_navy.png'))}"></div>
 </body></html>'''
 
 
