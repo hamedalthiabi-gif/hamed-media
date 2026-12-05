@@ -241,6 +241,20 @@
       "employee": [
         "pm"
       ]
+    },
+    {
+      "key": "leads-weekly",
+      "name": "وكيل جلب العملاء",
+      "kind": "scheduled",
+      "trigger": "trig_01DsYRqnSssf58moG81zbFZ7",
+      "every": "weekly-sun",
+      "max_gap_hours": 170,
+      "instructions": "agent/company/staff/leads.md",
+      "role": "يرصد العملاء المحتملين أسبوعيًا ويقيّمهم ويجهّز رسائل يراجعها حامد",
+      "check": "تقرير agent/company/reports/leads-<التاريخ>.md، لا تواصل آلي، كل إشارة برابط",
+      "employee": [
+        "leads"
+      ]
     }
   ],
   "retired": {

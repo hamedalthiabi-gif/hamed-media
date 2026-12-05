@@ -209,10 +209,12 @@
       "name": "وكيل جلب العملاء",
       "dept": "إدارة النمو",
       "status": "معتمد (وكلاء النمو)",
-      "mode": "عند الطلب (مقترح: مجدول كل أحد)",
+      "mode": "مجدول كل أحد 11:19 ص",
       "card": "agent/company/staff/leads.md",
-      "agents": [],
-      "trigger": ""
+      "agents": [
+        "leads-weekly"
+      ],
+      "trigger": "trig_01DsYRqnSssf58moG81zbFZ7"
     },
     {
       "key": "radar",
