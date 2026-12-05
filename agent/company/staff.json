@@ -221,10 +221,12 @@
       "name": "وكيل الرادار",
       "dept": "إدارة النمو",
       "status": "معتمد (وكلاء النمو)",
-      "mode": "عند الطلب (مقترح: مجدول يوميًا)",
+      "mode": "مجدول يوميًا 10:41 ص",
       "card": "agent/company/staff/radar.md",
-      "agents": [],
-      "trigger": ""
+      "agents": [
+        "radar-daily"
+      ],
+      "trigger": "trig_019SbPVRDovxsk9fQixj1tzK"
     },
     {
       "key": "kits",
@@ -281,10 +283,12 @@
       "name": "وكيل السمعة",
       "dept": "إدارة النمو",
       "status": "معتمد (وكلاء النمو)",
-      "mode": "عند الطلب (مقترح: يومي)",
+      "mode": "مجدول يوميًا 1:23 م",
       "card": "agent/company/staff/reputation.md",
-      "agents": [],
-      "trigger": ""
+      "agents": [
+        "reputation-daily"
+      ],
+      "trigger": "trig_01B9F4BKNLxG9edqjmkrLXtk"
     },
     {
       "key": "spaces",

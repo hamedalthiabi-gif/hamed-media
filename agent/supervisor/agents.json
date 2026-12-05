@@ -255,6 +255,34 @@
       "employee": [
         "leads"
       ]
+    },
+    {
+      "key": "radar-daily",
+      "name": "وكيل الرادار",
+      "kind": "scheduled",
+      "trigger": "trig_019SbPVRDovxsk9fQixj1tzK",
+      "every": "daily",
+      "max_gap_hours": 26,
+      "instructions": "agent/company/staff/radar.md",
+      "role": "يرصد يوميًا الأحداث التي تمس القطاع ويقترح زاوية محتوى وتوقيتها",
+      "check": "تقرير radar-<التاريخ>.md عند وجود تنبيه، لكل تنبيه مصدر وتاريخ",
+      "employee": [
+        "radar"
+      ]
+    },
+    {
+      "key": "reputation-daily",
+      "name": "وكيل السمعة",
+      "kind": "scheduled",
+      "trigger": "trig_01B9F4BKNLxG9edqjmkrLXtk",
+      "every": "daily",
+      "max_gap_hours": 26,
+      "instructions": "agent/company/staff/reputation.md",
+      "role": "يرصد يوميًا ذكر حامد وكتبه ودراساته ويقترح الرد",
+      "check": "reputation-log.md، لا رد آلي، لا تكرار تنبيه",
+      "employee": [
+        "reputation"
+      ]
     }
   ],
   "retired": {
