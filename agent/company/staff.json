@@ -188,7 +188,7 @@
       "key": "proposals",
       "name": "كاتب العروض",
       "dept": "إدارة المشاريع والأعمال",
-      "status": "جديد",
+      "status": "قائم، وصار «وكيل العروض والمناقصات»",
       "mode": "عند الطلب",
       "card": "agent/company/staff/proposals.md",
       "agents": [],
@@ -198,9 +198,99 @@
       "key": "research",
       "name": "الباحث العلمي",
       "dept": "إدارة المشاريع والأعمال",
-      "status": "جديد",
+      "status": "معتمد (وكيل الأبحاث)",
       "mode": "عند الطلب",
       "card": "agent/company/staff/research.md",
+      "agents": [],
+      "trigger": ""
+    },
+    {
+      "key": "leads",
+      "name": "وكيل جلب العملاء",
+      "dept": "إدارة النمو",
+      "status": "معتمد (وكلاء النمو)",
+      "mode": "عند الطلب (مقترح: مجدول كل أحد)",
+      "card": "agent/company/staff/leads.md",
+      "agents": [],
+      "trigger": ""
+    },
+    {
+      "key": "radar",
+      "name": "وكيل الرادار",
+      "dept": "إدارة النمو",
+      "status": "معتمد (وكلاء النمو)",
+      "mode": "عند الطلب (مقترح: مجدول يوميًا)",
+      "card": "agent/company/staff/radar.md",
+      "agents": [],
+      "trigger": ""
+    },
+    {
+      "key": "kits",
+      "name": "وكيل الحقائب",
+      "dept": "إدارة النمو",
+      "status": "معتمد (وكلاء النمو)",
+      "mode": "عند الطلب",
+      "card": "agent/company/staff/kits.md",
+      "agents": [],
+      "trigger": ""
+    },
+    {
+      "key": "dev",
+      "name": "وكيل التطوير",
+      "dept": "الإدارة العليا",
+      "status": "معتمد (وكلاء النمو)",
+      "mode": "عند الطلب (مقترح: رصد يومي وتقرير أسبوعي)",
+      "card": "agent/company/staff/dev.md",
+      "agents": [],
+      "trigger": ""
+    },
+    {
+      "key": "success",
+      "name": "وكيل نجاح العملاء",
+      "dept": "إدارة النمو",
+      "status": "معتمد (وكلاء النمو)",
+      "mode": "عند الطلب",
+      "card": "agent/company/staff/success.md",
+      "agents": [],
+      "trigger": ""
+    },
+    {
+      "key": "stages",
+      "name": "وكيل المنصات والجوائز",
+      "dept": "إدارة النمو",
+      "status": "معتمد (وكلاء النمو)",
+      "mode": "عند الطلب",
+      "card": "agent/company/staff/stages.md",
+      "agents": [],
+      "trigger": ""
+    },
+    {
+      "key": "competitors",
+      "name": "وكيل المنافسين",
+      "dept": "إدارة النمو",
+      "status": "معتمد (وكلاء النمو)",
+      "mode": "عند الطلب (مقترح: شهري)",
+      "card": "agent/company/staff/competitors.md",
+      "agents": [],
+      "trigger": ""
+    },
+    {
+      "key": "reputation",
+      "name": "وكيل السمعة",
+      "dept": "إدارة النمو",
+      "status": "معتمد (وكلاء النمو)",
+      "mode": "عند الطلب (مقترح: يومي)",
+      "card": "agent/company/staff/reputation.md",
+      "agents": [],
+      "trigger": ""
+    },
+    {
+      "key": "spaces",
+      "name": "وكيل المساحة",
+      "dept": "إدارة المحتوى",
+      "status": "معتمد (وكلاء النمو)",
+      "mode": "عند الطلب (مقترح: أسبوعي)",
+      "card": "agent/company/staff/spaces.md",
       "agents": [],
       "trigger": ""
     }
