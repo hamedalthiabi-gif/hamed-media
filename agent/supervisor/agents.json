@@ -292,7 +292,7 @@
       "every": "weekly-sun",
       "max_gap_hours": 170,
       "instructions": "نص المهمة",
-      "role": "يجمع تقارير الحسابات والموقع والرادار والسمعة كل أحد ويرسلها إلى بريد حامد hamedalthiabi@gmail.com",
+      "role": "يجمع تقارير الحسابات والموقع والرادار والسمعة كل أحد ويرسلها إلى بريد حامد الخاص hamed7anef@gmail.com",
       "check": "نجاح التشغيل، رسالة واحدة فقط كل أحد",
       "employee": [
         "analyst"
