@@ -1,0 +1,103 @@
+<!doctype html><html dir="rtl" lang="ar"><head><meta charset="utf-8"><style>
+@font-face{font-family:Ar;src:url(../brand/identity-kit/IBMPlexArabic-SemiBold.ttf);font-weight:600}
+@font-face{font-family:Ar;src:url(../brand/identity-kit/IBMPlexArabic-Regular.ttf);font-weight:400}
+@font-face{font-family:La;src:url(../brand/identity-kit/avenir-500.ttf);font-weight:500}
+@font-face{font-family:La;src:url(../brand/identity-kit/avenir-800.ttf);font-weight:800}
+*{margin:0;box-sizing:border-box}html,body{width:1080px;height:1080px;overflow:hidden}
+body{font-family:Ar,La;background:#002544;color:#F8F5EE;position:relative}
+.logo{position:absolute;top:48px;right:64px;width:170px}
+.tag{position:absolute;top:54px;left:64px;font-size:22px;font-weight:600;color:#BB6841;border:2px solid #BB6841;border-radius:999px;padding:5px 20px}
+.rule{position:absolute;top:140px;right:64px;left:64px;height:2px;background:rgba(248,245,238,.18)}
+.rule i{position:absolute;right:0;top:0;height:2px;background:#BB6841;width:100%;transform-origin:right;animation:grow 30s linear both}
+@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.win{position:absolute;left:64px;right:64px;top:300px;height:520px;border:2px solid #BB6841;overflow:hidden}
+.dm{position:absolute;width:16px;height:16px;background:#BB6841;transform:rotate(45deg)}
+.head{position:absolute;right:64px;left:64px;top:178px;height:100px;font-size:40px;font-weight:600;line-height:1.3}
+.cap{position:absolute;right:64px;left:64px;top:846px;height:80px;font-size:30px;font-weight:400;text-align:center;line-height:1.4;color:rgba(248,245,238,.9)}
+.s{position:absolute;inset:0;opacity:0}
+.h,.c{opacity:0;position:absolute;inset:0}
+.foot{position:absolute;left:64px;right:64px;bottom:42px;display:flex;justify-content:space-between;align-items:center}
+.url{font-family:La;font-size:20px;color:#F8F5EE;direction:ltr}
+.slog{font-size:22px;font-weight:600;color:#BB6841}
+/* scene timing: in/out */
+@keyframes show{0%{opacity:0;transform:translateY(18px)}8%{opacity:1;transform:none}92%{opacity:1;transform:none}100%{opacity:0;transform:translateY(-10px)}}
+@keyframes showLast{0%{opacity:0;transform:translateY(18px)}10%{opacity:1;transform:none}100%{opacity:1;transform:none}}
+.t1{animation:show 5.5s ease both 0s}.t2{animation:show 6s ease both 5.5s}.t3{animation:show 6s ease both 11.5s}.t4{animation:show 6s ease both 17.5s}.t5{animation:showLast 6.5s ease both 23.5s}
+/* S1 */
+.big{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px}
+.big b{font-family:La;font-weight:800;font-size:200px;line-height:1;color:#BB6841}
+.big span{font-size:54px;font-weight:600}
+/* S2 dots */
+.grid{position:absolute;left:60px;right:60px;top:70px;display:grid;grid-template-columns:repeat(20,1fr);gap:14px}
+.grid i{display:block;width:16px;height:16px;transform:rotate(45deg);background:#F8F5EE;opacity:0;animation:pop .4s ease both}
+@keyframes pop{from{opacity:0;transform:rotate(45deg) scale(.2)}to{opacity:1;transform:rotate(45deg) scale(1)}}
+.num{position:absolute;left:0;right:0;bottom:56px;text-align:center;font-family:La;font-weight:800;font-size:110px;color:#BB6841;direction:ltr}
+/* S3 */
+.cols{position:absolute;inset:0;display:flex}
+.col{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;padding:30px;text-align:center}
+.col+.col{border-right:2px solid rgba(248,245,238,.25)}
+.col b{font-size:44px;font-weight:600}.col b em{font-style:normal;color:#BB6841}
+.col p{font-size:28px;color:rgba(248,245,238,.85);line-height:1.5}
+.col svg{width:110px;height:110px}
+.c2{opacity:0;animation:fadein .8s ease both 13.3s}
+@keyframes fadein{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+/* S4 ledger */
+.led{position:absolute;left:90px;right:90px;top:80px}
+.row{display:flex;justify-content:space-between;font-size:32px;padding:20px 0;border-bottom:2px solid rgba(248,245,238,.25)}
+.row.hl{color:#BB6841;font-weight:600;border-bottom-color:#BB6841;opacity:0;animation:fadein .8s ease both 19.6s}
+.row .v{font-family:La;direction:ltr}
+.clock{position:absolute;left:50%;bottom:50px;margin-left:-60px;width:120px;height:120px}
+.hand{transform-origin:60px 60px;animation:spin 6s linear both 17.5s}
+@keyframes spin{to{transform:rotate(720deg)}}
+/* S5 */
+.thx{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;text-align:center}
+.thx b{font-size:84px;font-weight:600}
+.thx span{font-size:44px;font-weight:600;color:#BB6841}
+.dots{display:flex;gap:18px;margin-bottom:10px}.dots i{width:18px;height:18px;transform:rotate(45deg);background:#BB6841}.dots i:nth-child(2){background:#F8F5EE}
+</style></head><body>
+<img class="logo" src="../brand/logo_white.png">
+<div class="tag">اليوم العالمي للتطوع</div>
+<div class="rule"><i></i></div>
+<div class="head">
+ <div class="h t1">يومٌ لمن يمنح وقته وجهده</div>
+ <div class="h t2">رقمٌ يروي قصة مجتمع معطاء</div>
+ <div class="h t3">وليس كل تطوع سواء</div>
+ <div class="h t4">وهنا يصبح التطوع رافدًا لاستدامة الجمعية</div>
+ <div class="h t5">في يومهم</div>
+</div>
+<div class="win">
+ <div class="s t1"><div class="big"><b>5</b><span>ديسمبر</span></div></div>
+ <div class="s t2"><div class="grid" id="g"></div><div class="num" id="n">0</div></div>
+ <div class="s t3"><div class="cols">
+  <div class="col"><svg viewBox="0 0 24 24" fill="none" stroke="#F8F5EE" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="7" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M14 20c0-2.5 1.5-4.5 4-4.5s3 1.2 3 2"/></svg><b>تطوع عام</b><p>أعمال تنظيمية وإدارية<br>لا تحتاج خبرة</p></div>
+  <div class="col c2"><svg viewBox="0 0 24 24" fill="none" stroke="#BB6841" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="1"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 13h18"/></svg><b><em>تطوع احترافي</em></b><p>خبير يمنح<br>ساعات استشارية مجانية</p></div>
+ </div></div>
+ <div class="s t4">
+  <div class="led">
+   <div class="row"><span>الإيرادات</span><span class="v">—</span></div>
+   <div class="row"><span>المصروفات</span><span class="v">—</span></div>
+   <div class="row hl"><span>قيمة ساعات التطوع</span><span class="v">+</span></div>
+  </div>
+  <svg class="clock" viewBox="0 0 120 120"><circle cx="60" cy="60" r="54" fill="none" stroke="#F8F5EE" stroke-width="4"/><g class="hand"><line x1="60" y1="60" x2="60" y2="20" stroke="#BB6841" stroke-width="5" stroke-linecap="round"/></g><circle cx="60" cy="60" r="6" fill="#BB6841"/></svg>
+ </div>
+ <div class="s t5"><div class="thx"><div class="dots"><i></i><i></i><i></i></div><b>شكرًا لكل متطوع</b><span>أثركم يمتد أبعد مما ترون</span></div></div>
+</div>
+<div class="dm" style="left:56px;top:292px"></div><div class="dm" style="right:56px;top:812px"></div>
+<div class="cap">
+ <div class="c t1">اليوم العالمي للتطوع</div>
+ <div class="c t2">مليون متطوع: مستهدف لرؤية 2030 تحقق قبل موعده</div>
+ <div class="c t3">التطوع العام يقدر عليه أي شخص، والاحترافي يحتاج إلى خبير</div>
+ <div class="c t4">للتطوع اليوم قيمة اقتصادية تُحسب في القوائم المالية للجمعيات</div>
+ <div class="c t5">لكل من منح وقته وجهده وخبرته</div>
+</div>
+<div class="foot"><div class="slog">استدامة العطاء وأثرٌ يمتد</div><div class="url">hamedalthiabi.com</div></div>
+<script>
+const g=document.getElementById('g');
+for(let i=0;i<100;i++){const e=document.createElement('i');e.style.animationDelay=(5.9+i*0.035)+'s';g.appendChild(e)}
+window.setT=function(t){
+ document.getAnimations().forEach(a=>{a.pause();a.currentTime=t*1000});
+ const k=Math.max(0,Math.min(1,(t-6)/3.2)); const e=1-Math.pow(1-k,3);
+ document.getElementById('n').textContent=Math.round(e*1000000).toLocaleString('en-US');
+};
+</script>
+</body></html>
