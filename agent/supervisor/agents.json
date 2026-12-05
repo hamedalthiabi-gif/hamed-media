@@ -283,6 +283,20 @@
       "employee": [
         "reputation"
       ]
+    },
+    {
+      "key": "weekly-email",
+      "name": "التقرير الأسبوعي لحامد بالبريد",
+      "kind": "scheduled",
+      "trigger": "trig_017xcxfHCf8euHHJ4WVADXmv",
+      "every": "weekly-sun",
+      "max_gap_hours": 170,
+      "instructions": "نص المهمة",
+      "role": "يجمع تقارير الحسابات والموقع والرادار والسمعة كل أحد ويرسلها إلى بريد حامد hamedalthiabi@gmail.com",
+      "check": "نجاح التشغيل، رسالة واحدة فقط كل أحد",
+      "employee": [
+        "analyst"
+      ]
     }
   ],
   "retired": {
