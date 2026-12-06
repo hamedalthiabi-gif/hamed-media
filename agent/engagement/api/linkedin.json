@@ -1,5 +1,72 @@
 [
  {
+  "id": "6b14d1421835e1e9e90e7816",
+  "allowedActions": [
+   "viewPost",
+   "sharePostLink",
+   "copyPostLink",
+   "updatePostTags",
+   "addPostNote",
+   "duplicatePost",
+   "updateShopGridLink"
+  ],
+  "channelId": "6a4bdb7040483446287754cf",
+  "channelService": "linkedin",
+  "contentItemId": null,
+  "dueAt": "2026-12-06T06:00:00.000Z",
+  "externalLink": "https://www.linkedin.com/feed/update/urn:li:share:7535221603190837248",
+  "ideaId": null,
+  "isCustomScheduled": true,
+  "metricsUpdatedAt": "2026-12-06T09:34:01.093Z",
+  "notificationStatus": null,
+  "schedulingType": "automatic",
+  "sentAt": "2026-12-06T06:00:28.264Z",
+  "sharedNow": false,
+  "shareMode": "customScheduled",
+  "status": "sent",
+  "text": "التسويق الخيري علاقة تُبنى، لا طلب تبرع يتكرر.\n\n🤝 لا يسمع المتبرع من كثير من المنظمات إلا حين تحتاجه: نداء في الموسم، ثم صمت حتى النداء التالي. والعلاقة التي لا يُروى فيها إلا الطلب تضعف مع كل رسالة.\n\nوفي دليلنا «افتتاحيات السرد القصصي» ١٢٥ افتتاحية في خمس فئات، اثنتان منها تقولان الكثير عن هذه العلاقة:\n\n🔹 البوح والشفافية\nافتتاحيات مثل: «هذه حقيقة ما حدث»، و«من حقك أن تعرف حقيقة…». وما بعدها، كما يوصي الدليل: أن تكون شفافًا وصادقًا، فتشارك تحديًا واجهته منظمتك، أو خطأً وقع، أو تحولًا مؤثرًا، وتُشعر المتبرع بأنه شريك في الحل والخطوة التالية.\n\n🔹 النتائج غير المتوقعة\nمثل: «حصلنا على أكثر مما توقعنا بكثير». وفيها تروي المنظمة ما بلغته بفضل دعم متبرعيها، ثم تدعوهم ليكونوا جزءًا من النجاح القادم.\n\nوالدليل لا يحصر هذه الافتتاحيات في نداءات التبرع؛ فمواضعها عناوين الرسائل البريدية، والمطبوعات، ومنشورات التواصل، ودعوات الفعاليات، وصفحات التبرع الإلكترونية. فكل نقطة تواصل فرصة لقصة يكون المتبرع بطلها، لا لطلب فحسب.\n\n📘 ومع إعداد خطط العام الجديد: كم رسالة وصلت متبرعيكم هذا العام بلا طلب؟\n\nوفي الدليل ٢٥ افتتاحية لكل فئة، وقوالب تصوغ بها افتتاحياتك الخاصة:\nhttps://hamedalthiabi.com/pubs/pub05.pdf?utm_source=linkedin&utm_medium=social&utm_campaign=site-content\n\nإن كنت مهتمًا بالقطاع غير الربحي، فقناتنا على واتساب تعرض كل ما يخصه: https://whatsapp.com/channel/0029VaDG6R49Gv7Okjpy860R\n\n#التسويق_الخيري #تجربة_المتبرع #القطاع_غير_الربحي",
+  "via": "buffer",
+  "createdAt": "2026-12-06T03:06:42.492Z",
+  "updatedAt": "2026-12-06T09:34:01.093Z",
+  "metrics": [
+   {
+    "description": "How many people reacted to your post. Includes Like, Celebrate, Support, and more.",
+    "name": "Reactions",
+    "type": "reactions",
+    "unit": "count",
+    "value": 7
+   },
+   {
+    "description": "The number of comments your post received (including nested replies). Shows when your post is starting conversations, not just getting seen.",
+    "name": "Comments",
+    "type": "comments",
+    "unit": "count",
+    "value": 1
+   },
+   {
+    "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+    "name": "Eng. Rate",
+    "type": "engagementRate",
+    "unit": "percentage",
+    "value": 5.56
+   },
+   {
+    "description": "How many times your post was shown on screen. This can include multiple views by the same person. Useful for spotting how often your content gets surfaced.",
+    "name": "Impressions",
+    "type": "impressions",
+    "unit": "count",
+    "value": 144
+   },
+   {
+    "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+    "name": "Reach",
+    "type": "reach",
+    "unit": "count",
+    "value": 83
+   }
+  ]
+ },
+ {
   "id": "6b13d9ac9ad3113903e4355e",
   "allowedActions": [
    "viewPost",
@@ -17,7 +84,7 @@
   "externalLink": "https://www.linkedin.com/feed/update/urn:li:share:7534913297477718017",
   "ideaId": null,
   "isCustomScheduled": true,
-  "metricsUpdatedAt": "2026-12-05T20:49:34.389Z",
+  "metricsUpdatedAt": "2026-12-06T09:34:01.093Z",
   "notificationStatus": null,
   "schedulingType": "automatic",
   "sentAt": "2026-12-05T09:35:22.762Z",
@@ -27,14 +94,14 @@
   "text": "نتحدث كثيرًا عمّا يقدّمه المتطوع، وقليلًا عمّا يأخذه.\n\nفالتطوع عطاء يعود على صاحبه:\n\n١. مهارة: يتعلم بالممارسة ما لا يتعلمه في قاعات الدراسة: التنظيم، والتواصل، والعمل تحت الضغط.\n٢. خبرة: تجربة عملية في بيئة حقيقية، قد تكون بداية مسيرته المهنية.\n٣. علاقات: يلتقي أناسًا يشاركونه الاهتمام، وتتسع دائرته في القطاع وخارجه.\n٤. معنى: يرى أثر وقته في حياة غيره، وهذا ما لا يقاس بثمن.\n\nوحين يلمس المتطوع هذا الأثر في نفسه، يستمر في العطاء، فيصبح التطوع جزءًا من حياته لا تجربة عابرة.\n\n🤝 شكرًا لكل متطوع منح وقته وجهده؛ فأثركم يمتد أبعد مما ترون، وأول من يجده أنتم.\n\n🧭 ولمن يريد أن يكمل رحلته في القطاع، دليلنا المصوّر «بوصلة البداية» خارطة للمنضمين حديثًا، من مقدماته إلى برامج التعلم فيه.\nhttps://lnkd.in/gm4E2HHi\n\nإن كنت مهتمًا بالقطاع غير الربحي، فقناتنا على واتساب تعرض كل ما يخصه: https://lnkd.in/e-7bA5vQ\n\n{hashtag|#|اليوم_العالمي_للتطوع} {hashtag|#|التطوع} {hashtag|#|القطاع_غير_الربحي}",
   "via": "buffer",
   "createdAt": "2026-12-05T09:30:20.740Z",
-  "updatedAt": "2026-12-05T20:49:34.389Z",
+  "updatedAt": "2026-12-06T09:34:01.093Z",
   "metrics": [
    {
     "description": "How many people reacted to your post. Includes Like, Celebrate, Support, and more.",
     "name": "Reactions",
     "type": "reactions",
     "unit": "count",
-    "value": 16
+    "value": 18
    },
    {
     "description": "The number of comments your post received (including nested replies). Shows when your post is starting conversations, not just getting seen.",
@@ -48,21 +115,21 @@
     "name": "Eng. Rate",
     "type": "engagementRate",
     "unit": "percentage",
-    "value": 4.29
+    "value": 4.06
    },
    {
     "description": "How many times your post was shown on screen. This can include multiple views by the same person. Useful for spotting how often your content gets surfaced.",
     "name": "Impressions",
     "type": "impressions",
     "unit": "count",
-    "value": 396
+    "value": 468
    },
    {
     "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
     "name": "Reach",
     "type": "reach",
     "unit": "count",
-    "value": 273
+    "value": 326
    }
   ]
  },
@@ -84,7 +151,7 @@
   "externalLink": "https://www.linkedin.com/feed/update/urn:li:share:7534149552954789888",
   "ideaId": null,
   "isCustomScheduled": true,
-  "metricsUpdatedAt": "2026-12-05T20:49:34.272Z",
+  "metricsUpdatedAt": "2026-12-06T09:34:01.093Z",
   "notificationStatus": null,
   "schedulingType": "automatic",
   "sentAt": "2026-12-03T07:00:31.871Z",
@@ -94,7 +161,7 @@
   "text": "في اليوم الدولي للأشخاص ذوي الإعاقة نطرح سؤالًا مختلفًا: كيف تستدام الجمعيات العاملة في هذا المجال؟\n\nجزء من الإجابة في مكان لا يُلتفت إليه كثيرًا: الطريقة التي تروي بها الجمعية قصتها لداعميها. فالدعم الذي يتجدد عامًا بعد عام يقوم على الثقة، والثقة تبدأ من قصة صادقة.\n\n🔹 التفصيل المبالغ فيه يخسر أكثر مما يكسب\nالإفراط في التفاصيل أو اختيار النوع الخاطئ منها قد يأتي بنتائج عكسية؛ فإن بدت مبالغًا فيها أو متكلّفة انتقصت من صدق القصة، وأوحت بالاستغلال العاطفي.\n\n🔹 أفضل التفاصيل رقيقة وطبيعية وذات معنى\nوالقاعدة: إن لم يخدم التفصيل غاية القصة، ولم يعمّق الارتباط العاطفي، فاحذفه.\n\n🔹 التباين يروي التغيير\nتفاصيل «قبل وبعد» تُبرز التحوّل: يدان خشنتان من العمل الشاق، ترتجفان اليوم وصاحبهما يتسلّم شهادته.\n\nولجمعيات الأشخاص ذوي الإعاقة، يعني هذا أن تُبنى القصة على كرامة صاحبها وعلى التغيير الذي تحقق، لا على استدرار الشفقة؛ فالقصة الصادقة هي ما يحفظ ثقة الداعمين ويجعل دعمهم يتجدد.\n\n📘 وفي دليلنا «التفاصيل المؤثرة التي تجعل قصص المنظمات غير الربحية لا تُنسى» سبع طرق لإدماج التفاصيل في قصتك بشكل طبيعي، أولها أن تبدأ بتفصيل بدلًا من شرح.\nhttps://lnkd.in/d9VKsZp5\n\nإن كنت مهتمًا بالقطاع غير الربحي، فقناتنا على واتساب تعرض كل ما يخصه: https://lnkd.in/e-7bA5vQ\n\n{hashtag|#|اليوم_الدولي_للأشخاص_ذوي_الإعاقة} {hashtag|#|الاستدامة_المالية} {hashtag|#|القطاع_غير_الربحي} {hashtag|#|السرد_القصصي}",
   "via": "buffer",
   "createdAt": "2026-12-03T05:10:22.636Z",
-  "updatedAt": "2026-12-05T20:49:34.272Z",
+  "updatedAt": "2026-12-06T09:34:01.093Z",
   "metrics": [
    {
     "description": "How many people reacted to your post. Includes Like, Celebrate, Support, and more.",
@@ -115,21 +182,21 @@
     "name": "Eng. Rate",
     "type": "engagementRate",
     "unit": "percentage",
-    "value": 2.17
+    "value": 2.13
    },
    {
     "description": "How many times your post was shown on screen. This can include multiple views by the same person. Useful for spotting how often your content gets surfaced.",
     "name": "Impressions",
     "type": "impressions",
     "unit": "count",
-    "value": 138
+    "value": 141
    },
    {
     "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
     "name": "Reach",
     "type": "reach",
     "unit": "count",
-    "value": 85
+    "value": 87
    }
   ]
  },
@@ -218,7 +285,7 @@
   "externalLink": "https://www.linkedin.com/feed/update/urn:li:share:7533455043644092416",
   "ideaId": null,
   "isCustomScheduled": true,
-  "metricsUpdatedAt": "2026-12-05T20:49:34.262Z",
+  "metricsUpdatedAt": "2026-12-06T09:34:01.093Z",
   "notificationStatus": null,
   "schedulingType": "automatic",
   "sentAt": "2026-12-01T09:00:47.836Z",
@@ -228,7 +295,7 @@
   "text": "حملة جمعت المبلغ المستهدف كاملًا: هل نجحت فعلًا؟\n\nالإجابة السريعة «نعم»، لكنها تختصر الحملة في رقم واحد.\n\nوضوح الهدف الرئيسي يوجّه الفريق وقيادة المنظمة، ويسهّل قياس النجاح. غير أن القياس لا ينبغي أن يقتصر على الهدف المالي؛ فثمة أبعاد أخرى تستحق أن يُخطَّط لها من البداية:\n\n١. التعرض للهوية والوعي بها: كم شخصًا وصلته رسالة الحملة؟\n٢. قاعدة البيانات المكتسبة: من انضم إلى دائرة منظمتك ويمكن التواصل معه لاحقًا؟\n٣. الشراكات والمعرفة: ما العلاقات التي نشأت، وما الذي اكتسبه الفريق من خبرة؟\n\nويمتد ذلك إلى صياغة الأهداف نفسها: عدد التبرعات، وحجم الوصول، وعدد المتبرعين مبنيًّا على خط قياس سابق. فإن جمعت حملتك السابقة 2000 متبرع، فقد يكون هدف الحالية 2500.\n\nومع اقتراب عام جديد تُعدّ فيه المنظمات خططها، تبدو هذه اللحظة مناسبة للمراجعة: ماذا تقيس منظمتك بعد كل حملة؟ وهل تبني كل حملة على ما حققته سابقتها؟\n\nوفي دليلنا «التسويق للمنظمات غير الربحية» صفحات عن صناعة الخطة التسويقية، من عناصر تخطيط الحملة إلى مراحلها الأربع: التهيئة والإطلاق والمتابعة والإغلاق.\nhttps://lnkd.in/dskvMtHh\n\nإن كنت مهتمًا بالقطاع غير الربحي، فقناتنا على واتساب تعرض كل ما يخصه: https://lnkd.in/e-7bA5vQ\n\n{hashtag|#|تنمية_الموارد_المالية} {hashtag|#|القطاع_غير_الربحي} {hashtag|#|التسويق_الخيري} {hashtag|#|الاستدامة_المالية}",
   "via": "buffer",
   "createdAt": "2026-12-01T07:30:18.465Z",
-  "updatedAt": "2026-12-05T20:49:34.262Z",
+  "updatedAt": "2026-12-06T09:34:01.093Z",
   "metrics": [
    {
     "description": "How many people reacted to your post. Includes Like, Celebrate, Support, and more.",
@@ -249,21 +316,21 @@
     "name": "Eng. Rate",
     "type": "engagementRate",
     "unit": "percentage",
-    "value": 2.92
+    "value": 2.91
    },
    {
     "description": "How many times your post was shown on screen. This can include multiple views by the same person. Useful for spotting how often your content gets surfaced.",
     "name": "Impressions",
     "type": "impressions",
     "unit": "count",
-    "value": 274
+    "value": 275
    },
    {
     "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
     "name": "Reach",
     "type": "reach",
     "unit": "count",
-    "value": 189
+    "value": 190
    }
   ]
  },
@@ -285,7 +352,7 @@
   "externalLink": "https://www.linkedin.com/feed/update/urn:li:share:7533047337489743872",
   "ideaId": null,
   "isCustomScheduled": true,
-  "metricsUpdatedAt": "2026-12-05T20:49:34.316Z",
+  "metricsUpdatedAt": "2026-12-06T09:34:01.093Z",
   "notificationStatus": null,
   "schedulingType": "automatic",
   "sentAt": "2026-11-30T06:00:42.964Z",
@@ -295,7 +362,7 @@
   "text": "أبرز ملتقيات القطاع غير الربحي وأيامه العالمية في ديسمبر، في تقويم واحد.\n\nالتقويم كاملًا على موقعنا:\nhttps://lnkd.in/eRWgBD6V\n\nإن كنت مهتمًا بالقطاع غير الربحي، فقناتنا على واتساب تعرض كل ما يخصه: https://lnkd.in/e-7bA5vQ\n\n{hashtag|#|القطاع_غير_الربحي} {hashtag|#|العمل_التطوعي} {hashtag|#|تنمية_الموارد}",
   "via": "buffer",
   "createdAt": "2026-11-30T05:20:17.691Z",
-  "updatedAt": "2026-12-05T20:49:34.316Z",
+  "updatedAt": "2026-12-06T09:34:01.093Z",
   "metrics": [
    {
     "description": "How many people reacted to your post. Includes Like, Celebrate, Support, and more.",
@@ -316,21 +383,21 @@
     "name": "Eng. Rate",
     "type": "engagementRate",
     "unit": "percentage",
-    "value": 1.92
+    "value": 1.91
    },
    {
     "description": "How many times your post was shown on screen. This can include multiple views by the same person. Useful for spotting how often your content gets surfaced.",
     "name": "Impressions",
     "type": "impressions",
     "unit": "count",
-    "value": 1148
+    "value": 1153
    },
    {
     "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
     "name": "Reach",
     "type": "reach",
     "unit": "count",
-    "value": 664
+    "value": 665
    }
   ]
  },
@@ -351,7 +418,7 @@
   "externalLink": "https://www.linkedin.com/feed/update/urn:li:share:7532733934728552448",
   "ideaId": null,
   "isCustomScheduled": true,
-  "metricsUpdatedAt": "2026-12-05T20:49:34.318Z",
+  "metricsUpdatedAt": "2026-12-06T09:34:01.093Z",
   "notificationStatus": null,
   "schedulingType": "automatic",
   "sentAt": "2026-11-29T09:15:21.585Z",
@@ -361,7 +428,7 @@
   "text": "",
   "via": "network",
   "createdAt": "2026-11-29T09:15:21.585Z",
-  "updatedAt": "2026-12-05T20:49:34.318Z",
+  "updatedAt": "2026-12-06T09:34:01.093Z",
   "metrics": [
    {
     "description": "How many people reacted to your post. Includes Like, Celebrate, Support, and more.",
@@ -389,14 +456,14 @@
     "name": "Impressions",
     "type": "impressions",
     "unit": "count",
-    "value": 2065
+    "value": 2066
    },
    {
     "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
     "name": "Reach",
     "type": "reach",
     "unit": "count",
-    "value": 1063
+    "value": 1064
    }
   ]
  },
@@ -418,7 +485,7 @@
   "externalLink": "https://www.linkedin.com/feed/update/urn:li:share:7532745287099154434",
   "ideaId": null,
   "isCustomScheduled": true,
-  "metricsUpdatedAt": "2026-12-05T20:49:34.320Z",
+  "metricsUpdatedAt": "2026-12-06T09:34:01.093Z",
   "notificationStatus": null,
   "schedulingType": "automatic",
   "sentAt": "2026-11-29T10:00:28.658Z",
@@ -428,7 +495,7 @@
   "text": "أي مصادر دخل تناسب طبيعة منظمتك؟\n\nفي دراستنا المحكّمة مع @omaralkhairi على 370 منظمة غير ربحية في 13 منطقة بالمملكة، جاءت «محدودية تنوع مصادر التمويل» في مقدمة التحديات بنسبة 86%، و92% من المنظمات تؤكد أهمية الجمع بين الأدوات التقليدية والمبتكرة.\n\nوترصد الدراسة خمس أدوات تمويل مبتكرة تتجه إليها المنظمات وتوصي بها:\n١. التمويل الجماعي عبر المنصات الرقمية\n٢. الصكوك الوقفية\n٣. التمويل القائم على النتائج\n٤. الشراكات الاستثمارية مع القطاع الخاص\n٥. المتاجر الإلكترونية\n\nو82% من المنظمات ترى أن الأدوات المبتكرة تعزز الاستقلال المالي وتقلل الاعتماد على التبرعات الموسمية؛ فالتوجه نحو الابتكار واضح، لكن التطبيق ما زال محدودًا.\n\nوفي دراستنا «تطوير أدوات تمويل مبتكرة لتعزيز الاستدامة المالية للمنظمات غير الربحية» توصية بإنشاء وحدة للتمويل المبتكر داخل كل منظمة، تتولى تصميم هذه الأدوات وتجربتها.\nhttps://lnkd.in/eTbN-Vwj\n\nإن كنت مهتمًا بالقطاع غير الربحي، فقناتنا على واتساب تعرض كل ما يخصه: https://lnkd.in/e-7bA5vQ\n\n{hashtag|#|الاستدامة_المالية} {hashtag|#|تنمية_الموارد} {hashtag|#|القطاع_غير_الربحي}",
   "via": "buffer",
   "createdAt": "2026-11-29T07:06:01.232Z",
-  "updatedAt": "2026-12-05T20:49:34.320Z",
+  "updatedAt": "2026-12-06T09:34:01.093Z",
   "metrics": [
    {
     "description": "How many people reacted to your post. Includes Like, Celebrate, Support, and more.",
@@ -456,7 +523,7 @@
     "name": "Impressions",
     "type": "impressions",
     "unit": "count",
-    "value": 393
+    "value": 394
    },
    {
     "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
@@ -485,7 +552,7 @@
   "externalLink": "https://www.linkedin.com/feed/update/urn:li:share:7531250433424674818",
   "ideaId": null,
   "isCustomScheduled": true,
-  "metricsUpdatedAt": "2026-12-05T20:49:34.314Z",
+  "metricsUpdatedAt": "2026-12-06T09:34:01.093Z",
   "notificationStatus": null,
   "schedulingType": "automatic",
   "sentAt": "2026-11-25T07:00:27.646Z",
@@ -495,14 +562,14 @@
   "text": "ماذا تعني ميزانية 2027 للقطاع غير الربحي؟\n\nينخفض الإنفاق العام في 2027 بنحو 3%، لكن بيان الميزانية يمنح القطاع غير الربحي حضورًا واضحًا: مشاريع تنموية غير ربحية عبر برنامج «سخاء» تجاوزت 18.9 مليار ريال في 2026، ومستهدفات 2027: أكثر من مليوني متطوع، و43 جمعية تعاونية لكل مليون مواطن، ورفع مساهمة القطاع في الناتج المحلي.\n\nوللمنظمات غير الربحية ثلاث دلالات:\n١. الدعم يتجه إلى الفئات الأكثر استحقاقًا، وقيمة المنظمة في التكامل مع منظومته لا تكرارها.\n٢. قياس الأثر وكفاءة الإنفاق معيار التمويل في المرحلة القادمة.\n٣. التطوع مورد يتنامى، ويحتاج إلى إدارة مؤسسية.\n\nالمنظمات التي تبني استدامتها المالية الآن، لا التي تنتظر الدعم، هي من ستقود المرحلة القادمة.\n\nإن كنت مهتمًا بالقطاع غير الربحي، فقناتنا على واتساب تعرض كل ما يخصه: https://lnkd.in/e-7bA5vQ\n\n{hashtag|#|ميزانية_2027} {hashtag|#|القطاع_غير_الربحي} {hashtag|#|الاستدامة_المالية}",
   "via": "buffer",
   "createdAt": "2026-11-25T03:55:39.698Z",
-  "updatedAt": "2026-12-05T20:49:34.314Z",
+  "updatedAt": "2026-12-06T09:34:01.093Z",
   "metrics": [
    {
     "description": "How many people reacted to your post. Includes Like, Celebrate, Support, and more.",
     "name": "Reactions",
     "type": "reactions",
     "unit": "count",
-    "value": 34
+    "value": 35
    },
    {
     "description": "The number of comments your post received (including nested replies). Shows when your post is starting conversations, not just getting seen.",
@@ -516,21 +583,21 @@
     "name": "Eng. Rate",
     "type": "engagementRate",
     "unit": "percentage",
-    "value": 1.43
+    "value": 1.46
    },
    {
     "description": "How many times your post was shown on screen. This can include multiple views by the same person. Useful for spotting how often your content gets surfaced.",
     "name": "Impressions",
     "type": "impressions",
     "unit": "count",
-    "value": 2450
+    "value": 2467
    },
    {
     "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
     "name": "Reach",
     "type": "reach",
     "unit": "count",
-    "value": 1525
+    "value": 1532
    }
   ]
  },
@@ -552,7 +619,7 @@
   "externalLink": "https://www.linkedin.com/feed/update/urn:li:share:7530873027274833920",
   "ideaId": null,
   "isCustomScheduled": true,
-  "metricsUpdatedAt": "2026-12-05T20:49:34.253Z",
+  "metricsUpdatedAt": "2026-12-06T09:34:01.093Z",
   "notificationStatus": null,
   "schedulingType": "automatic",
   "sentAt": "2026-11-24T06:00:47.060Z",
@@ -562,7 +629,7 @@
   "text": "وصول التبرع ليس نهاية رحلة المتبرع، بل منتصفها.\n\nفي نموذجنا «رحلة المتبرع» يقطع الداعم سبع مراحل، منذ لحظة تعرّفه على الجهة حتى يتحول إلى شريك داعم طويل المدى: ثلاث قبل أول تبرع، وأربع بعده. ولكل مرحلة هدف:\n\n١. الوعي: تعريف المتبرع بالجهة والقضية.\n٢. الاهتمام: تحويل الفضول إلى اهتمام فعلي.\n٣. القرار: تحفيز المتبرع لاتخاذ قرار التبرع.\n٤. التقدير: تعزيز شعوره بقيمة تبرعه.\n٥. المتابعة: إبقاؤه على اتصال بالأثر.\n٦. الولاء: تحويله إلى داعم مستمر.\n٧. الشراكة: بناء علاقة شراكة مستدامة.\n\nوالاستدامة المالية للجمعية تُبنى في المراحل الأربع الأخيرة؛ فهي التي تحوّل المتبرع العابر إلى داعم مستمر يثق في استدامة الأثر، بدل أن تبدأ الجمعية كل موسم من جديد.\n\nوفي النموذج وصف لما يمر به المتبرع في كل مرحلة، قد يكشف لك أين تتوقف علاقة جمعيتك بمتبرعيها. اقرأه كاملًا من إصداراتنا:\nhttps://lnkd.in/eBBgt9UP\n\nإن كنت مهتمًا بالقطاع غير الربحي، فقناتنا على واتساب تعرض كل ما يخصه:\nhttps://lnkd.in/e-7bA5vQ\n\nبأي المراحل الأربع الأخيرة تبدأ جمعيتك؟\n{hashtag|#|رحلة_المتبرع} {hashtag|#|تنمية_الموارد} {hashtag|#|القطاع_غير_الربحي}",
   "via": "buffer",
   "createdAt": "2026-11-24T03:33:41.646Z",
-  "updatedAt": "2026-12-05T20:49:34.253Z",
+  "updatedAt": "2026-12-06T09:34:01.093Z",
   "metrics": [
    {
     "description": "How many people reacted to your post. Includes Like, Celebrate, Support, and more.",
@@ -583,21 +650,21 @@
     "name": "Eng. Rate",
     "type": "engagementRate",
     "unit": "percentage",
-    "value": 1.37
+    "value": 1.36
    },
    {
     "description": "How many times your post was shown on screen. This can include multiple views by the same person. Useful for spotting how often your content gets surfaced.",
     "name": "Impressions",
     "type": "impressions",
     "unit": "count",
-    "value": 801
+    "value": 807
    },
    {
     "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
     "name": "Reach",
     "type": "reach",
     "unit": "count",
-    "value": 530
+    "value": 536
    }
   ]
  },
@@ -665,7 +732,7 @@
   "externalLink": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7530510582936932353",
   "ideaId": null,
   "isCustomScheduled": true,
-  "metricsUpdatedAt": "2026-12-05T20:49:34.322Z",
+  "metricsUpdatedAt": "2026-12-06T09:34:01.093Z",
   "notificationStatus": null,
   "schedulingType": "automatic",
   "sentAt": "2026-11-23T06:00:33.517Z",
@@ -675,7 +742,7 @@
   "text": "تسويق خدمات الجمعيات ومشاريعها يختلف عن التسويق التجاري في طبيعته، ولذلك تواجه فرق التسويق في القطاع غير الربحي تحديات خاصة بها.\n\nفي هذا المقطع من سلسلتنا «المنتج التسويقي» نستعرض أربعة منها:\n١. توصيل الأثر للعميل.\n٢. الإبداع والابتعاد عن التشابه.\n٣. التكلفة العالية للتسويق.\n٤. عدم امتلاك المنافع.\n\nوتشخيص هذه التحديات خطوة أولى قبل بناء أي خطة تسويقية للجمعية.\n\nوإن كان لديك سؤال عن تسويق جمعيتك أو استدامتها المالية، فأداتنا المجانية «اسأل حامد» متاحة في موقعنا عبر زر البحث في كل صفحة:\nhttps://lnkd.in/eXfgxr3x\n\nإن كنت مهتمًا بالقطاع غير الربحي، فقناتنا على واتساب تعرض كل ما يخصه:\nhttps://lnkd.in/e-7bA5vQ\n\n{hashtag|#|التسويق_غير_الربحي} {hashtag|#|القطاع_غير_الربحي} {hashtag|#|تنمية_الموارد}",
   "via": "buffer",
   "createdAt": "2026-11-23T05:29:42.392Z",
-  "updatedAt": "2026-12-05T20:49:34.322Z",
+  "updatedAt": "2026-12-06T09:34:01.093Z",
   "metrics": [
    {
     "description": "How many people reacted to your post. Includes Like, Celebrate, Support, and more.",
@@ -696,42 +763,42 @@
     "name": "Eng. Rate",
     "type": "engagementRate",
     "unit": "percentage",
-    "value": 1.56
+    "value": 1.54
    },
    {
     "description": "How many times your post was shown on screen. This can include multiple views by the same person. Useful for spotting how often your content gets surfaced.",
     "name": "Impressions",
     "type": "impressions",
     "unit": "count",
-    "value": 256
+    "value": 259
    },
    {
     "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
     "name": "Reach",
     "type": "reach",
     "unit": "count",
-    "value": 159
+    "value": 160
    },
    {
     "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
     "name": "Video Views",
     "type": "views",
     "unit": "count",
-    "value": 49
+    "value": 50
    },
    {
     "description": "Total time watched in minutes",
     "name": "Watch Time (min)",
     "type": "totalTimeWatched",
     "unit": "count",
-    "value": 9.34
+    "value": 9.45
    },
    {
     "description": "Unique Viewers",
     "name": "Unique Viewers",
     "type": "viewers",
     "unit": "count",
-    "value": 48
+    "value": 49
    }
   ]
  },
@@ -753,7 +820,7 @@
   "externalLink": "https://www.linkedin.com/feed/update/urn:li:share:7530148167196246016",
   "ideaId": null,
   "isCustomScheduled": true,
-  "metricsUpdatedAt": "2026-12-05T20:49:34.437Z",
+  "metricsUpdatedAt": "2026-12-06T09:34:01.094Z",
   "notificationStatus": null,
   "schedulingType": "automatic",
   "sentAt": "2026-11-22T06:00:26.991Z",
@@ -763,7 +830,7 @@
   "text": "قاعدة المتبرعين الشهريين: من خيار في نموذج التبرع إلى برنامج مؤسسي\n\nتضيف منظمات غير ربحية كثيرة خيار التبرع الشهري إلى منصاتها، ثم تنتظر أن تنمو قاعدته تلقائيًا. غير أن الخيار وحده لا يبني قاعدة؛ فالمتبرع الشهري يلتزم دون مقابل فوري، ويستمر بقدر ما يرى من قيمة التزامه.\n\nوفي دليلنا «الدعم المستدام: كيف تبني قاعدة متبرعيك الشهريين» خمس ممارسات عملية لبنائها:\n\n١. وضوح الدعوة\nزر مخصص للتبرع الشهري في الصفحة الرئيسة، وتجربة تبرع ميسّرة بأقل عدد من الخطوات.\n\n٢. صياغة الطلب\nيُعرض التبرع الشهري توزيعًا للمبلغ نفسه على العام؛ فمن يتبرع بـ١٢٠٠ ريال مرة واحدة يُدعى إلى ١٠٠ ريال شهريًا، لا إلى تكرار المبلغ كل شهر.\n\n٣. انتظام التحصيل\nالاقتطاع الشهري من الحساب البنكي أثبت من البطاقة، فبيانات البطاقات تتغير بانتهاء صلاحيتها أو فقدانها، فيتوقف التبرع دون قرار من المتبرع.\n\n٤. إدارة العلاقة\nشريحة مستقلة للمتبرعين الشهريين ببرنامج ذي هوية مميزة، ورسالة شكر فورية بدل الإيصال المعتاد، وسبع نقاط تواصل ذات معنى في العام على الأقل.\n\n٥. توقيت الحملة\nإطلاق حملة التحويل إلى التبرع الشهري مطلع العام، حين يعيد كثيرون تقييم ميزانياتهم، بسلسلة من خمس رسائل لمن تبرعوا مرة واحدة خلال العام المنصرم.\n\nوالنتيجة دخل منتظم يتيح للمنظمة تخطيطًا أفضل، واستجابة أسرع، وأداءً أكثر اتساقًا.\n\nويختم الدليل بقائمة تحقق من سبع خطوات، يقيس بها فريق تنمية الموارد جاهزية برنامجه. اقرؤوه كاملًا في موقعنا:\nhttps://lnkd.in/ev8DgiFe\n\nإن كنت مهتمًا بالقطاع غير الربحي، فقناتنا على واتساب تعرض كل ما يخصه:\nhttps://lnkd.in/e-7bA5vQ\n\n{hashtag|#|التبرع_الشهري} {hashtag|#|الاستدامة_المالية} {hashtag|#|القطاع_غير_الربحي} {hashtag|#|تنمية_الموارد}",
   "via": "buffer",
   "createdAt": "2026-11-22T04:54:05.700Z",
-  "updatedAt": "2026-12-05T20:49:34.437Z",
+  "updatedAt": "2026-12-06T09:34:01.094Z",
   "metrics": [
    {
     "description": "How many people reacted to your post. Includes Like, Celebrate, Support, and more.",
@@ -784,21 +851,21 @@
     "name": "Eng. Rate",
     "type": "engagementRate",
     "unit": "percentage",
-    "value": 1.4
+    "value": 1.38
    },
    {
     "description": "How many times your post was shown on screen. This can include multiple views by the same person. Useful for spotting how often your content gets surfaced.",
     "name": "Impressions",
     "type": "impressions",
     "unit": "count",
-    "value": 788
+    "value": 795
    },
    {
     "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
     "name": "Reach",
     "type": "reach",
     "unit": "count",
-    "value": 550
+    "value": 555
    }
   ]
  },
@@ -819,7 +886,7 @@
   "externalLink": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7527968839582564352",
   "ideaId": null,
   "isCustomScheduled": true,
-  "metricsUpdatedAt": "2026-12-05T20:49:34.284Z",
+  "metricsUpdatedAt": "2026-12-06T09:34:01.094Z",
   "notificationStatus": null,
   "schedulingType": "automatic",
   "sentAt": "2026-11-16T05:40:34.359Z",
@@ -829,7 +896,7 @@
   "text": "مقال شهر نوفمبر  من نشرة «الاستدامة المالية» نوضح لماذا يجب أن يكون الدخل غير المقيّد أولوية استراتيجية، وما النسبة التي نوصي بها، وكيف ترفعها منظمتك ربعًا بعد ربع.\nقراءة ممتعة 📝\n{hashtag|#|الاستدامة_المالية} {hashtag|#|القطاع_غير_الربحي} {hashtag|#|الدخل_غير_المقيد}",
   "via": "network",
   "createdAt": "2026-11-16T05:40:34.359Z",
-  "updatedAt": "2026-12-05T20:49:34.284Z",
+  "updatedAt": "2026-12-06T09:34:01.094Z",
   "metrics": [
    {
     "description": "How many people reacted to your post. Includes Like, Celebrate, Support, and more.",
@@ -850,14 +917,14 @@
     "name": "Eng. Rate",
     "type": "engagementRate",
     "unit": "percentage",
-    "value": 1.9
+    "value": 1.88
    },
    {
     "description": "How many times your post was shown on screen. This can include multiple views by the same person. Useful for spotting how often your content gets surfaced.",
     "name": "Impressions",
     "type": "impressions",
     "unit": "count",
-    "value": 631
+    "value": 637
    },
    {
     "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
@@ -885,7 +952,7 @@
   "externalLink": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7526541966617210880",
   "ideaId": null,
   "isCustomScheduled": true,
-  "metricsUpdatedAt": "2026-12-05T20:49:34.266Z",
+  "metricsUpdatedAt": "2026-12-06T09:34:01.094Z",
   "notificationStatus": null,
   "schedulingType": "automatic",
   "sentAt": "2026-11-12T07:10:50.639Z",
@@ -895,7 +962,7 @@
   "text": "القيم نفسها\n   بتعبيرٍ جديد.\n\nهويتنا 🔸🔹\n‫{hashtag|#|استدامة_العطاء}‬\n‫{hashtag|#|القطاع_غير_الربحي}‬",
   "via": "network",
   "createdAt": "2026-11-12T07:10:41.411Z",
-  "updatedAt": "2026-12-05T20:49:34.266Z",
+  "updatedAt": "2026-12-06T09:34:01.094Z",
   "metrics": [
    {
     "description": "How many people reacted to your post. Includes Like, Celebrate, Support, and more.",
@@ -973,7 +1040,7 @@
   "externalLink": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7526194849696501760",
   "ideaId": null,
   "isCustomScheduled": true,
-  "metricsUpdatedAt": "2026-12-05T20:49:34.302Z",
+  "metricsUpdatedAt": "2026-12-06T09:34:01.094Z",
   "notificationStatus": null,
   "schedulingType": "automatic",
   "sentAt": "2026-11-11T08:11:22.656Z",
@@ -983,7 +1050,7 @@
   "text": "اليوم بحمد الله، 11/11، تنطلق هويتنا الجديدة 🔸🔹\n\nهويةٌ تعبّر عن قيمنا: الاستدامة، والأثر، والوضوح، والمعرفة العملية.\n\nومعها نُطلق مرجعًا للقطاع غير الربحي:\nموقعٌ إلكتروني يجمع إصداراتنا، ومحتوانا المعرفي، وأدلتنا، ودوراتنا في مكانٍ واحد، لكل من يعمل على استدامة منظمته.⬇️\n\nhttps://hamedalthiabi.com/\n\nعشرون عامًا ونحن في الميدان..\nواليوم صار للميدان عنوان.\n\n{hashtag|#|استدامة_العطاء} وأثرٌ يمتد\n\n{hashtag|#|القطاع_غير_الربحي}",
   "via": "buffer",
   "createdAt": "2026-11-11T02:20:25.232Z",
-  "updatedAt": "2026-12-05T20:49:34.302Z",
+  "updatedAt": "2026-12-06T09:34:01.094Z",
   "metrics": [
    {
     "description": "How many people reacted to your post. Includes Like, Celebrate, Support, and more.",
@@ -1011,14 +1078,14 @@
     "name": "Impressions",
     "type": "impressions",
     "unit": "count",
-    "value": 10533
+    "value": 10535
    },
    {
     "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
     "name": "Reach",
     "type": "reach",
     "unit": "count",
-    "value": 8012
+    "value": 8011
    },
    {
     "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
@@ -1060,7 +1127,7 @@
   "externalLink": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7525849214451597312",
   "ideaId": null,
   "isCustomScheduled": true,
-  "metricsUpdatedAt": "2026-12-05T20:49:34.306Z",
+  "metricsUpdatedAt": "2026-12-06T09:34:01.094Z",
   "notificationStatus": null,
   "schedulingType": "automatic",
   "sentAt": "2026-11-10T09:18:06.856Z",
@@ -1070,7 +1137,7 @@
   "text": "11/11/2026\n11:11 am 🔸🔹",
   "via": "network",
   "createdAt": "2026-11-10T09:17:56.409Z",
-  "updatedAt": "2026-12-05T20:49:34.306Z",
+  "updatedAt": "2026-12-06T09:34:01.094Z",
   "metrics": [
    {
     "description": "How many people reacted to your post. Includes Like, Celebrate, Support, and more.",
@@ -1147,7 +1214,7 @@
   "externalLink": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7525123880596832256",
   "ideaId": null,
   "isCustomScheduled": true,
-  "metricsUpdatedAt": "2026-12-05T20:49:34.330Z",
+  "metricsUpdatedAt": "2026-12-06T09:34:01.094Z",
   "notificationStatus": null,
   "schedulingType": "automatic",
   "sentAt": "2026-11-08T09:15:49.687Z",
@@ -1157,7 +1224,7 @@
   "text": "‏قـريـبـًا 👀\n‏      انتـظـرونــا…",
   "via": "network",
   "createdAt": "2026-11-08T09:15:43.364Z",
-  "updatedAt": "2026-12-05T20:49:34.330Z",
+  "updatedAt": "2026-12-06T09:34:01.094Z",
   "metrics": [
    {
     "description": "How many people reacted to your post. Includes Like, Celebrate, Support, and more.",
@@ -1235,7 +1302,7 @@
   "externalLink": "https://www.linkedin.com/feed/update/urn:li:share:7524491336352415744",
   "ideaId": null,
   "isCustomScheduled": false,
-  "metricsUpdatedAt": "2026-12-05T20:49:34.264Z",
+  "metricsUpdatedAt": "2026-12-06T09:34:01.094Z",
   "notificationStatus": null,
   "schedulingType": "automatic",
   "sentAt": "2026-11-06T15:22:13.385Z",
@@ -1245,7 +1312,7 @@
   "text": "خمس أدوات تمويل مبتكرة تتجه إليها المنظمات غير الربحية، ترصدها دراستنا مع @omaralkhairi وتوصي بها:\n\n١. التمويل الجماعي عبر المنصات الرقمية\n٢. الصكوك الوقفية\n٣. التمويل القائم على النتائج\n٤. الشراكات الاستثمارية مع القطاع الخاص\n٥. المتاجر الإلكترونية\n\nو82% من المنظمات ترى أن هذه الأدوات تعزز استقلالها المالي وتقلل اعتمادها على التبرعات الموسمية، لكن تطبيقها ما زال محدودًا.\n\nوتوصي الدراسة بإنشاء وحدة للتمويل المبتكر داخل كل منظمة، تتولى تصميم هذه الأدوات وتجربتها.\n\nأيّ هذه الأدوات جرّبتها منظمتكم؟\n\nالدراسة كاملة: https://lnkd.in/dcvRDhsM\n{hashtag|#|تمويل_يدوم} {hashtag|#|التمويل_المبتكر} {hashtag|#|القطاع_غير_الربحي}",
   "via": "buffer",
   "createdAt": "2026-11-06T15:21:51.342Z",
-  "updatedAt": "2026-12-05T20:49:34.264Z",
+  "updatedAt": "2026-12-06T09:34:01.094Z",
   "metrics": [
    {
     "description": "How many people reacted to your post. Includes Like, Celebrate, Support, and more.",

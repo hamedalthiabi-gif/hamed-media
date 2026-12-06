@@ -1,5 +1,79 @@
 [
  {
+  "id": "6b14d548917a597feb834be9",
+  "allowedActions": [
+   "viewPost",
+   "sharePostLink",
+   "copyPostLink",
+   "updatePostTags",
+   "addPostNote",
+   "duplicatePost",
+   "updateShopGridLink"
+  ],
+  "channelId": "6a4bdb9c4048344628775568",
+  "channelService": "twitter",
+  "contentItemId": null,
+  "dueAt": "2026-12-06T09:30:00.000Z",
+  "externalLink": "https://x.com/381671037/status/2129508680097829166",
+  "ideaId": null,
+  "isCustomScheduled": true,
+  "metricsUpdatedAt": "2026-12-06T09:30:20.783Z",
+  "notificationStatus": null,
+  "schedulingType": "automatic",
+  "sentAt": "2026-12-06T09:30:08.661Z",
+  "sharedNow": false,
+  "shareMode": "customScheduled",
+  "status": "sent",
+  "text": "📩 رسالتان للمانحين أنفسهم:\nقصة أسرة تجاوزت أزمتها، وحاجة عاجلة لم تُحل بعد\n📊 الثانية جمعت ٨ أضعاف الأولى\n📘 «سرد القصص من أجل الفعل»: https://hamedalthiabi.com/pubs/pub02.pdf?utm_source=x&utm_medium=social&utm_campaign=site-content\n💬 إن كنت مهتمًا بالقطاع غير الربحي، فقناتنا على واتساب تعرض كل ما يخصه: https://whatsapp.com/channel/0029VaDG6R49Gv7Okjpy860R\n#التسويق_الخيري",
+  "via": "buffer",
+  "createdAt": "2026-12-06T03:23:52.603Z",
+  "updatedAt": "2026-12-06T09:30:20.783Z",
+  "metrics": [
+   {
+    "description": "Also called Likes on X. This shows how many people reacted to your post.",
+    "name": "Reactions",
+    "type": "reactions",
+    "unit": "count",
+    "value": 0
+   },
+   {
+    "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+    "name": "Comments",
+    "type": "comments",
+    "unit": "count",
+    "value": 0
+   },
+   {
+    "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+    "name": "Eng. Rate",
+    "type": "engagementRate",
+    "unit": "percentage",
+    "value": 0
+   },
+   {
+    "description": "Also called Retweets on X. This shows how many times your post was reposted by others. A sign your content is reaching beyond your immediate audience.",
+    "name": "Reposts",
+    "type": "reposts",
+    "unit": "count",
+    "value": 0
+   },
+   {
+    "description": "How many times your post was shown on screen. This can include multiple views by the same person. Useful for spotting how often your content gets surfaced.",
+    "name": "Impressions",
+    "type": "impressions",
+    "unit": "count",
+    "value": 0
+   },
+   {
+    "description": "How many times people clicked on your post or link. Shows when your content drives action beyond the channel it's on.",
+    "name": "Clicks",
+    "type": "clicks",
+    "unit": "count",
+    "value": 0
+   }
+  ]
+ },
+ {
   "id": "6b13da9189d0ac7b0f792e04",
   "allowedActions": [
    "viewPost",
@@ -2577,80 +2651,6 @@
     "type": "clicks",
     "unit": "count",
     "value": 51
-   }
-  ]
- },
- {
-  "id": "6ad9d96a07f6cdd34b0ede44",
-  "allowedActions": [
-   "viewPost",
-   "sharePostLink",
-   "copyPostLink",
-   "updatePostTags",
-   "addPostNote",
-   "duplicatePost",
-   "updateShopGridLink"
-  ],
-  "channelId": "6a4bdb9c4048344628775568",
-  "channelService": "twitter",
-  "contentItemId": null,
-  "dueAt": "2026-10-22T09:37:46.453Z",
-  "externalLink": "https://x.com/381671037/status/2113203151750758447",
-  "ideaId": null,
-  "isCustomScheduled": false,
-  "metricsUpdatedAt": "2026-11-11T04:07:43.369Z",
-  "notificationStatus": null,
-  "schedulingType": "automatic",
-  "sentAt": "2026-10-22T09:37:47.731Z",
-  "sharedNow": true,
-  "shareMode": "shareNow",
-  "status": "sent",
-  "text": "الشكر ليس سطرًا في ختام الحملة، بل بداية العلاقة.\nفكّر فيه من البداية: كيف ستشكر متبرعيك؟ وكيف تربطهم بمن وصله أثر عطائهم؟\nفكلما ارتبط المتبرع بالمستفيد مباشرة، كان الأثر أكبر.\n📘 دليل «التسويق للمنظمات غير الربحية»:\nhttps://darb-hub.com/ar/pdf-files/%d8%af%d9%84%d9%8a%d9%84-%d8%a7%d9%84%d8%aa%d8%b3%d9%88%d9%8a%d9%82-%d9%84%d9%84%d9%85%d9%86%d8%b8%d9%85%d8%a7%d8%aa-%d8%ba%d9%8a%d8%b1-%d8%a7%d9%84%d8%b1%d8%a8%d8%ad%d9%8a%d8%a9/\n#القطاع_غير_الربحي #تجربة_المتبرع",
-  "via": "buffer",
-  "createdAt": "2026-10-22T09:37:46.383Z",
-  "updatedAt": "2026-11-11T04:07:43.369Z",
-  "metrics": [
-   {
-    "description": "Also called Likes on X. This shows how many people reacted to your post.",
-    "name": "Reactions",
-    "type": "reactions",
-    "unit": "count",
-    "value": 21
-   },
-   {
-    "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
-    "name": "Comments",
-    "type": "comments",
-    "unit": "count",
-    "value": 0
-   },
-   {
-    "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
-    "name": "Eng. Rate",
-    "type": "engagementRate",
-    "unit": "percentage",
-    "value": 6.19
-   },
-   {
-    "description": "Also called Retweets on X. This shows how many times your post was reposted by others. A sign your content is reaching beyond your immediate audience.",
-    "name": "Reposts",
-    "type": "reposts",
-    "unit": "count",
-    "value": 4
-   },
-   {
-    "description": "How many times your post was shown on screen. This can include multiple views by the same person. Useful for spotting how often your content gets surfaced.",
-    "name": "Impressions",
-    "type": "impressions",
-    "unit": "count",
-    "value": 2002
-   },
-   {
-    "description": "How many times people clicked on your post or link. Shows when your content drives action beyond the channel it's on.",
-    "name": "Clicks",
-    "type": "clicks",
-    "unit": "count",
-    "value": 32
    }
   ]
  }
