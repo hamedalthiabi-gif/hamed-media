@@ -5,9 +5,7 @@ on:
   push:
     branches: [main]
     paths:
-      - "hamed-site/new/**"
-      - "hamed-site/vid/**"
-      - "hamed-site/*.webp"
+      - "hamed-site/live/**"
 
 permissions:
   contents: read
@@ -25,14 +23,8 @@ jobs:
       - name: تجهيز ملفات الموقع
         run: |
           set -e
-          S=hamed-site
-          rm -rf dist && mkdir -p dist/img dist/pubs dist/vid
-          cp -r $S/live/. dist/
-          cp $S/aw-*.webp dist/img/ 2>/dev/null || true
-          cp $S/cover*.webp dist/pubs/ 2>/dev/null || true
-          cp -r $S/vid/. dist/vid/ 2>/dev/null || true
-          cp $S/new/index.html dist/index.html
-          for f in logo_navy.png logo_white.png og.png; do [ -f $S/new/$f ] && cp $S/new/$f dist/$f; done
+          # hamed-site/live is the full published site (taken from the Netlify deploy of 17 Nov 2026); deploy it as is
+          rm -rf dist && cp -r hamed-site/live dist
           du -sh dist
 
       - name: التحقق من وجود كل ملفات الصفحة
