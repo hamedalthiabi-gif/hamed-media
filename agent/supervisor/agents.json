@@ -301,22 +301,23 @@
       ]
     },
     {
-      "key": "bosla-content-daily",
-      "name": "وكيل محتوى بوصلة (يومي)",
+      "key": "strategy-quarterly",
+      "name": "وكيل الخطة الاستراتيجية ٢٠٢٧",
       "kind": "scheduled",
-      "trigger": "trig_01Qa5qpbpSoakY6tnWEhAevF",
-      "every": "daily",
-      "max_gap_hours": 26,
+      "trigger": "trig_01LzRhgAwi8RFgXMJVi7if9X",
+      "every": "quarterly-3",
+      "max_gap_hours": 2210,
       "instructions": "نص المهمة",
-      "role": "يبحث يوميًا عن فرص تعلّم وفعاليات القطاع غير الربحي ويضيفها اقتراحات في site/suggestions.json بمستودع بوصلة",
-      "check": "نجاح التشغيل، صحة JSON، لا تكرار مع وكيل بوصلة الأسبوعي، ١٠ عناصر على الأكثر",
+      "role": "يقيس كل ربع مؤشرات الخطة الاستراتيجية ٢٠٢٧ ويضيف صف المتابعة في المستند",
+      "check": "تقرير agent/company/reports/strategy-<السنة>-Q<n>.md، لا تعديل للأهداف",
       "employee": [
-        "bosla-data"
+        "strategy"
       ]
     }
   ],
   "retired": {
     "trig_01JRwNVKpfzuubDNGqb35M9X": "جدولة Buffer عبر Zapier (موقوفة، حلّ محلها buffer.yml)",
-    "trig_01PhuCaJcZLjiX9u7FZismxk": "نشر المحتوى في موعده (موقوفة)"
+    "trig_01PhuCaJcZLjiX9u7FZismxk": "نشر المحتوى في موعده (موقوفة)",
+    "trig_01Qa5qpbpSoakY6tnWEhAevF": "وكيل محتوى بوصلة اليومي (أوقفته تغريد ١٣ ديسمبر، يكفي الأسبوعي)"
   }
 }

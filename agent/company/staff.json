@@ -158,8 +158,7 @@
       "mode": "مجدول كل أحد 7:44 ص",
       "card": "agent/company/staff/bosla-data.md",
       "agents": [
-        "bosla-content",
-        "bosla-content-daily"
+        "bosla-content"
       ],
       "trigger": "trig_013DjJxNsrDr8eczWikuANEA"
     },
@@ -300,6 +299,18 @@
       "card": "agent/company/staff/spaces.md",
       "agents": [],
       "trigger": ""
+    },
+    {
+      "key": "strategy",
+      "name": "مخطط الاستراتيجية",
+      "dept": "الإدارة العليا",
+      "status": "جديد",
+      "mode": "مجدول ربع سنوي يوم ٣ (يناير، أبريل، يوليو، أكتوبر) 10:23 ص",
+      "card": "agent/company/staff/strategy.md",
+      "agents": [
+        "strategy-quarterly"
+      ],
+      "trigger": "trig_01LzRhgAwi8RFgXMJVi7if9X"
     }
   ]
 }
