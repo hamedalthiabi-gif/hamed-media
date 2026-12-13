@@ -1,5 +1,97 @@
 [
  {
+  "id": "6b1e8f0774fb1334094f1f21",
+  "allowedActions": [
+   "viewPost",
+   "sharePostLink",
+   "copyPostLink",
+   "updatePostTags",
+   "addPostNote",
+   "duplicatePost",
+   "updateShopGridLink"
+  ],
+  "channelId": "6a4bdb7040483446287754cf",
+  "channelService": "linkedin",
+  "contentItemId": null,
+  "dueAt": "2026-12-13T15:00:00.000Z",
+  "externalLink": "https://www.linkedin.com/feed/update/urn:li:share:7537894436421324800",
+  "ideaId": null,
+  "isCustomScheduled": true,
+  "metricsUpdatedAt": "2026-12-13T12:26:47.818Z",
+  "notificationStatus": null,
+  "schedulingType": "automatic",
+  "sentAt": "2026-12-13T15:01:21.432Z",
+  "sharedNow": false,
+  "shareMode": "customScheduled",
+  "status": "sent",
+  "text": "ما الذي تحتاج أن تعرفه لتقنع الجميع بقضية منظمتك؟ 📘\n\nعلى هذا السؤال بنينا كتابنا الجديد «التسويق غير الربحي: كيف تقنع الجميع بقضيتك؟»، في ستة أجزاء تأخذ القارئ من الفهم إلى التطبيق:\n\n١. الأسس: مدخل إلى التسويق الخيري، والمتبرع: لماذا يعطي وكيف يقرر، والمزيج التسويقي الخيري، والتسويق الاجتماعي وتغيير السلوك.\n٢. السوق ومصادر التمويل: البحث التسويقي، وأسواق التبرع وكيف نختارها، والتسويق لتنويع مصادر الإيراد، وكبار المانحين والمنح والشراكات.\n٣. المنتج والعلامة: تصميم المنتج التسويقي، والعلامة الخيرية والهوية.\n٤. التنفيذ: التسويق الرقمي، والمحتوى والسرد القصصي، والحملة الموسمية من التخطيط إلى الإغلاق، وتجربة المتبرع واستبقاؤه.\n٥. القياس والحوكمة: قياس الأثر، والإطار النظامي والأخلاقي، وفريق التسويق والمسوّق الناجح.\n٦. التطبيق: دراسات حالة.\n\n🧰 وفي ملاحقه نماذج عملية، ومقياس للنضج التسويقي للجمعية.\n\n📍 متاح الآن في ركن المؤلف السعودي بمعرض الرياض الدولي للكتاب، حرم جامعة الملك سعود، حتى ١٩ ديسمبر، والنسخ محدودة.\n\nأي هذه الأجزاء تحتاجه منظمتك أكثر اليوم؟\n\nإن كنت مهتمًا بالقطاع غير الربحي، فقناتنا على واتساب تعرض كل ما يخصه: https://whatsapp.com/channel/0029VaDG6R49Gv7Okjpy860R\n\n#معرض_الرياض_الدولي_للكتاب #التسويق_غير_الربحي #القطاع_غير_الربحي",
+  "via": "buffer",
+  "createdAt": "2026-12-13T12:26:47.543Z",
+  "updatedAt": "2026-12-13T12:26:47.826Z",
+  "metrics": [
+   {
+    "description": "How many people reacted to your post. Includes Like, Celebrate, Support, and more.",
+    "name": "Reactions",
+    "type": "reactions",
+    "unit": "count",
+    "value": 0
+   },
+   {
+    "description": "The number of comments your post received (including nested replies). Shows when your post is starting conversations, not just getting seen.",
+    "name": "Comments",
+    "type": "comments",
+    "unit": "count",
+    "value": 0
+   }
+  ]
+ },
+ {
+  "id": "6b1e47654e5641fbcca93967",
+  "allowedActions": [
+   "viewPost",
+   "sharePostLink",
+   "copyPostLink",
+   "updatePostTags",
+   "addPostNote",
+   "duplicatePost",
+   "updateShopGridLink"
+  ],
+  "channelId": "6a4bdb7040483446287754cf",
+  "channelService": "linkedin",
+  "contentItemId": null,
+  "dueAt": "2026-12-13T08:00:00.000Z",
+  "externalLink": "https://www.linkedin.com/feed/update/urn:li:share:7537788578916044800",
+  "ideaId": null,
+  "isCustomScheduled": true,
+  "metricsUpdatedAt": "2026-12-13T07:21:09.957Z",
+  "notificationStatus": null,
+  "schedulingType": "automatic",
+  "sentAt": "2026-12-13T08:00:42.967Z",
+  "sharedNow": false,
+  "shareMode": "customScheduled",
+  "status": "sent",
+  "text": "الكلفة التي لم تظهر في ميزانية جمعيتك… ظهرت الآن. 📌\n\nمنذ نحو عشر سنوات أتاح برنامج «التوطين من خلال الاستثمار الاجتماعي» لمنشآت القطاع الخاص أن تقدّم خدمات موظفيها السعوديين للجهات غير الربحية، بما لا يتجاوز ١٠٪ من سعوديي المنشأة، مع احتسابهم في «نطاقات»، على أن تدفع المنشأة رواتبهم مدة لا تقل عن سنة ولا تتجاوز سنتين.\n\nوفي ٢٥ نوفمبر ٢٠٢٦ ألغته وزارة الموارد البشرية والتنمية الاجتماعية بالقرار ١١٠٥٥٠، بعد رصد ممارسات غير نظامية لدى بعض المنشآت.\n\n📊 الأثر المباشر على الجمعيات المستفيدة: رواتب كانت خارج ميزانيتها تنتقل إليها، أو تخسر الكفاءة نفسها. ويأتي ذلك في قطاع بلغت مصروفاته ٦٩٫٧ مليار ريال في ٢٠٢٥ بنمو ١٤٫٧٪، بحسب ما نقلته صحيفة الوطن عن بيانات الهيئة العامة للإحصاء.\n\nوالقراءة المهنية: الموظف الذي تدفع راتبه جهة أخرى دعمٌ عيني مؤقت، لا جزء من هيكل الجمعية. ومن بنى عليه وظائفه الأساسية بنى تشغيله على مورد لا يملكه.\n\n🧭 ثلاث خطوات قبل اعتماد موازنة ٢٠٢٧:\n١. احسب الكلفة الحقيقية لفريقك، بما فيها الوظائف الممولة من خارج ميزانيتك.\n٢. افصل الوظائف الأساسية عن المساندة، واربط الأساسية بإيراد متكرر تملكه الجمعية.\n٣. حمّل مقترحات المنح والشراكات حصتها العادلة من التكاليف التشغيلية.\n\n📍 وقبل أن تبدأ: مؤشر الصمود المالي في موقعنا، عشرة أسئلة عن مصادر الدخل والموسمية والاحتياطيات، تخرج منها بدرجة من ١٠٠ وأضعف نقطة لديك: https://hamedalthiabi.com/?utm_source=linkedin&utm_medium=social&utm_campaign=site-content#readiness\n\nكيف تتعامل جمعيتكم مع هذا القرار؟\n\nإن كنت مهتمًا بالقطاع غير الربحي، فقناتنا على واتساب تعرض كل ما يخصه: https://whatsapp.com/channel/0029VaDG6R49Gv7Okjpy860R\n\n#القطاع_غير_الربحي #الاستدامة_المالية #التوطين #نطاقات",
+  "via": "buffer",
+  "createdAt": "2026-12-13T07:21:09.827Z",
+  "updatedAt": "2026-12-13T07:21:09.969Z",
+  "metrics": [
+   {
+    "description": "How many people reacted to your post. Includes Like, Celebrate, Support, and more.",
+    "name": "Reactions",
+    "type": "reactions",
+    "unit": "count",
+    "value": 0
+   },
+   {
+    "description": "The number of comments your post received (including nested replies). Shows when your post is starting conversations, not just getting seen.",
+    "name": "Comments",
+    "type": "comments",
+    "unit": "count",
+    "value": 0
+   }
+  ]
+ },
+ {
   "id": "6b18e5136c8b830c75fff062",
   "allowedActions": [
    "viewPost",
@@ -2330,52 +2422,6 @@
     "type": "reach",
     "unit": "count",
     "value": 1630
-   }
-  ]
- },
- {
-  "id": "6ae0d2e342e270ef9603434c",
-  "allowedActions": [
-   "viewPost",
-   "sharePostLink",
-   "copyPostLink",
-   "updatePostTags",
-   "addPostNote",
-   "duplicatePost",
-   "updateShopGridLink"
-  ],
-  "channelId": "6a4bdb7040483446287754cf",
-  "channelService": "linkedin",
-  "contentItemId": null,
-  "dueAt": "2026-10-29T10:00:00.000Z",
-  "externalLink": "https://www.linkedin.com/feed/update/urn:li:share:7521511602781696000",
-  "ideaId": null,
-  "isCustomScheduled": true,
-  "metricsUpdatedAt": null,
-  "notificationStatus": null,
-  "schedulingType": "automatic",
-  "sentAt": "2026-10-29T10:01:49.688Z",
-  "sharedNow": false,
-  "shareMode": "customScheduled",
-  "status": "sent",
-  "text": "من نتائج دراستنا مع @omaralkhairi على 370 منظمة غير ربحية:\n39% من الجمعيات لا تملك أي احتياطي مالي لمواجهة الأزمات، وأغلب من يملكه لا يتجاوز احتياطيه 10% من ميزانيته التشغيلية.\n\nوالاحتياطي ليس رفاهية إدارية؛ إنه ما يفصل بين جمعية تتعثر عند أول أزمة، وجمعية تواصل خدمة مستفيديها.\n\nكم تمثل نسبة الاحتياطي في ميزانية منظمتكم؟\n\n#تمويل_يدوم #الاستدامة_المالية #القطاع_غير_الربحي",
-  "via": "buffer",
-  "createdAt": "2026-10-27T16:35:47.366Z",
-  "updatedAt": "2026-10-27T16:35:47.801Z",
-  "metrics": [
-   {
-    "description": "How many people reacted to your post. Includes Like, Celebrate, Support, and more.",
-    "name": "Reactions",
-    "type": "reactions",
-    "unit": "count",
-    "value": 0
-   },
-   {
-    "description": "The number of comments your post received (including nested replies). Shows when your post is starting conversations, not just getting seen.",
-    "name": "Comments",
-    "type": "comments",
-    "unit": "count",
-    "value": 0
    }
   ]
  }
