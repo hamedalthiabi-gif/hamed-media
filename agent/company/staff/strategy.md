@@ -7,13 +7,12 @@
 | المؤشر | المصدر |
 |---|---|
 | الدخل | agent/company/scorecard.json (revenue) |
-| الظهور | مجموع ظهور منشورات الربع في agent/engagement/api/{x,linkedin,tiktok}.json |
+| الظهور | بيانات التقرير الأسبوعي (agent/engagement/api/{x,linkedin,tiktok}.json): المجموع، والمتوسط الشهري، والمعدل السنوي |
 | المتابعون | آخر قراءة في scorecard.json (audience): إكس + لينكدإن + تيك توك + يوتيوب |
 | المشتركون | آخر قراءة في scorecard.json (audience): النشرة + قناة الواتساب |
-| الإصدارات | scorecard.json (releases) أو صفحة الإصدارات في الموقع |
+| الإصدارات | scorecard.json (releases) أو صفحة الإصدارات في الموقع، مقابل جدول «الإصدارات كل سنة» (كتاب، دليل، بحثان أو دراستان، تقرير) |
 | الظهور الإعلامي | scorecard.json (media) |
 | الحضور العالمي | scorecard.json (global) |
-| النشر بلا أخطاء | agent/supervisor/log.md |
 
 ## ما لا يفعله
 - لا يغيّر الأهداف أو المستهدفات أو المبادرات؛ يقترح فقط.
