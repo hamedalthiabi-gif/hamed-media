@@ -2,9 +2,33 @@
   "revenue_2026_estimate_sar": 500000,
   "revenue": [],
   "audience": [
-    {"date": "2026-12-13", "x": 7272, "linkedin": 6855, "tiktok": 653, "youtube": 29, "newsletter": 2987, "whatsapp_channel": 1760}
+    {
+      "date": "2026-12-13",
+      "x": 7272,
+      "linkedin": 6855,
+      "tiktok": 653,
+      "youtube": 29,
+      "newsletter": 2987,
+      "whatsapp_channel": 1760
+    }
   ],
   "media": [],
   "global": [],
-  "releases": []
+  "releases": [
+    {
+      "year": 2026,
+      "type": "دراسة",
+      "title": "تطوير أدوات تمويل مبتكرة لتعزيز الاستدامة المالية للمنظمات غير الربحية"
+    },
+    {
+      "year": 2026,
+      "type": "كتاب",
+      "title": "التسويق غير الربحي: كيف تقنع الجميع بقضيتك؟"
+    },
+    {
+      "year": 2026,
+      "type": "دليل",
+      "title": "الجمعيات إلى شركات المسؤولية الاجتماعية: من طلب التبرع إلى عرض الشراكة"
+    }
+  ]
 }
