@@ -8,8 +8,7 @@
 |---|---|
 | الدخل | agent/company/scorecard.json (revenue) |
 | الظهور | بيانات التقرير الأسبوعي (agent/engagement/api/{x,linkedin,tiktok}.json): المجموع، والمتوسط الشهري، والمعدل السنوي |
-| المتابعون | آخر قراءة في scorecard.json (audience): إكس + لينكدإن + تيك توك + يوتيوب |
-| المشتركون | آخر قراءة في scorecard.json (audience): النشرة + قناة الواتساب |
+| المتابعون | آخر قراءة في scorecard.json (audience): إكس + لينكدإن + تيك توك + يوتيوب + النشرة + قناة الواتساب |
 | الإصدارات | scorecard.json (releases) أو صفحة الإصدارات في الموقع، مقابل جدول «الإصدارات كل سنة» (كتاب، دليل، بحثان أو دراستان، تقرير) |
 | الظهور الإعلامي | scorecard.json (media) |
 | الحضور العالمي | scorecard.json (global) |
