@@ -4,43 +4,41 @@
 @font-face{font-family:Ar;src:url(../brand/identity-kit/IBMPlexArabic-Regular.ttf);font-weight:400}
 @font-face{font-family:La;src:url(../brand/identity-kit/avenir-500.ttf)}
 *{margin:0;box-sizing:border-box}html,body{width:1080px;height:1350px;overflow:hidden}
-body{font-family:Ar,La;background:#F8F5EE;color:#002544;position:relative}
-.corner{position:absolute;top:0;right:0;width:0;height:0;border-top:150px solid #BB6841;border-left:150px solid transparent}
-.logo{position:absolute;top:62px;left:80px;width:200px}
-.tag{position:absolute;top:200px;right:80px;font-size:24px;font-weight:600;color:#BB6841;border:2px solid #BB6841;border-radius:999px;padding:6px 24px}
-.title{position:absolute;top:272px;right:80px;left:80px;font-size:68px;font-weight:600;line-height:1.22}
+body{font-family:Ar,La;background:#002544;color:#F8F5EE;position:relative}
+.logo{position:absolute;top:62px;right:80px;width:200px}
+.tag{position:absolute;top:66px;left:80px;font-size:23px;font-weight:600;color:#BB6841;border:2px solid #BB6841;border-radius:999px;padding:6px 22px}
+.title{position:absolute;top:190px;right:80px;left:80px;font-size:64px;font-weight:600;line-height:1.3}
 .title em{font-style:normal;color:#BB6841}
-svg.g{position:absolute;left:0;top:0}
-.score{position:absolute;top:850px;left:0;right:0;text-align:center;font-size:30px;font-weight:600}
-.score b{display:block;font-size:76px;line-height:1.1}
-.lab{position:absolute;font-size:28px;font-weight:600;text-align:center;width:240px}
-.band{position:absolute;left:0;right:0;bottom:0;height:250px;background:#002544}
-.facts{position:absolute;bottom:130px;left:80px;right:80px;display:flex;justify-content:center;gap:28px;color:#F8F5EE;font-size:32px;font-weight:600}
-.facts i{font-style:normal;color:#BB6841}
-.foot{position:absolute;left:80px;right:80px;bottom:46px;display:flex;justify-content:space-between;align-items:center}
-.url{font-family:La;font-size:22px;color:#F8F5EE;direction:ltr}
+svg.s{position:absolute;left:0;top:0}
+.q{position:absolute;top:520px;left:0;right:0;text-align:center;font-size:150px;font-weight:600;color:#BB6841;line-height:1}
+.q small{display:block;font-size:34px;color:#F8F5EE;margin-top:6px}
+.steps{position:absolute;top:960px;right:80px;left:80px;display:flex;justify-content:space-between}
+.st{width:280px;text-align:center}
+.st b{display:block;font-size:34px;font-weight:600;margin-top:64px}
+.st i{display:block;font-style:normal;font-size:24px;font-weight:400;color:rgba(248,245,238,.75);margin-top:4px}
+.foot{position:absolute;left:0;right:0;bottom:0;height:110px;background:#F8F5EE;display:flex;justify-content:space-between;align-items:center;padding:0 80px}
+.url{font-family:La;font-size:22px;color:#002544;direction:ltr}
 .slog{font-size:24px;font-weight:600;color:#BB6841}
 </style></head><body>
-<div class="corner"></div>
-<img class="logo" src="../brand/logo_navy.png">
-<div class="tag">أداة مجانية: مؤشر الصمود المالي</div>
-<div class="title">قِس صمود جمعيتك<br><em>قبل أن تكتب خطة ٢٠٢٧</em></div>
-<svg class="g" width="1080" height="1350" viewBox="0 0 1080 1350">
-  <!-- three-segment gauge, center (540,930), r=300 -->
-  <g fill="none" stroke-width="54">
-    <path d="M240 930 A300 300 0 0 1 390 670.2" stroke="#002544"/>
-    <path d="M405.8 661.7 A300 300 0 0 1 674.2 661.7" stroke="#BB6841"/>
-    <path d="M690 670.2 A300 300 0 0 1 840 930" stroke="#292F3B"/>
-  </g>
-  <!-- needle -->
-  <line x1="540" y1="930" x2="700" y2="760" stroke="#002544" stroke-width="10" stroke-linecap="round"/>
-  <circle cx="540" cy="930" r="22" fill="#002544"/><circle cx="540" cy="930" r="8" fill="#F8F5EE"/>
+<img class="logo" src="../brand/logo_white.png">
+<div class="tag">أداة مجانية</div>
+<div class="title">قبل أن تكتب خطة ٢٠٢٧<br><em>اعرف أين تقف جمعيتك</em></div>
+<svg class="s" width="1080" height="1350" viewBox="0 0 1080 1350">
+  <!-- ring: copper progress on faint cream track -->
+  <circle cx="540" cy="640" r="180" fill="none" stroke="#F8F5EE" stroke-opacity=".18" stroke-width="22"/>
+  <circle cx="540" cy="640" r="180" fill="none" stroke="#BB6841" stroke-width="22" stroke-linecap="round"
+          stroke-dasharray="1131" stroke-dashoffset="400" transform="rotate(-90 540 640)"/>
+  <!-- steps line + diamonds -->
+  <line x1="220" y1="990" x2="860" y2="990" stroke="#F8F5EE" stroke-opacity=".35" stroke-width="3" stroke-dasharray="4 8"/>
+  <rect x="-18" y="-18" width="36" height="36" transform="translate(860,990) rotate(45)" fill="#BB6841"/>
+  <rect x="-18" y="-18" width="36" height="36" transform="translate(540,990) rotate(45)" fill="#BB6841"/>
+  <rect x="-18" y="-18" width="36" height="36" transform="translate(220,990) rotate(45)" fill="#BB6841"/>
 </svg>
-<div class="lab" style="top:560px;left:420px">الموسمية</div>
-<div class="lab" style="top:700px;right:830px;width:200px">الاحتياطيات</div>
-<div class="lab" style="top:700px;left:830px;width:200px">تنوع<br>الدخل</div>
-<div class="score" style="top:960px">درجة صمود جمعيتك من ١٠٠</div>
-<div class="band"></div>
-<div class="facts"><span>عشرة أسئلة</span><i>◆</i><span>ثلاث دقائق</span><i>◆</i><span>تقرير على بريدك</span></div>
+<div class="q">؟<small>من ١٠٠</small></div>
+<div class="steps">
+  <div class="st"><b>عشرة أسئلة</b><i>الدخل والموسمية والاحتياطيات</i></div>
+  <div class="st"><b>درجة صمود</b><i>من ١٠٠ في ثلاث دقائق</i></div>
+  <div class="st"><b>أضعف نقطة</b><i>في تقرير يصل إلى بريدك</i></div>
+</div>
 <div class="foot"><div class="slog">استدامة العطاء وأثرٌ يمتد</div><div class="url">hamedalthiabi.com</div></div>
 </body></html>
