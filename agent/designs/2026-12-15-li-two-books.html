@@ -4,36 +4,38 @@
 @font-face{font-family:Ar;src:url(../brand/identity-kit/IBMPlexArabic-Regular.ttf);font-weight:400}
 @font-face{font-family:La;src:url(../brand/identity-kit/avenir-500.ttf)}
 *{margin:0;box-sizing:border-box}html,body{width:1080px;height:1350px;overflow:hidden}
-body{font-family:Ar,La;background:#002544;color:#F8F5EE;position:relative}
+body{font-family:Ar,La;background:#F8F5EE;color:#002544;position:relative}
+.corner{position:absolute;top:0;left:0;width:0;height:0;border-top:140px solid #BB6841;border-right:140px solid transparent}
 .logo{position:absolute;top:62px;right:80px;width:200px}
-.tag{position:absolute;top:66px;left:80px;font-size:23px;font-weight:600;color:#BB6841;border:2px solid #BB6841;border-radius:999px;padding:6px 22px}
-.title{position:absolute;top:180px;right:80px;left:80px;font-size:62px;font-weight:600;line-height:1.3}
+.title{position:absolute;top:170px;right:80px;left:80px;font-size:60px;font-weight:600;line-height:1.3}
 .title em{font-style:normal;color:#BB6841}
-.book{position:absolute;top:370px;width:420px}
-.book .pn{height:520px;background:#BB6841;border-radius:26px;display:flex;align-items:center;justify-content:center}
-.book img{width:310px;height:445px;object-fit:cover;box-shadow:0 20px 40px rgba(0,37,68,.45)}
-.book h3{margin-top:30px;font-size:32px;font-weight:600;line-height:1.35;text-align:center;min-height:86px}
-.book .loc{margin:18px auto 0;width:340px;height:64px;background:#F8F5EE;color:#002544;font-size:27px;font-weight:600;display:flex;align-items:center;justify-content:center;gap:12px}
-.book .loc i{width:14px;height:14px;background:#BB6841;transform:rotate(45deg)}
-.strip{position:absolute;left:0;right:0;bottom:110px;height:90px;background:#BB6841;display:flex;align-items:center;justify-content:center;gap:26px;font-size:30px;font-weight:600}
-.strip i{width:14px;height:14px;background:#F8F5EE;transform:rotate(45deg)}
-.foot{position:absolute;left:0;right:0;bottom:0;height:110px;background:#F8F5EE;display:flex;justify-content:space-between;align-items:center;padding:0 80px}
-.url{font-family:La;font-size:22px;color:#002544;direction:ltr}
-.slog{font-size:24px;font-weight:600;color:#BB6841}
+.sub{position:absolute;top:340px;right:80px;font-size:28px;font-weight:400}
+svg.s{position:absolute;left:0;top:0}
+.cv{position:absolute;width:250px;height:360px;object-fit:cover;box-shadow:0 22px 44px rgba(0,37,68,.35)}
+.st{position:absolute;width:330px}
+.st small{display:block;font-size:24px;font-weight:600;color:#BB6841}
+.st b{display:block;font-size:34px;font-weight:600;line-height:1.3}
+.st span{display:block;font-size:25px;font-weight:400;margin-top:6px;line-height:1.4}
+.band{position:absolute;left:0;right:0;bottom:0;height:120px;background:#002544;display:flex;justify-content:space-between;align-items:center;padding:0 80px;color:#F8F5EE}
+.band .d{display:flex;gap:18px;align-items:center;font-size:27px;font-weight:600}
+.band .d i{width:12px;height:12px;background:#BB6841;transform:rotate(45deg)}
+.url{font-family:La;font-size:22px;direction:ltr}
 </style></head><body>
-<img class="logo" src="../brand/logo_white.png">
-<div class="tag">معرض الرياض الدولي للكتاب</div>
-<div class="title">كتابان من إصداراتنا<br><em>في معرض الرياض للكتاب</em></div>
-<div class="book" style="right:80px">
-  <div class="pn"><img src="assets-book-new-cover.png"></div>
-  <h3>التسويق غير الربحي:<br>كيف تقنع الجميع بقضيتك؟</h3>
-  <div class="loc"><i></i>ركن المؤلف السعودي</div>
-</div>
-<div class="book" style="left:80px">
-  <div class="pn"><img src="../../hamed-site/live/pubs/book.webp"></div>
-  <h3>استدامة العطاء</h3>
-  <div class="loc"><i></i>جناح مكتبة الرشد</div>
-</div>
-<div class="strip"><span>حتى ١٩ ديسمبر</span><i></i><span>حرم جامعة الملك سعود</span></div>
-<div class="foot"><div class="slog">استدامة العطاء وأثرٌ يمتد</div><div class="url">hamedalthiabi.com</div></div>
+<div class="corner"></div>
+<img class="logo" src="../brand/logo_navy.png">
+<div class="title">كتابان من إصداراتنا<br><em>محطتان في معرض الرياض للكتاب</em></div>
+<svg class="s" width="1080" height="1350" viewBox="0 0 1080 1350">
+  <path d="M990 410 C 780 410, 560 470, 560 600 S 520 880, 520 1010 S 300 1180, 60 1180" fill="none" stroke="#002544" stroke-width="5" stroke-dasharray="2 14" stroke-linecap="round"/>
+  <rect x="-22" y="-22" width="44" height="44" transform="translate(560,600) rotate(45)" fill="#BB6841"/>
+  <rect x="-10" y="-10" width="20" height="20" transform="translate(560,600) rotate(45)" fill="#F8F5EE"/>
+  <rect x="-22" y="-22" width="44" height="44" transform="translate(520,1010) rotate(45)" fill="#002544"/>
+  <rect x="-10" y="-10" width="20" height="20" transform="translate(520,1010) rotate(45)" fill="#F8F5EE"/>
+</svg>
+<!-- stop 1 -->
+<img class="cv" src="assets-book-new-cover.png" style="top:440px;left:110px;transform:rotate(-3deg)">
+<div class="st" style="top:610px;right:80px;width:360px"><small>المحطة ١ · كتابنا الجديد</small><b>التسويق غير الربحي</b><span>ركن المؤلف السعودي<br>التوقيع: الخميس ١٧ ديسمبر، ٦م</span></div>
+<!-- stop 2 -->
+<img class="cv" src="../../hamed-site/live/pubs/book.webp" style="top:840px;right:110px;transform:rotate(3deg);width:250px;height:360px">
+<div class="st" style="top:930px;left:80px;width:360px"><small>المحطة ٢</small><b>استدامة العطاء</b><span>جناح مكتبة الرشد</span></div>
+<div class="band"><div class="d"><span>حتى ١٩ ديسمبر</span><i></i><span>حرم جامعة الملك سعود</span></div><div class="url">hamedalthiabi.com</div></div>
 </body></html>
