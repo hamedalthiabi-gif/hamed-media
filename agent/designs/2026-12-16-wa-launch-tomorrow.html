@@ -4,31 +4,37 @@
 @font-face{font-family:Ar;src:url(../brand/identity-kit/IBMPlexArabic-SemiBold.ttf);font-weight:600}
 @font-face{font-family:Ar;src:url(../brand/identity-kit/IBMPlexArabic-Regular.ttf);font-weight:400}
 @font-face{font-family:La;src:url(../brand/identity-kit/avenir-500.ttf)}
-*{margin:0;box-sizing:border-box}html{overflow:hidden}
-body{font-family:Ar,La;position:relative;overflow:hidden}
+*{margin:0;box-sizing:border-box}
+html{overflow:hidden}body{font-family:Ar,La;position:relative;overflow:hidden}
 .dia{position:absolute;transform:rotate(45deg)}
-.cov{position:absolute;border:10px solid #F8F5EE}
+.cov{position:absolute;border:12px solid #F8F5EE}
 .cov img{display:block;width:100%}
-.badge{display:inline-flex;align-items:center;gap:14px;font-weight:700;border-radius:999px;padding:10px 30px}
-.badge i{width:11px;height:11px;transform:rotate(45deg);display:block}
-.corner{position:absolute;top:0;right:0;border-left:130px solid transparent}
-.meta{display:flex;align-items:center;gap:20px;font-weight:600}
-.meta>i{width:11px;height:11px;background:#BB6841;transform:rotate(45deg);display:block}
-</style><style>html,body{width:1080px;height:1350px}body{background:#002544;color:#F8F5EE;text-align:center}
-.logo{position:absolute;top:60px;left:72px;width:180px}
-.lead{position:absolute;top:120px;left:0;right:0;font-size:54px;font-weight:700}
-.big{position:absolute;top:220px;left:0;right:0;font-size:200px;font-weight:700;color:#BB6841;line-height:1}
-.line{position:absolute;top:1060px;left:0;right:0;font-size:34px;font-weight:400}
-.meta{position:absolute;top:1135px;left:0;right:0;justify-content:center;font-size:32px}
-.bd{position:absolute;top:1205px;left:0;right:0}
-</style></head><body>
-<div class="corner" style="border-top:130px solid #BB6841"></div>
-<img class="logo" src="../brand/logo_white.png">
-<div class="lead">نلتقيكم</div>
-<div class="big">غدًا</div>
-<div class="dia" style="width:440px;height:440px;left:320px;top:500px;background:#BB6841"></div>
-<div class="cov" style="width:270px;left:405px;top:520px;transform:rotate(6deg);border-color:#F8F5EE"><img src="assets-book-new-cover.png"></div>
-<div class="line">في ركن المؤلف السعودي لتدشين كتابنا الجديد</div>
-<div class="meta">الخميس ١٧ ديسمبر<i></i>٦ مساءً</div>
-<div class="bd"><span class="badge" style="background:#BB6841;color:#F8F5EE;font-size:27px"><i style="background:#F8F5EE"></i>العدد المتبقي محدود</span></div>
-</body></html>
+.tape{position:absolute;white-space:nowrap;overflow:hidden;justify-content:flex-start;font-weight:700;display:flex;align-items:center;gap:26px;padding:0 20px}
+.tape i{width:14px;height:14px;transform:rotate(45deg);display:block;flex:none}
+.cf{position:absolute;transform:rotate(45deg)}
+.badge{display:inline-flex;align-items:center;gap:14px;font-weight:700;border-radius:999px;padding:10px 32px}
+.badge i{width:12px;height:12px;transform:rotate(45deg);display:block}
+</style>
+<style>html,body{width:1080px;height:1350px}.wrap{position:absolute;left:0;top:165px;width:1080px;height:1080px}body{background:#F8F5EE;color:#002544}
+.logo{position:absolute;top:56px;left:70px;width:170px}
+.copy{position:absolute;right:70px;top:150px;width:480px}
+.lead{font-size:54px;font-weight:700;margin-bottom:26px}
+.big{font-size:200px;font-weight:700;color:#BB6841;line-height:1}
+.line{font-size:32px;font-weight:400;line-height:1.5;margin-top:24px}
+.line b{font-weight:700}
+.meta{margin-top:30px;font-size:30px;font-weight:600;line-height:1.8}
+</style></head><body><img class="logo" src="../brand/logo_navy.png"><div class="wrap">
+<div class="dia" style="width:560px;height:560px;left:-60px;top:250px;background:#002544"></div>
+<div class="dia" style="width:280px;height:280px;left:300px;top:30px;background:#BB6841"></div>
+<div class="cov" style="width:290px;left:85px;top:300px;transform:rotate(-6deg);border-color:#BB6841"><img src="assets-book-new-cover.png"></div>
+<div class="cf" style="width:28px;height:28px;left:470px;top:820px;background:#BB6841"></div>
+<div class="cf" style="width:20px;height:20px;left:60px;top:200px;background:#002544"></div>
+<div class="cf" style="width:36px;height:36px;left:520px;top:690px;border:5px solid #002544"></div>
+
+<div class="copy">
+ <div class="lead">نلتقيكم</div>
+ <div class="big">غدًا</div>
+ <div class="line">في ركن المؤلف السعودي<br>لتدشين كتابنا الجديد</div>
+ <div class="meta">الخميس ١٧ ديسمبر، ٦ مساءً<br><span class="badge" style="background:#002544;color:#F8F5EE;font-size:28px"><i style="background:#BB6841"></i>العدد المتبقي محدود</span></div>
+</div>
+</div><div style="position:absolute;left:80px;right:80px;bottom:60px;display:flex;justify-content:space-between;align-items:center;border-top:3px solid #BB6841;padding-top:24px"><div style="font-size:26px;font-weight:600;color:#002544">استدامة العطاء وأثرٌ يمتد</div><div style="font-family:La;font-size:24px;direction:ltr;color:#292F3B">hamedalthiabi.com</div></div></body></html>

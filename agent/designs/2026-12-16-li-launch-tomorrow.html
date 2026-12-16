@@ -4,31 +4,38 @@
 @font-face{font-family:Ar;src:url(../brand/identity-kit/IBMPlexArabic-SemiBold.ttf);font-weight:600}
 @font-face{font-family:Ar;src:url(../brand/identity-kit/IBMPlexArabic-Regular.ttf);font-weight:400}
 @font-face{font-family:La;src:url(../brand/identity-kit/avenir-500.ttf)}
-*{margin:0;box-sizing:border-box}html{overflow:hidden}
-body{font-family:Ar,La;position:relative;overflow:hidden}
+*{margin:0;box-sizing:border-box}
+html{overflow:hidden}body{font-family:Ar,La;position:relative;overflow:hidden}
 .dia{position:absolute;transform:rotate(45deg)}
-.cov{position:absolute;border:10px solid #F8F5EE}
+.cov{position:absolute;border:12px solid #F8F5EE}
 .cov img{display:block;width:100%}
-.badge{display:inline-flex;align-items:center;gap:14px;font-weight:700;border-radius:999px;padding:10px 30px}
-.badge i{width:11px;height:11px;transform:rotate(45deg);display:block}
-.corner{position:absolute;top:0;right:0;border-left:130px solid transparent}
-.meta{display:flex;align-items:center;gap:20px;font-weight:600}
-.meta>i{width:11px;height:11px;background:#BB6841;transform:rotate(45deg);display:block}
-</style><style>html,body{width:1080px;height:1350px}body{background:#F8F5EE;color:#002544;text-align:center}
-.logo{position:absolute;top:60px;left:72px;width:180px}
-.lead{position:absolute;top:120px;left:0;right:0;font-size:54px;font-weight:700}
-.big{position:absolute;top:220px;left:0;right:0;font-size:200px;font-weight:700;color:#BB6841;line-height:1}
-.line{position:absolute;top:1060px;left:0;right:0;font-size:34px;font-weight:400}
-.meta{position:absolute;top:1135px;left:0;right:0;justify-content:center;font-size:32px}
-.bd{position:absolute;top:1205px;left:0;right:0}
+.tape{position:absolute;white-space:nowrap;overflow:hidden;justify-content:flex-start;font-weight:700;display:flex;align-items:center;gap:26px;padding:0 20px}
+.tape i{width:14px;height:14px;transform:rotate(45deg);display:block;flex:none}
+.cf{position:absolute;transform:rotate(45deg)}
+.badge{display:inline-flex;align-items:center;gap:14px;font-weight:700;border-radius:999px;padding:10px 32px}
+.badge i{width:12px;height:12px;transform:rotate(45deg);display:block}
+</style>
+<style>html,body{width:1080px;height:1350px}body{background:#002544;color:#F8F5EE;text-align:center}
+.logo{position:absolute;top:56px;left:70px;width:180px}
+.lead{position:absolute;top:95px;left:0;right:0;font-size:58px;font-weight:700}
+.big{position:absolute;top:200px;left:0;right:0;font-size:210px;font-weight:700;color:#BB6841;line-height:1}
+.line{position:absolute;top:1068px;left:60px;right:60px;font-size:34px;font-weight:400;line-height:1.5}
+.line b{font-weight:700}
+.meta{position:absolute;top:1205px;left:0;right:0;display:flex;justify-content:center;align-items:center;gap:22px;font-size:32px;font-weight:600}
+.meta>i{width:12px;height:12px;background:#BB6841;transform:rotate(45deg);display:block}
 </style></head><body>
-<div class="corner" style="border-top:130px solid #BB6841"></div>
-<img class="logo" src="../brand/logo_navy.png">
+<div class="corner" style="position:absolute;top:0;right:0;border-top:130px solid #BB6841;border-left:130px solid transparent"></div>
+<img class="logo" src="../brand/logo_white.png">
 <div class="lead">نلتقيكم</div>
 <div class="big">غدًا</div>
-<div class="dia" style="width:440px;height:440px;left:320px;top:500px;background:#002544"></div>
-<div class="cov" style="width:270px;left:405px;top:520px;transform:rotate(6deg);border-color:#F8F5EE"><img src="assets-book-new-cover.png"></div>
-<div class="line">في ركن المؤلف السعودي لتدشين كتابنا الجديد</div>
-<div class="meta">الخميس ١٧ ديسمبر<i></i>٦ مساءً</div>
-<div class="bd"><span class="badge" style="background:#BB6841;color:#F8F5EE;font-size:27px"><i style="background:#F8F5EE"></i>العدد المتبقي محدود</span></div>
+<div class="dia" style="width:440px;height:440px;left:320px;top:490px;background:#BB6841"></div>
+<div class="dia" style="width:480px;height:480px;left:300px;top:470px;border:3px solid #F8F5EE;opacity:.35"></div>
+<div class="cov" style="width:290px;left:395px;top:470px;transform:rotate(6deg)"><img src="assets-book-new-cover.png"></div>
+<div class="cf" style="width:30px;height:30px;left:150px;top:560px;background:#F8F5EE"></div>
+<div class="cf" style="width:18px;height:18px;left:230px;top:880px;background:#BB6841"></div>
+<div class="cf" style="width:40px;height:40px;left:880px;top:600px;border:5px solid #BB6841"></div>
+<div class="cf" style="width:22px;height:22px;left:900px;top:900px;background:#F8F5EE"></div>
+<div class="cf" style="width:16px;height:16px;left:110px;top:760px;border:3px solid #F8F5EE"></div>
+<div class="line">في ركن المؤلف السعودي لتدشين كتابنا الجديد<br><b>«التسويق غير الربحي: كيف تقنع الجميع بقضيتك؟»</b></div>
+<div class="meta">الخميس ١٧ ديسمبر<i></i>٦ مساءً<span class="badge" style="background:#BB6841;color:#F8F5EE;font-size:28px;margin-right:14px"><i style="background:#F8F5EE"></i>العدد المتبقي محدود</span></div>
 </body></html>
