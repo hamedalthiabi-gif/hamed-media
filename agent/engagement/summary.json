@@ -1,289 +1,124 @@
 {
  "linkedin": {
-  "صباح ٨–١١ص": {
-   "posts": 20,
-   "avg": 19,
-   "median": 12,
+  "عصر ٢–٦م": {
+   "posts": 2,
+   "avg": 14,
+   "median": 14,
    "items": [
     {
-     "at": "2026-12-10 10:01",
-     "score": 25,
+     "at": "2026-12-17 14:40",
+     "score": 5,
      "stats": {
-      "reactions": 23,
-      "comments": 2,
-      "eng. rate": 6.04,
-      "impressions": 414,
-      "reach": 251
-     },
-     "type": null,
-     "text": "كتابنا الجديد بانتظارك.\n\n«التسويق غير الربحي: كيف تقنع الجمي"
-    },
-    {
-     "at": "2026-12-08 09:31",
-     "score": 10,
-     "stats": {
-      "reactions": 10,
+      "reactions": 5,
       "comments": 0,
-      "eng. rate": 2.93,
-      "impressions": 341,
-      "reach": 202
+      "eng. rate": 2.84,
+      "impressions": 176,
+      "reach": 95
      },
      "type": null,
-     "text": "منظمتك تزيد إيراداتها كل عام... فلماذا ما زال فريقها مرهقًا؟"
+     "text": "عدالة القضية وحدها لا تكفي لإقناع الناس بها. 💡\n\nمن هذه الفكر"
     },
     {
-     "at": "2026-12-09 09:01",
-     "score": 92,
+     "at": "2026-11-05 15:36",
+     "score": 22,
      "stats": {
-      "reactions": 85,
-      "comments": 7,
-      "eng. rate": 1.18,
-      "impressions": 7812,
-      "reach": 5314
+      "reactions": 19,
+      "comments": 3,
+      "eng. rate": 0.76,
+      "impressions": 2892,
+      "reach": 1891
      },
      "type": null,
-     "text": "توقعي: عدد كبير من الجمعيات القائمة اليوم لن يصمد حتى ٢٠٣٠.\n"
-    },
+     "text": "لقد مرت ساعتين سريعاً كنت مميزا أخي هيثم ومتألق لم استطع الت"
+    }
+   ]
+  },
+  "مساء ٦–٩م": {
+   "posts": 3,
+   "avg": 17,
+   "median": 15,
+   "items": [
     {
-     "at": "2026-12-07 09:00",
-     "score": 9,
+     "at": "2026-12-15 18:01",
+     "score": 15,
      "stats": {
-      "reactions": 9,
+      "reactions": 15,
       "comments": 0,
-      "eng. rate": 2.63,
-      "impressions": 342,
-      "reach": 219
+      "eng. rate": 6,
+      "impressions": 250,
+      "reach": 143
      },
      "type": null,
-     "text": "ساعة التطوع التي لا تُسجَّل لا تدخل تقرير الأثر، ولا تصل إلى"
+     "text": "📚 كتابان من إصداراتنا ينتظرانكم في {hashtag|#|معرض_الرياض_ال"
     },
     {
-     "at": "2026-12-06 09:00",
-     "score": 12,
-     "stats": {
-      "reactions": 11,
-      "comments": 1,
-      "eng. rate": 3.91,
-      "impressions": 307,
-      "reach": 203
-     },
-     "type": null,
-     "text": "التسويق الخيري علاقة تُبنى، لا طلب تبرع يتكرر.\n\n🤝 لا يسمع ال"
-    },
-    {
-     "at": "2026-12-03 10:00",
-     "score": 4,
-     "stats": {
-      "reactions": 4,
-      "comments": 0,
-      "eng. rate": 2.56,
-      "impressions": 156,
-      "reach": 99
-     },
-     "type": null,
-     "text": "في اليوم الدولي للأشخاص ذوي الإعاقة نطرح سؤالًا مختلفًا: كيف"
-    },
-    {
-     "at": "2026-12-02 09:00",
-     "score": 3,
-     "stats": {
-      "reactions": 3,
-      "comments": 0,
-      "eng. rate": 2.52,
-      "impressions": 119,
-      "reach": 86
-     },
-     "type": null,
-     "text": "قناعة بنيتها عبر سنوات العمل:\n\nالمنظمة التي لا تملك أصولًا م"
-    },
-    {
-     "at": "2026-11-30 09:00",
-     "score": 23,
-     "stats": {
-      "reactions": 23,
-      "comments": 0,
-      "eng. rate": 1.94,
-      "impressions": 1186,
-      "reach": 679
-     },
-     "type": null,
-     "text": "أبرز ملتقيات القطاع غير الربحي وأيامه العالمية في ديسمبر، في"
-    },
-    {
-     "at": "2026-11-25 10:00",
-     "score": 36,
-     "stats": {
-      "reactions": 35,
-      "comments": 1,
-      "eng. rate": 1.43,
-      "impressions": 2513,
-      "reach": 1559
-     },
-     "type": null,
-     "text": "ماذا تعني ميزانية 2027 للقطاع غير الربحي؟\n\nينخفض الإنفاق الع"
-    },
-    {
-     "at": "2026-11-24 09:00",
+     "at": "2026-12-13 18:01",
      "score": 11,
      "stats": {
       "reactions": 11,
       "comments": 0,
-      "eng. rate": 1.32,
-      "impressions": 831,
-      "reach": 551
+      "eng. rate": 3.41,
+      "impressions": 323,
+      "reach": 213
      },
      "type": null,
-     "text": "وصول التبرع ليس نهاية رحلة المتبرع، بل منتصفها.\n\nفي نموذجنا "
+     "text": "ما الذي تحتاج أن تعرفه لتقنع الجميع بقضية منظمتك؟ 📘\n\nعلى هذا"
     },
     {
-     "at": "2026-11-25 09:01",
-     "score": 0,
+     "at": "2026-11-06 18:22",
+     "score": 26,
      "stats": {
-      "reactions": 0,
-      "comments": 0
-     },
-     "type": null,
-     "text": "راجعت مؤخرًا بنود الإيراد لثلاث جمعيات، وواحدة فقط كانت تعرف"
-    },
-    {
-     "at": "2026-11-23 09:00",
-     "score": 4,
-     "stats": {
-      "reactions": 4,
-      "comments": 0,
-      "eng. rate": 1.53,
-      "impressions": 262,
-      "reach": 161,
-      "video views": 50,
-      "watch time (min)": 9.45,
-      "unique viewers": 49
-     },
-     "type": null,
-     "text": "تسويق خدمات الجمعيات ومشاريعها يختلف عن التسويق التجاري في ط"
-    },
-    {
-     "at": "2026-11-22 09:00",
-     "score": 11,
-     "stats": {
-      "reactions": 11,
-      "comments": 0,
-      "eng. rate": 1.37,
-      "impressions": 802,
-      "reach": 558
-     },
-     "type": null,
-     "text": "قاعدة المتبرعين الشهريين: من خيار في نموذج التبرع إلى برنامج"
-    },
-    {
-     "at": "2026-11-16 08:40",
-     "score": 12,
-     "stats": {
-      "reactions": 11,
-      "comments": 1,
-      "eng. rate": 1.86,
-      "impressions": 644,
-      "reach": 373
-     },
-     "type": null,
-     "text": "مقال شهر نوفمبر  من نشرة «الاستدامة المالية» نوضح لماذا يجب "
-    },
-    {
-     "at": "2026-11-12 10:10",
-     "score": 6,
-     "stats": {
-      "reactions": 6,
-      "comments": 0,
-      "eng. rate": 1.78,
-      "impressions": 337,
-      "reach": 179,
-      "video views": 66,
-      "watch time (min)": 12.78,
-      "unique viewers": 57
-     },
-     "type": null,
-     "text": "القيم نفسها\n   بتعبيرٍ جديد.\n\nهويتنا 🔸🔹\n‫{hashtag|#|استدامة_"
-    },
-    {
-     "at": "2026-11-06 09:00",
-     "score": 23,
-     "stats": {
-      "reactions": 23,
-      "comments": 0,
-      "eng. rate": 2.01,
-      "impressions": 1142,
-      "reach": 757
+      "reactions": 20,
+      "comments": 6,
+      "eng. rate": 2.87,
+      "impressions": 907,
+      "reach": 567
      },
      "type": null,
      "text": "خمس أدوات تمويل مبتكرة تتجه إليها المنظمات غير الربحية، ترصد"
-    },
-    {
-     "at": "2026-11-04 09:00",
-     "score": 9,
-     "stats": {
-      "reactions": 9,
-      "comments": 0,
-      "eng. rate": 2.1,
-      "impressions": 429,
-      "reach": 281
-     },
-     "type": null,
-     "text": "سؤال لكل مجلس إدارة منظمة:\n\nلو توقفت إيراداتكم غدًا، فكم شهر"
-    },
-    {
-     "at": "2026-11-02 09:00",
-     "score": 26,
-     "stats": {
-      "reactions": 25,
-      "comments": 1,
-      "eng. rate": 2.19,
-      "impressions": 1188,
-      "reach": 727
-     },
-     "type": null,
-     "text": "ما الذي يمنع الجمعيات من الوصول إلى الاستدامة المالية؟\n\nسألن"
-    },
-    {
-     "at": "2026-10-31 09:01",
-     "score": 27,
-     "stats": {
-      "reactions": 23,
-      "comments": 4,
-      "eng. rate": 0.96,
-      "impressions": 2824,
-      "reach": 1916
-     },
-     "type": null,
-     "text": "التبرع المقيد يبني مشروعًا، والتبرع غير المقيد يُبقي المنظمة"
-    },
-    {
-     "at": "2026-10-30 09:01",
-     "score": 40,
-     "stats": {
-      "reactions": 34,
-      "comments": 6,
-      "eng. rate": 1.55,
-      "impressions": 2587,
-      "reach": 1630
-     },
-     "type": null,
-     "text": "سؤال سألناه 370 منظمة غير ربحية في دراستنا مع  ‏‏@Omar Alkha"
     }
    ]
   },
   "ظهر ١١ص–٢م": {
-   "posts": 11,
-   "avg": 13,
+   "posts": 9,
+   "avg": 18,
    "median": 9,
    "items": [
     {
-     "at": "2026-12-05 12:35",
-     "score": 25,
+     "at": "2026-12-14 11:10",
+     "score": 32,
      "stats": {
-      "reactions": 23,
+      "reactions": 29,
+      "comments": 3,
+      "eng. rate": 7.06,
+      "impressions": 453,
+      "reach": 269
+     },
+     "type": null,
+     "text": "يسعدنا دعوتكم لحضور تدشين وتوقيع كتاب:\n📘 «التسويق غير الربحي"
+    },
+    {
+     "at": "2026-12-13 11:00",
+     "score": 20,
+     "stats": {
+      "reactions": 20,
+      "comments": 0,
+      "eng. rate": 1.78,
+      "impressions": 1125,
+      "reach": 787
+     },
+     "type": null,
+     "text": "الكلفة التي لم تظهر في ميزانية جمعيتك… ظهرت الآن. 📌\n\nمنذ نحو"
+    },
+    {
+     "at": "2026-12-05 12:35",
+     "score": 26,
+     "stats": {
+      "reactions": 24,
       "comments": 2,
-      "eng. rate": 3.88,
-      "impressions": 644,
-      "reach": 444
+      "eng. rate": 3.54,
+      "impressions": 734,
+      "reach": 509
      },
      "type": null,
      "text": "نتحدث كثيرًا عمّا يقدّمه المتطوع، وقليلًا عمّا يأخذه.\n\nفالتط"
@@ -294,9 +129,9 @@
      "stats": {
       "reactions": 8,
       "comments": 1,
-      "eng. rate": 3.05,
-      "impressions": 295,
-      "reach": 207
+      "eng. rate": 2.92,
+      "impressions": 308,
+      "reach": 214
      },
      "type": null,
      "text": "حملة جمعت المبلغ المستهدف كاملًا: هل نجحت فعلًا؟\n\nالإجابة ال"
@@ -307,9 +142,9 @@
      "stats": {
       "reactions": 5,
       "comments": 1,
-      "eng. rate": 0.29,
-      "impressions": 2097,
-      "reach": 1077
+      "eng. rate": 0.28,
+      "impressions": 2113,
+      "reach": 1082
      },
      "type": null,
      "text": ""
@@ -320,9 +155,9 @@
      "stats": {
       "reactions": 7,
       "comments": 0,
-      "eng. rate": 1.65,
-      "impressions": 425,
-      "reach": 274
+      "eng. rate": 1.61,
+      "impressions": 435,
+      "reach": 279
      },
      "type": null,
      "text": "أي مصادر دخل تناسب طبيعة منظمتك؟\n\nفي دراستنا المحكّمة مع @om"
@@ -334,11 +169,11 @@
       "reactions": 37,
       "comments": 17,
       "eng. rate": 0.51,
-      "impressions": 10537,
+      "impressions": 10543,
       "reach": 8011,
-      "video views": 2696,
-      "watch time (min)": 336.34,
-      "unique viewers": 2623
+      "video views": 2698,
+      "watch time (min)": 336.52,
+      "unique viewers": 2624
      },
      "type": null,
      "text": "اليوم بحمد الله، 11/11، تنطلق هويتنا الجديدة 🔸🔹\n\nهويةٌ تعبّر"
@@ -374,268 +209,406 @@
      },
      "type": null,
      "text": "‏قـريـبـًا 👀\n‏      انتـظـرونــا…"
+    }
+   ]
+  },
+  "صباح ٨–١١ص": {
+   "posts": 16,
+   "avg": 19,
+   "median": 11,
+   "items": [
+    {
+     "at": "2026-12-10 10:01",
+     "score": 26,
+     "stats": {
+      "reactions": 24,
+      "comments": 2,
+      "eng. rate": 5.8,
+      "impressions": 448,
+      "reach": 271
+     },
+     "type": null,
+     "text": "كتابنا الجديد بانتظارك.\n\n«التسويق غير الربحي: كيف تقنع الجمي"
     },
     {
-     "at": "2026-11-01 12:00",
-     "score": 13,
+     "at": "2026-12-08 09:31",
+     "score": 10,
+     "stats": {
+      "reactions": 10,
+      "comments": 0,
+      "eng. rate": 2.53,
+      "impressions": 396,
+      "reach": 237
+     },
+     "type": null,
+     "text": "منظمتك تزيد إيراداتها كل عام... فلماذا ما زال فريقها مرهقًا؟"
+    },
+    {
+     "at": "2026-12-09 09:01",
+     "score": 111,
+     "stats": {
+      "reactions": 105,
+      "comments": 6,
+      "eng. rate": 1.1,
+      "impressions": 10110,
+      "reach": 6902
+     },
+     "type": null,
+     "text": "توقعي: عدد كبير من الجمعيات القائمة اليوم لن يصمد حتى ٢٠٣٠.\n"
+    },
+    {
+     "at": "2026-12-07 09:00",
+     "score": 9,
+     "stats": {
+      "reactions": 9,
+      "comments": 0,
+      "eng. rate": 2.39,
+      "impressions": 376,
+      "reach": 242
+     },
+     "type": null,
+     "text": "ساعة التطوع التي لا تُسجَّل لا تدخل تقرير الأثر، ولا تصل إلى"
+    },
+    {
+     "at": "2026-12-06 09:00",
+     "score": 14,
      "stats": {
       "reactions": 13,
-      "comments": 0,
-      "eng. rate": 1.3,
-      "impressions": 1001,
-      "reach": 631
+      "comments": 1,
+      "eng. rate": 3.85,
+      "impressions": 364,
+      "reach": 243
      },
      "type": null,
-     "text": "أبرز ملتقيات القطاع غير الربحي وأيامه العالمية في نوفمبر، في"
+     "text": "التسويق الخيري علاقة تُبنى، لا طلب تبرع يتكرر.\n\n🤝 لا يسمع ال"
     },
     {
-     "at": "2026-10-31 13:00",
-     "score": 9,
+     "at": "2026-12-03 10:00",
+     "score": 5,
      "stats": {
-      "reactions": 9,
+      "reactions": 5,
       "comments": 0,
-      "eng. rate": 1.53,
-      "impressions": 588,
-      "reach": 384
+      "eng. rate": 2.63,
+      "impressions": 190,
+      "reach": 122
      },
      "type": null,
-     "text": "نتيجة سؤالنا: لو توقفت التبرعات اليوم، كم شهرًا تصمد المنظمة"
+     "text": "في اليوم الدولي للأشخاص ذوي الإعاقة نطرح سؤالًا مختلفًا: كيف"
     },
     {
-     "at": "2026-11-03 13:02",
-     "score": 9,
+     "at": "2026-12-02 09:00",
+     "score": 3,
      "stats": {
-      "reactions": 9,
+      "reactions": 3,
       "comments": 0,
-      "eng. rate": 1.71,
-      "impressions": 525,
-      "reach": 353
+      "eng. rate": 2.52,
+      "impressions": 119,
+      "reach": 86
      },
      "type": null,
-     "text": "خلاصة دراستنا في صورة واحدة.\n\nبلغت النتيجة العامة لمحاور الد"
+     "text": "قناعة بنيتها عبر سنوات العمل:\n\nالمنظمة التي لا تملك أصولًا م"
     },
     {
-     "at": "2026-10-29 13:01",
+     "at": "2026-11-30 09:00",
+     "score": 23,
+     "stats": {
+      "reactions": 23,
+      "comments": 0,
+      "eng. rate": 1.92,
+      "impressions": 1199,
+      "reach": 683
+     },
+     "type": null,
+     "text": "أبرز ملتقيات القطاع غير الربحي وأيامه العالمية في ديسمبر، في"
+    },
+    {
+     "at": "2026-11-25 10:00",
+     "score": 36,
+     "stats": {
+      "reactions": 36,
+      "comments": 0,
+      "eng. rate": 1.42,
+      "impressions": 2534,
+      "reach": 1566
+     },
+     "type": null,
+     "text": "ماذا تعني ميزانية 2027 للقطاع غير الربحي؟\n\nينخفض الإنفاق الع"
+    },
+    {
+     "at": "2026-11-24 09:00",
+     "score": 11,
+     "stats": {
+      "reactions": 11,
+      "comments": 0,
+      "eng. rate": 1.31,
+      "impressions": 840,
+      "reach": 556
+     },
+     "type": null,
+     "text": "وصول التبرع ليس نهاية رحلة المتبرع، بل منتصفها.\n\nفي نموذجنا "
+    },
+    {
+     "at": "2026-11-25 09:01",
      "score": 0,
      "stats": {
       "reactions": 0,
       "comments": 0
      },
      "type": null,
-     "text": "من نتائج دراستنا مع @omaralkhairi على 370 منظمة غير ربحية:\n3"
-    }
-   ]
-  },
-  "مساء ٦–٩م": {
-   "posts": 2,
-   "avg": 13,
-   "median": 13,
-   "items": [
+     "text": "راجعت مؤخرًا بنود الإيراد لثلاث جمعيات، وواحدة فقط كانت تعرف"
+    },
     {
-     "at": "2026-11-06 18:22",
-     "score": 26,
+     "at": "2026-11-23 09:00",
+     "score": 4,
      "stats": {
-      "reactions": 20,
-      "comments": 6,
-      "eng. rate": 2.87,
-      "impressions": 906,
-      "reach": 567
+      "reactions": 4,
+      "comments": 0,
+      "eng. rate": 1.49,
+      "impressions": 268,
+      "reach": 165,
+      "video views": 51,
+      "watch time (min)": 9.49,
+      "unique viewers": 50
+     },
+     "type": null,
+     "text": "تسويق خدمات الجمعيات ومشاريعها يختلف عن التسويق التجاري في ط"
+    },
+    {
+     "at": "2026-11-22 09:00",
+     "score": 11,
+     "stats": {
+      "reactions": 11,
+      "comments": 0,
+      "eng. rate": 1.34,
+      "impressions": 818,
+      "reach": 566
+     },
+     "type": null,
+     "text": "قاعدة المتبرعين الشهريين: من خيار في نموذج التبرع إلى برنامج"
+    },
+    {
+     "at": "2026-11-16 08:40",
+     "score": 12,
+     "stats": {
+      "reactions": 11,
+      "comments": 1,
+      "eng. rate": 1.84,
+      "impressions": 652,
+      "reach": 376
+     },
+     "type": null,
+     "text": "مقال شهر نوفمبر  من نشرة «الاستدامة المالية» نوضح لماذا يجب "
+    },
+    {
+     "at": "2026-11-12 10:10",
+     "score": 6,
+     "stats": {
+      "reactions": 6,
+      "comments": 0,
+      "eng. rate": 1.78,
+      "impressions": 338,
+      "reach": 179,
+      "video views": 66,
+      "watch time (min)": 12.78,
+      "unique viewers": 57
+     },
+     "type": null,
+     "text": "القيم نفسها\n   بتعبيرٍ جديد.\n\nهويتنا 🔸🔹\n‫{hashtag|#|استدامة_"
+    },
+    {
+     "at": "2026-11-06 09:00",
+     "score": 23,
+     "stats": {
+      "reactions": 23,
+      "comments": 0,
+      "eng. rate": 2.01,
+      "impressions": 1142,
+      "reach": 757
      },
      "type": null,
      "text": "خمس أدوات تمويل مبتكرة تتجه إليها المنظمات غير الربحية، ترصد"
-    },
-    {
-     "at": "2026-11-04 18:21",
-     "score": 0,
-     "stats": {
-      "reactions": 0,
-      "comments": 0
-     },
-     "type": null,
-     "text": "سؤال لكل مجلس إدارة جمعية:\n\nلو توقفت إيراداتكم غدًا، فكم شهر"
-    }
-   ]
-  },
-  "عصر ٢–٦م": {
-   "posts": 2,
-   "avg": 24,
-   "median": 24,
-   "items": [
-    {
-     "at": "2026-11-05 15:36",
-     "score": 22,
-     "stats": {
-      "reactions": 19,
-      "comments": 3,
-      "eng. rate": 0.76,
-      "impressions": 2892,
-      "reach": 1891
-     },
-     "type": null,
-     "text": "لقد مرت ساعتين سريعاً كنت مميزا أخي هيثم ومتألق لم استطع الت"
-    },
-    {
-     "at": "2026-11-04 14:01",
-     "score": 25,
-     "stats": {
-      "reactions": 25,
-      "comments": 0,
-      "eng. rate": 2.53,
-      "impressions": 990,
-      "reach": 577
-     },
-     "type": null,
-     "text": "في ١٦ شريحة: خلاصة دراستنا  عن تطوير أدوات تمويل مبتكرة لتعز"
     }
    ]
   }
  },
  "tiktok": {
   "ليل ٩–١٢م": {
-   "posts": 11,
-   "avg": 312,
-   "median": 25,
+   "posts": 13,
+   "avg": 269,
+   "median": 29,
    "items": [
     {
-     "at": "2026-12-08 21:04",
-     "score": 25,
+     "at": "2026-12-15 21:03",
+     "score": 5,
      "stats": {
-      "reactions": 23,
+      "reactions": 5,
+      "comments": 0,
+      "eng. rate": 2.49,
+      "video views": 201,
+      "shares": 0,
+      "reach": 167,
+      "watch time (min)": 11.95,
+      "avg. watch time (sec)": 3.2
+     },
+     "type": null,
+     "text": "صورة معبّرة وجودة عالية… ماذا يحتاج المنتج التسويقي لجمعيتك "
+    },
+    {
+     "at": "2026-12-13 21:03",
+     "score": 41,
+     "stats": {
+      "reactions": 38,
+      "comments": 0,
+      "eng. rate": 2.03,
+      "video views": 2016,
+      "shares": 3,
+      "reach": 1834,
+      "watch time (min)": 253.22,
+      "avg. watch time (sec)": 8.64
+     },
+     "type": null,
+     "text": "لكل مانح منصة ومتطلبات وقوالب… حتى صارت الجمعيات تدفع لشركات"
+    },
+    {
+     "at": "2026-12-08 21:04",
+     "score": 29,
+     "stats": {
+      "reactions": 26,
       "comments": 1,
-      "eng. rate": 1.95,
-      "video views": 1281,
-      "shares": 1,
-      "reach": 898,
-      "watch time (min)": 176.32,
-      "avg. watch time (sec)": 8.27
+      "eng. rate": 1.54,
+      "video views": 1882,
+      "shares": 2,
+      "reach": 1717,
+      "watch time (min)": 272.57,
+      "avg. watch time (sec)": 8.1
      },
      "type": null,
      "text": "كيف تسوّق الجمعية لنفسها دون أن تكتفي بطلب التبرع؟ 🎯 مقطع من"
     },
     {
      "at": "2026-12-06 21:03",
-     "score": 88,
+     "score": 94,
      "stats": {
-      "reactions": 74,
+      "reactions": 80,
       "comments": 2,
-      "eng. rate": 0.16,
-      "video views": 54302,
+      "eng. rate": 0.17,
+      "video views": 54700,
       "shares": 12,
-      "reach": 53132,
-      "watch time (min)": 3261.17,
-      "avg. watch time (sec)": 3.35
+      "reach": 53711,
+      "watch time (min)": 3030.75,
+      "avg. watch time (sec)": 3.08
      },
      "type": null,
      "text": "الصندوق العائلي كيان منظم يضمن التكافل الاجتماعي بين أفراد ا"
     },
     {
      "at": "2026-12-04 21:04",
-     "score": 7,
+     "score": 8,
      "stats": {
-      "reactions": 6,
+      "reactions": 7,
       "comments": 0,
-      "eng. rate": 3,
-      "video views": 233,
+      "eng. rate": 2.88,
+      "video views": 278,
       "shares": 1,
-      "reach": 192,
-      "watch time (min)": 15.35,
-      "avg. watch time (sec)": 3.71
+      "reach": 232,
+      "watch time (min)": 17.67,
+      "avg. watch time (sec)": 3.57
      },
      "type": null,
      "text": "صفات المسوّق الناجح في القطاعات غير الربحية، من فيديوهاتنا ع"
     },
     {
      "at": "2026-11-29 21:02",
-     "score": 28,
+     "score": 31,
      "stats": {
-      "reactions": 22,
+      "reactions": 25,
       "comments": 2,
-      "eng. rate": 2.32,
-      "video views": 1205,
+      "eng. rate": 2.34,
+      "video views": 1327,
       "shares": 4,
-      "reach": 1072,
-      "watch time (min)": 107.48,
-      "avg. watch time (sec)": 4.95
+      "reach": 1209,
+      "watch time (min)": 118.77,
+      "avg. watch time (sec)": 4.88
      },
      "type": null,
      "text": "مقطع «استراتيجيات المنتج التسويقي» من فيديوهاتنا عن المنتج ا"
     },
     {
      "at": "2026-11-27 21:03",
-     "score": 22,
+     "score": 23,
      "stats": {
-      "reactions": 19,
+      "reactions": 20,
       "comments": 0,
-      "eng. rate": 2.76,
-      "video views": 797,
+      "eng. rate": 2.64,
+      "video views": 871,
       "shares": 3,
-      "reach": 712,
-      "watch time (min)": 127.37,
-      "avg. watch time (sec)": 8.65
+      "reach": 789,
+      "watch time (min)": 140.93,
+      "avg. watch time (sec)": 8.63
      },
      "type": null,
      "text": "في الأزمات، القطاع غير الربحي أول من يتحرك. المتطوعون أسرع م"
     },
     {
      "at": "2026-11-24 21:09",
-     "score": 10,
+     "score": 11,
      "stats": {
-      "reactions": 10,
+      "reactions": 11,
       "comments": 0,
-      "eng. rate": 1.62,
-      "video views": 619,
+      "eng. rate": 1.66,
+      "video views": 664,
       "shares": 0,
-      "reach": 584,
-      "watch time (min)": 66.27,
-      "avg. watch time (sec)": 5.69
+      "reach": 623,
+      "watch time (min)": 72.03,
+      "avg. watch time (sec)": 5.75
      },
      "type": null,
      "text": "العطاء قيمة أصيلة في مجتمعنا، والمطلوب من الجهات تجربة سهلة "
     },
     {
      "at": "2026-11-22 21:04",
-     "score": 705,
+     "score": 706,
      "stats": {
-      "reactions": 703,
+      "reactions": 704,
       "comments": 1,
-      "eng. rate": 6.77,
-      "video views": 10417,
+      "eng. rate": 6.76,
+      "video views": 10443,
       "shares": 1,
-      "reach": 10058,
-      "watch time (min)": 301.32,
-      "avg. watch time (sec)": 1.58
+      "reach": 10080,
+      "watch time (min)": 303.98,
+      "avg. watch time (sec)": 1.59
      },
      "type": null,
      "text": "ما مراحل الحملة التسويقية لجمعيتك؟ 📣 من تحديد المنتج التسويق"
     },
     {
      "at": "2026-11-20 21:04",
-     "score": 9,
+     "score": 10,
      "stats": {
-      "reactions": 8,
+      "reactions": 9,
       "comments": 1,
-      "eng. rate": 2.04,
-      "video views": 441,
+      "eng. rate": 2.11,
+      "video views": 473,
       "shares": 0,
-      "reach": 397,
-      "watch time (min)": 34.75,
-      "avg. watch time (sec)": 4.25
+      "reach": 431,
+      "watch time (min)": 38.22,
+      "avg. watch time (sec)": 4.29
      },
      "type": null,
      "text": "ليس كل مشروع تنموي يحقق الأثر! فما الذي يصنع الفرق؟ شاهد للن"
     },
     {
      "at": "2026-11-17 21:04",
-     "score": 31,
+     "score": 32,
      "stats": {
-      "reactions": 26,
+      "reactions": 27,
       "comments": 0,
-      "eng. rate": 1.81,
-      "video views": 1717,
+      "eng. rate": 1.79,
+      "video views": 1791,
       "shares": 5,
-      "reach": 1529,
-      "watch time (min)": 187.5,
-      "avg. watch time (sec)": 6
+      "reach": 1584,
+      "watch time (min)": 201.78,
+      "avg. watch time (sec)": 6.22
      },
      "type": null,
      "text": "ثلاثة أسس للاستدامة المالية لأي منظمة غير ربحية: ضبط المصروف"
@@ -658,67 +631,413 @@
     },
     {
      "at": "2026-11-08 21:03",
-     "score": 2503,
+     "score": 2506,
      "stats": {
-      "reactions": 2476,
+      "reactions": 2479,
       "comments": 2,
-      "eng. rate": 13.36,
-      "video views": 18738,
+      "eng. rate": 13.3,
+      "video views": 18837,
       "shares": 25,
-      "reach": 18004,
-      "watch time (min)": 939.7,
-      "avg. watch time (sec)": 2.76
+      "reach": 18074,
+      "watch time (min)": 963.23,
+      "avg. watch time (sec)": 2.82
      },
      "type": null,
      "text": "من أين يأتي تمويل الجمعيات؟ 💡 مقطع من لقاء «القطاع الرابح» ع"
     }
    ]
-  },
-  "مساء ٦–٩م": {
-   "posts": 2,
-   "avg": 12,
-   "median": 12,
-   "items": [
-    {
-     "at": "2026-11-03 19:06",
-     "score": 9,
-     "stats": {
-      "reactions": 9,
-      "comments": 0,
-      "eng. rate": 1.76,
-      "video views": 511,
-      "shares": 0,
-      "reach": 439,
-      "watch time (min)": 24.33,
-      "avg. watch time (sec)": 2.66
-     },
-     "type": null,
-     "text": "أكبر 4 تحديات تواجه تمويل الجمعيات، بحسب 370 منظمة. أيها توا"
-    },
-    {
-     "at": "2026-10-30 19:06",
-     "score": 15,
-     "stats": {
-      "reactions": 11,
-      "comments": 1,
-      "eng. rate": 2.58,
-      "video views": 582,
-      "shares": 3,
-      "reach": 492,
-      "watch time (min)": 36.58,
-      "avg. watch time (sec)": 3.5
-     },
-     "type": null,
-     "text": "دراسة على 370 جمعية في أقل من دقيقة: أين يقف تمويل القطاع غي"
-    }
-   ]
   }
  },
  "x": {
-  "صباح ٨–١١ص": {
-   "posts": 16,
-   "avg": 20,
+  "عصر ٢–٦م": {
+   "posts": 8,
+   "avg": 10,
+   "median": 3,
+   "items": [
+    {
+     "at": "2026-12-17 17:00",
+     "score": 4,
+     "stats": {
+      "reactions": 2,
+      "comments": 1,
+      "eng. rate": 1.91,
+      "reposts": 1,
+      "impressions": 470,
+      "clicks": 0
+     },
+     "type": null,
+     "text": "⏰ بعد ساعة نبدأ تدشين وتوقيع كتابنا «التسويق غير الربحي: كيف"
+    },
+    {
+     "at": "2026-12-17 14:40",
+     "score": 0,
+     "stats": {
+      "reactions": 0,
+      "comments": 0,
+      "eng. rate": 1.8,
+      "reposts": 0,
+      "impressions": 222,
+      "clicks": 0
+     },
+     "type": null,
+     "text": "اليوم موعدنا! 📣\nنلتقيكم في ركن المؤلف السعودي بـ#معرض_الرياض"
+    },
+    {
+     "at": "2026-11-29 17:17",
+     "score": 20,
+     "stats": {
+      "reactions": 19,
+      "comments": 0,
+      "eng. rate": 10.8,
+      "reposts": 1,
+      "impressions": 2047,
+      "clicks": 13
+     },
+     "type": null,
+     "text": "أغلب الجمعيات تبدأ الاستثمار الاجتماعي من الفكرة،\nوالقليل يب"
+    },
+    {
+     "at": "2026-11-29 16:00",
+     "score": 0,
+     "stats": {
+      "reactions": 0,
+      "comments": 0,
+      "eng. rate": 0,
+      "reposts": 0,
+      "impressions": 0,
+      "clicks": 0
+     },
+     "type": null,
+     "text": "أغلب الجمعيات تبدأ الاستثمار الاجتماعي من الفكرة،\nوالقليل يب"
+    },
+    {
+     "at": "2026-11-20 15:11",
+     "score": 42,
+     "stats": {
+      "reactions": 39,
+      "comments": 1,
+      "eng. rate": 12.09,
+      "reposts": 2,
+      "impressions": 5253,
+      "clicks": 64
+     },
+     "type": null,
+     "text": "تفكّر جمعيتك بتأسيس وحدة للاستثمار الاجتماعي؟ ابدأ بتقييم جا"
+    },
+    {
+     "at": "2026-11-20 15:10",
+     "score": 0,
+     "stats": {
+      "reactions": 0,
+      "comments": 0,
+      "eng. rate": 2.98,
+      "reposts": 0,
+      "impressions": 168,
+      "clicks": 1
+     },
+     "type": null,
+     "text": "تفكّر جمعيتك بتأسيس وحدة للاستثمار الاجتماعي؟ ابدأ بتقييم جا"
+    },
+    {
+     "at": "2026-11-16 16:14",
+     "score": 9,
+     "stats": {
+      "reactions": 8,
+      "comments": 0,
+      "eng. rate": 5.21,
+      "reposts": 1,
+      "impressions": 940,
+      "clicks": 0
+     },
+     "type": null,
+     "text": "كل ريال مرهون بمشروع، ولا دخل حرّ يغطي البنية المؤسسية.\nهكذا"
+    },
+    {
+     "at": "2026-11-12 16:35",
+     "score": 2,
+     "stats": {
+      "reactions": 0,
+      "comments": 1,
+      "eng. rate": 8.44,
+      "reposts": 1,
+      "impressions": 853,
+      "clicks": 5
+     },
+     "type": null,
+     "text": "يسعدني أن أكون ضيفًا في الجلسة الثانية من «قهوة الاستدامة»، "
+    }
+   ]
+  },
+  "مساء ٦–٩م": {
+   "posts": 5,
+   "avg": 25,
+   "median": 6,
+   "items": [
+    {
+     "at": "2026-12-16 19:56",
+     "score": 6,
+     "stats": {
+      "reactions": 3,
+      "comments": 1,
+      "eng. rate": 1.86,
+      "reposts": 2,
+      "impressions": 538,
+      "clicks": 1
+     },
+     "type": null,
+     "text": "موعدنا غدًا، لا تفوّتوه! 📣\nنلتقيكم في ركن المؤلف السعودي بـ#"
+    },
+    {
+     "at": "2026-12-15 18:00",
+     "score": 6,
+     "stats": {
+      "reactions": 4,
+      "comments": 0,
+      "eng. rate": 6.16,
+      "reposts": 2,
+      "impressions": 812,
+      "clicks": 5
+     },
+     "type": null,
+     "text": "📚 كتابان من إصداراتنا في #معرض_الرياض_الدولي_للكتاب حتى ١٩ د"
+    },
+    {
+     "at": "2026-12-13 18:01",
+     "score": 11,
+     "stats": {
+      "reactions": 9,
+      "comments": 2,
+      "eng. rate": 7.17,
+      "reposts": 0,
+      "impressions": 963,
+      "clicks": 17
+     },
+     "type": null,
+     "text": "📘 ١٨ فصلًا في ٦ أجزاء: من «لماذا يعطي المتبرع؟» إلى قياس الأ"
+    },
+    {
+     "at": "2026-12-09 18:00",
+     "score": 101,
+     "stats": {
+      "reactions": 88,
+      "comments": 1,
+      "eng. rate": 16.16,
+      "reposts": 12,
+      "impressions": 13615,
+      "clicks": 356
+     },
+     "type": null,
+     "text": "🔮 توقعي: عدد كبير من الجمعيات القائمة لن يصمد حتى ٢٠٣٠.\nوالس"
+    },
+    {
+     "at": "2026-11-06 18:22",
+     "score": 0,
+     "stats": {
+      "reactions": 0,
+      "comments": 0,
+      "eng. rate": 0,
+      "reposts": 0,
+      "impressions": 0,
+      "clicks": 0
+     },
+     "type": null,
+     "text": "5 أدوات تمويل مبتكرة تتجه إليها الجمعيات، من دراستنا مع @oma"
+    }
+   ]
+  },
+  "ظهر ١١ص–٢م": {
+   "posts": 13,
+   "avg": 24,
    "median": 12,
+   "items": [
+    {
+     "at": "2026-12-14 11:10",
+     "score": 21,
+     "stats": {
+      "reactions": 13,
+      "comments": 0,
+      "eng. rate": 6.1,
+      "reposts": 8,
+      "impressions": 1655,
+      "clicks": 20
+     },
+     "type": null,
+     "text": "يسعدنا دعوتكم لحضور تدشين وتوقيع كتاب «التسويق غير الربحي: ك"
+    },
+    {
+     "at": "2026-12-13 11:30",
+     "score": 54,
+     "stats": {
+      "reactions": 46,
+      "comments": 4,
+      "eng. rate": 10.76,
+      "reposts": 4,
+      "impressions": 9197,
+      "clicks": 325
+     },
+     "type": null,
+     "text": "📌 أُلغي «التوطين من خلال الاستثمار الاجتماعي»: كوادر تعمل في"
+    },
+    {
+     "at": "2026-12-12 13:00",
+     "score": 3,
+     "stats": {
+      "reactions": 3,
+      "comments": 0,
+      "eng. rate": 4.62,
+      "reposts": 0,
+      "impressions": 953,
+      "clicks": 9
+     },
+     "type": null,
+     "text": "قضيتك عادلة… فلماذا لا يقتنع الجميع؟ 🤔\n📘 الجواب في كتابنا ال"
+    },
+    {
+     "at": "2026-12-06 12:30",
+     "score": 12,
+     "stats": {
+      "reactions": 11,
+      "comments": 0,
+      "eng. rate": 6.07,
+      "reposts": 1,
+      "impressions": 1648,
+      "clicks": 28
+     },
+     "type": null,
+     "text": "📩 رسالتان للمانحين أنفسهم:\nقصة أسرة تجاوزت أزمتها، وحاجة عاج"
+    },
+    {
+     "at": "2026-12-05 12:38",
+     "score": 20,
+     "stats": {
+      "reactions": 16,
+      "comments": 0,
+      "eng. rate": 8.24,
+      "reposts": 4,
+      "impressions": 2379,
+      "clicks": 60
+     },
+     "type": null,
+     "text": "🤝 شكرًا لكل متطوع\n🌱 التطوع عطاء يعود على صاحبه: مهارة تُبنى،"
+    },
+    {
+     "at": "2026-12-03 12:30",
+     "score": 6,
+     "stats": {
+      "reactions": 4,
+      "comments": 1,
+      "eng. rate": 4.75,
+      "reposts": 1,
+      "impressions": 758,
+      "clicks": 9
+     },
+     "type": null,
+     "text": "🤝 قصة تستدر الشفقة قد تكلّف الجمعية صدقها أمام داعميها.\n\n📘 ف"
+    },
+    {
+     "at": "2026-12-02 12:30",
+     "score": 4,
+     "stats": {
+      "reactions": 3,
+      "comments": 1,
+      "eng. rate": 5.82,
+      "reposts": 0,
+      "impressions": 704,
+      "clicks": 18
+     },
+     "type": null,
+     "text": "✍️ أول جملة في نداء التبرع تقرر: يكمل القارئ أم يغادر؟\n\n📘 في"
+    },
+    {
+     "at": "2026-12-01 12:30",
+     "score": 6,
+     "stats": {
+      "reactions": 5,
+      "comments": 0,
+      "eng. rate": 5.17,
+      "reposts": 1,
+      "impressions": 831,
+      "clicks": 13
+     },
+     "type": null,
+     "text": "الحملة الناجحة لا تبدأ يوم إطلاقها، بل بتهيئة قبله\nثم الإطلا"
+    },
+    {
+     "at": "2026-11-29 12:30",
+     "score": 18,
+     "stats": {
+      "reactions": 15,
+      "comments": 0,
+      "eng. rate": 5.14,
+      "reposts": 3,
+      "impressions": 1770,
+      "clicks": 20
+     },
+     "type": null,
+     "text": "«تنوع الإيرادات» محور في مقياسنا المجاني لجاهزية جمعيتك للاس"
+    },
+    {
+     "at": "2026-11-25 12:30",
+     "score": 31,
+     "stats": {
+      "reactions": 30,
+      "comments": 0,
+      "eng. rate": 12.95,
+      "reposts": 1,
+      "impressions": 4371,
+      "clicks": 96
+     },
+     "type": null,
+     "text": "ميزانية 2027: إنفاق أقل بنحو 3%، و18.9+ مليار ريال لمشاريع «"
+    },
+    {
+     "at": "2026-11-11 11:11",
+     "score": 130,
+     "stats": {
+      "reactions": 76,
+      "comments": 21,
+      "eng. rate": 8.15,
+      "reposts": 33,
+      "impressions": 9570,
+      "clicks": 185
+     },
+     "type": null,
+     "text": "اليوم بحمد الله، 11/11، تنطلق هويتنا الجديدة 🔸🔹\n\nهويةٌ تعبّر"
+    },
+    {
+     "at": "2026-11-10 12:14",
+     "score": 7,
+     "stats": {
+      "reactions": 6,
+      "comments": 0,
+      "eng. rate": 3.01,
+      "reposts": 1,
+      "impressions": 1725,
+      "clicks": 0
+     },
+     "type": null,
+     "text": "11/11/2026 - 11:11am 🔶🔷\n#القطاع_غير_الربحي"
+    },
+    {
+     "at": "2026-11-08 11:51",
+     "score": 0,
+     "stats": {
+      "reactions": 0,
+      "comments": 0,
+      "eng. rate": 0.92,
+      "reposts": 0,
+      "impressions": 764,
+      "clicks": 0
+     },
+     "type": null,
+     "text": "قـريـبـًا 👀\n انتـظـرونــا…"
+    }
+   ]
+  },
+  "صباح ٨–١١ص": {
+   "posts": 12,
+   "avg": 24,
+   "median": 14,
    "items": [
     {
      "at": "2026-12-10 10:33",
@@ -726,9 +1045,9 @@
      "stats": {
       "reactions": 9,
       "comments": 1,
-      "eng. rate": 5.82,
+      "eng. rate": 6.1,
       "reposts": 4,
-      "impressions": 1066,
+      "impressions": 1181,
       "clicks": 0
      },
      "type": null,
@@ -740,10 +1059,10 @@
      "stats": {
       "reactions": 23,
       "comments": 0,
-      "eng. rate": 12.4,
+      "eng. rate": 12.15,
       "reposts": 5,
-      "impressions": 2387,
-      "clicks": 32
+      "impressions": 2453,
+      "clicks": 33
      },
      "type": null,
      "text": "📖 نمو الإيراد لا يعني أن منظمتك مستدامة.\nخمسة مؤشرات تكشف مو"
@@ -754,24 +1073,24 @@
      "stats": {
       "reactions": 0,
       "comments": 0,
-      "eng. rate": 4.65,
+      "eng. rate": 4.93,
       "reposts": 1,
-      "impressions": 709,
-      "clicks": 8
+      "impressions": 750,
+      "clicks": 9
      },
      "type": null,
      "text": "⏳ ١١١ مليون ساعة تطوع… كم منها في تقرير جمعيتك؟\nما لا يوثَّق"
     },
     {
      "at": "2026-11-30 09:00",
-     "score": 108,
+     "score": 109,
      "stats": {
-      "reactions": 96,
+      "reactions": 97,
       "comments": 2,
-      "eng. rate": 19.04,
+      "eng. rate": 19.05,
       "reposts": 10,
-      "impressions": 12929,
-      "clicks": 380
+      "impressions": 13031,
+      "clicks": 386
      },
      "type": null,
      "text": "أبرز ملتقيات القطاع غير الربحي وأيامه العالمية في ديسمبر.\nاح"
@@ -887,394 +1206,9 @@
      },
      "type": null,
      "text": "5 أدوات تمويل مبتكرة تتجه إليها الجمعيات، من دراستنا مع @oma"
-    },
-    {
-     "at": "2026-11-03 09:30",
-     "score": 4,
-     "stats": {
-      "reactions": 3,
-      "comments": 0,
-      "eng. rate": 4.71,
-      "reposts": 1,
-      "impressions": 807,
-      "clicks": 1
-     },
-     "type": null,
-     "text": "الدراسة في صورة واحدة: خمسة محاور، ونتيجة عامة 77.2%.\nوعي مت"
-    },
-    {
-     "at": "2026-10-31 09:30",
-     "score": 31,
-     "stats": {
-      "reactions": 29,
-      "comments": 0,
-      "eng. rate": 8.52,
-      "reposts": 2,
-      "impressions": 4084,
-      "clicks": 36
-     },
-     "type": null,
-     "text": "لدى 47% من الجمعيات، لا تتجاوز التبرعات غير المقيدة 5% من إج"
-    },
-    {
-     "at": "2026-10-30 10:52",
-     "score": 5,
-     "stats": {
-      "reactions": 4,
-      "comments": 0,
-      "eng. rate": 6.37,
-      "reposts": 1,
-      "impressions": 1021,
-      "clicks": 10
-     },
-     "type": null,
-     "text": "لو توقفت التبرعات اليوم، كم شهرًا تستطيع جمعيتك تغطية نفقاته"
-    },
-    {
-     "at": "2026-10-30 09:30",
-     "score": 0,
-     "stats": {
-      "reactions": 0,
-      "comments": 0,
-      "eng. rate": 0,
-      "reposts": 0,
-      "impressions": 0,
-      "clicks": 0
-     },
-     "type": null,
-     "text": "لو توقفت التبرعات اليوم، كم شهرًا تستطيع جمعيتك تغطية نفقاته"
-    }
-   ]
-  },
-  "مساء ٦–٩م": {
-   "posts": 2,
-   "avg": 50,
-   "median": 50,
-   "items": [
-    {
-     "at": "2026-12-09 18:00",
-     "score": 100,
-     "stats": {
-      "reactions": 87,
-      "comments": 1,
-      "eng. rate": 16.33,
-      "reposts": 12,
-      "impressions": 13160,
-      "clicks": 348
-     },
-     "type": null,
-     "text": "🔮 توقعي: عدد كبير من الجمعيات القائمة لن يصمد حتى ٢٠٣٠.\nوالس"
-    },
-    {
-     "at": "2026-11-06 18:22",
-     "score": 0,
-     "stats": {
-      "reactions": 0,
-      "comments": 0,
-      "eng. rate": 0,
-      "reposts": 0,
-      "impressions": 0,
-      "clicks": 0
-     },
-     "type": null,
-     "text": "5 أدوات تمويل مبتكرة تتجه إليها الجمعيات، من دراستنا مع @oma"
-    }
-   ]
-  },
-  "ظهر ١١ص–٢م": {
-   "posts": 14,
-   "avg": 22,
-   "median": 10,
-   "items": [
-    {
-     "at": "2026-12-06 12:30",
-     "score": 11,
-     "stats": {
-      "reactions": 10,
-      "comments": 0,
-      "eng. rate": 6,
-      "reposts": 1,
-      "impressions": 1616,
-      "clicks": 28
-     },
-     "type": null,
-     "text": "📩 رسالتان للمانحين أنفسهم:\nقصة أسرة تجاوزت أزمتها، وحاجة عاج"
-    },
-    {
-     "at": "2026-12-05 12:38",
-     "score": 20,
-     "stats": {
-      "reactions": 16,
-      "comments": 0,
-      "eng. rate": 8.35,
-      "reposts": 4,
-      "impressions": 2348,
-      "clicks": 60
-     },
-     "type": null,
-     "text": "🤝 شكرًا لكل متطوع\n🌱 التطوع عطاء يعود على صاحبه: مهارة تُبنى،"
-    },
-    {
-     "at": "2026-12-03 12:30",
-     "score": 6,
-     "stats": {
-      "reactions": 4,
-      "comments": 1,
-      "eng. rate": 4.76,
-      "reposts": 1,
-      "impressions": 736,
-      "clicks": 9
-     },
-     "type": null,
-     "text": "🤝 قصة تستدر الشفقة قد تكلّف الجمعية صدقها أمام داعميها.\n\n📘 ف"
-    },
-    {
-     "at": "2026-12-02 12:30",
-     "score": 3,
-     "stats": {
-      "reactions": 2,
-      "comments": 1,
-      "eng. rate": 5.98,
-      "reposts": 0,
-      "impressions": 686,
-      "clicks": 18
-     },
-     "type": null,
-     "text": "✍️ أول جملة في نداء التبرع تقرر: يكمل القارئ أم يغادر؟\n\n📘 في"
-    },
-    {
-     "at": "2026-12-01 12:30",
-     "score": 5,
-     "stats": {
-      "reactions": 4,
-      "comments": 0,
-      "eng. rate": 5.28,
-      "reposts": 1,
-      "impressions": 815,
-      "clicks": 13
-     },
-     "type": null,
-     "text": "الحملة الناجحة لا تبدأ يوم إطلاقها، بل بتهيئة قبله\nثم الإطلا"
-    },
-    {
-     "at": "2026-11-29 12:30",
-     "score": 18,
-     "stats": {
-      "reactions": 15,
-      "comments": 0,
-      "eng. rate": 5.19,
-      "reposts": 3,
-      "impressions": 1754,
-      "clicks": 20
-     },
-     "type": null,
-     "text": "«تنوع الإيرادات» محور في مقياسنا المجاني لجاهزية جمعيتك للاس"
-    },
-    {
-     "at": "2026-11-25 12:30",
-     "score": 31,
-     "stats": {
-      "reactions": 30,
-      "comments": 0,
-      "eng. rate": 12.96,
-      "reposts": 1,
-      "impressions": 4368,
-      "clicks": 96
-     },
-     "type": null,
-     "text": "ميزانية 2027: إنفاق أقل بنحو 3%، و18.9+ مليار ريال لمشاريع «"
-    },
-    {
-     "at": "2026-11-11 11:11",
-     "score": 130,
-     "stats": {
-      "reactions": 76,
-      "comments": 21,
-      "eng. rate": 8.15,
-      "reposts": 33,
-      "impressions": 9570,
-      "clicks": 185
-     },
-     "type": null,
-     "text": "اليوم بحمد الله، 11/11، تنطلق هويتنا الجديدة 🔸🔹\n\nهويةٌ تعبّر"
-    },
-    {
-     "at": "2026-11-10 12:14",
-     "score": 7,
-     "stats": {
-      "reactions": 6,
-      "comments": 0,
-      "eng. rate": 3.01,
-      "reposts": 1,
-      "impressions": 1725,
-      "clicks": 0
-     },
-     "type": null,
-     "text": "11/11/2026 - 11:11am 🔶🔷\n#القطاع_غير_الربحي"
-    },
-    {
-     "at": "2026-11-08 11:51",
-     "score": 0,
-     "stats": {
-      "reactions": 0,
-      "comments": 0,
-      "eng. rate": 0.92,
-      "reposts": 0,
-      "impressions": 764,
-      "clicks": 0
-     },
-     "type": null,
-     "text": "قـريـبـًا 👀\n انتـظـرونــا…"
-    },
-    {
-     "at": "2026-11-01 12:00",
-     "score": 53,
-     "stats": {
-      "reactions": 47,
-      "comments": 1,
-      "eng. rate": 18.89,
-      "reposts": 5,
-      "impressions": 7333,
-      "clicks": 3
-     },
-     "type": null,
-     "text": "أبرز ملتقيات القطاع غير الربحي وأيامه العالمية في نوفمبر.\nاح"
-    },
-    {
-     "at": "2026-10-31 13:00",
-     "score": 5,
-     "stats": {
-      "reactions": 4,
-      "comments": 0,
-      "eng. rate": 4.77,
-      "reposts": 1,
-      "impressions": 1510,
-      "clicks": 9
-     },
-     "type": null,
-     "text": "نتيجة سؤالنا: كم شهرًا تصمد الجمعية لو توقفت التبرعات؟\nإجابة"
-    },
-    {
-     "at": "2026-11-02 13:01",
-     "score": 10,
-     "stats": {
-      "reactions": 5,
-      "comments": 1,
-      "eng. rate": 8.23,
-      "reposts": 4,
-      "impressions": 1495,
-      "clicks": 9
-     },
-     "type": null,
-     "text": "أكبر 4 تحديات تواجه تمويل الجمعيات، بحسب 370 منظمة:\n١. محدود"
-    },
-    {
-     "at": "2026-10-29 13:01",
-     "score": 16,
-     "stats": {
-      "reactions": 13,
-      "comments": 0,
-      "eng. rate": 5.93,
-      "reposts": 3,
-      "impressions": 2143,
-      "clicks": 0
-     },
-     "type": null,
-     "text": "39% من الجمعيات لا تملك أي احتياطي مالي لمواجهة الأزمات.\n\nأز"
-    }
-   ]
-  },
-  "عصر ٢–٦م": {
-   "posts": 6,
-   "avg": 12,
-   "median": 6,
-   "items": [
-    {
-     "at": "2026-11-29 17:17",
-     "score": 20,
-     "stats": {
-      "reactions": 19,
-      "comments": 0,
-      "eng. rate": 10.97,
-      "reposts": 1,
-      "impressions": 2005,
-      "clicks": 13
-     },
-     "type": null,
-     "text": "أغلب الجمعيات تبدأ الاستثمار الاجتماعي من الفكرة،\nوالقليل يب"
-    },
-    {
-     "at": "2026-11-29 16:00",
-     "score": 0,
-     "stats": {
-      "reactions": 0,
-      "comments": 0,
-      "eng. rate": 0,
-      "reposts": 0,
-      "impressions": 0,
-      "clicks": 0
-     },
-     "type": null,
-     "text": "أغلب الجمعيات تبدأ الاستثمار الاجتماعي من الفكرة،\nوالقليل يب"
-    },
-    {
-     "at": "2026-11-20 15:11",
-     "score": 42,
-     "stats": {
-      "reactions": 39,
-      "comments": 1,
-      "eng. rate": 12.09,
-      "reposts": 2,
-      "impressions": 5253,
-      "clicks": 64
-     },
-     "type": null,
-     "text": "تفكّر جمعيتك بتأسيس وحدة للاستثمار الاجتماعي؟ ابدأ بتقييم جا"
-    },
-    {
-     "at": "2026-11-20 15:10",
-     "score": 0,
-     "stats": {
-      "reactions": 0,
-      "comments": 0,
-      "eng. rate": 2.98,
-      "reposts": 0,
-      "impressions": 168,
-      "clicks": 1
-     },
-     "type": null,
-     "text": "تفكّر جمعيتك بتأسيس وحدة للاستثمار الاجتماعي؟ ابدأ بتقييم جا"
-    },
-    {
-     "at": "2026-11-16 16:14",
-     "score": 9,
-     "stats": {
-      "reactions": 8,
-      "comments": 0,
-      "eng. rate": 5.21,
-      "reposts": 1,
-      "impressions": 940,
-      "clicks": 0
-     },
-     "type": null,
-     "text": "كل ريال مرهون بمشروع، ولا دخل حرّ يغطي البنية المؤسسية.\nهكذا"
-    },
-    {
-     "at": "2026-11-12 16:35",
-     "score": 2,
-     "stats": {
-      "reactions": 0,
-      "comments": 1,
-      "eng. rate": 8.44,
-      "reposts": 1,
-      "impressions": 853,
-      "clicks": 5
-     },
-     "type": null,
-     "text": "يسعدني أن أكون ضيفًا في الجلسة الثانية من «قهوة الاستدامة»، "
     }
    ]
   }
  },
- "updated": "2026-12-13T04:40:13.114477+00:00"
+ "updated": "2026-12-20T04:39:48.787200+00:00"
 }
