@@ -17,7 +17,7 @@
   "externalLink": "https://www.tiktok.com/@hamedalthiabi/video/7719592699761888520?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
   "ideaId": null,
   "isCustomScheduled": true,
-  "metricsUpdatedAt": "2026-12-20T04:10:13.439Z",
+  "metricsUpdatedAt": "2026-12-20T07:37:15.784Z",
   "notificationStatus": null,
   "schedulingType": "automatic",
   "sentAt": "2026-12-15T18:03:48.452Z",
@@ -27,7 +27,7 @@
   "text": "صورة معبّرة وجودة عالية… ماذا يحتاج المنتج التسويقي لجمعيتك أيضًا؟ 🎯 «عناصر تصميم المنتج التسويقي»، مقطع من فيديوهاتنا عن المنتج التسويقي. شاهد للنهاية وشاركنا رأيك 👇 إن كنت مهتمًا بالقطاع غير الربحي، فقناتنا على واتساب تعرض كل ما يخصه: https://whatsapp.com/channel/0029VaDG6R49Gv7Okjpy860R #المنتج_التسويقي #التسويق_الخيري #القطاع_غير_الربحي #اكسبلور #explore #fyp #foryou #foryoupage #viral #ترند #السعودية #تيك_توك_السعودية",
   "via": "buffer",
   "createdAt": "2026-12-15T13:17:46.697Z",
-  "updatedAt": "2026-12-20T04:10:13.439Z",
+  "updatedAt": "2026-12-20T07:37:15.784Z",
   "metrics": [
    {
     "description": "Also called Likes on TikTok. This shows how many people reacted to your post.",
@@ -48,14 +48,14 @@
     "name": "Eng. Rate",
     "type": "engagementRate",
     "unit": "percentage",
-    "value": 2.49
+    "value": 2.48
    },
    {
     "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
     "name": "Video Views",
     "type": "views",
     "unit": "count",
-    "value": 201
+    "value": 202
    },
    {
     "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
@@ -69,21 +69,21 @@
     "name": "Reach",
     "type": "reach",
     "unit": "count",
-    "value": 167
+    "value": 179
    },
    {
     "description": "The total time people spent watching your video, added up over every view.",
     "name": "Watch Time (min)",
     "type": "totalTimeWatched",
     "unit": "count",
-    "value": 11.95
+    "value": 11.97
    },
    {
     "description": "How long people watched your video for on average. Shows how well the video holds attention.",
     "name": "Avg. Watch Time (sec)",
     "type": "averageTimeWatched",
     "unit": "count",
-    "value": 3.2
+    "value": 3.19
    }
   ]
  },
@@ -105,7 +105,7 @@
   "externalLink": "https://www.tiktok.com/@hamedalthiabi/video/7718850488896113921?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
   "ideaId": null,
   "isCustomScheduled": true,
-  "metricsUpdatedAt": "2026-12-20T04:10:13.434Z",
+  "metricsUpdatedAt": "2026-12-20T07:37:15.784Z",
   "notificationStatus": null,
   "schedulingType": "automatic",
   "sentAt": "2026-12-13T18:03:22.481Z",
@@ -115,7 +115,7 @@
   "text": "لكل مانح منصة ومتطلبات وقوالب… حتى صارت الجمعيات تدفع لشركات تعقّب عنها! 😅 هل تعيش جمعيتك هذا؟ مقطع من حلقتنا في بودكاست «حكاية القطاع» عن إدارة الجمعيات الأهلية. شاهد للنهاية وشاركنا رأيك 👇 إن كنت مهتمًا بالقطاع غير الربحي، فقناتنا على واتساب تعرض كل ما يخصه: https://whatsapp.com/channel/0029VaDG6R49Gv7Okjpy860R #حكاية_القطاع #تنمية_الموارد #المانحين #القطاع_غير_الربحي #اكسبلور #explore #fyp #foryou #foryoupage #viral #ترند #السعودية #تيك_توك_السعودية",
   "via": "buffer",
   "createdAt": "2026-12-13T07:39:00.097Z",
-  "updatedAt": "2026-12-20T04:10:13.434Z",
+  "updatedAt": "2026-12-20T07:37:15.784Z",
   "metrics": [
    {
     "description": "Also called Likes on TikTok. This shows how many people reacted to your post.",
@@ -143,7 +143,7 @@
     "name": "Video Views",
     "type": "views",
     "unit": "count",
-    "value": 2016
+    "value": 2019
    },
    {
     "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
@@ -164,14 +164,14 @@
     "name": "Watch Time (min)",
     "type": "totalTimeWatched",
     "unit": "count",
-    "value": 253.22
+    "value": 254.05
    },
    {
     "description": "How long people watched your video for on average. Shows how well the video holds attention.",
     "name": "Avg. Watch Time (sec)",
     "type": "averageTimeWatched",
     "unit": "count",
-    "value": 8.64
+    "value": 8.66
    }
   ]
  },
@@ -193,7 +193,7 @@
   "externalLink": "https://www.tiktok.com/@hamedalthiabi/video/7716995069751971124?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
   "ideaId": null,
   "isCustomScheduled": true,
-  "metricsUpdatedAt": "2026-12-20T04:10:13.454Z",
+  "metricsUpdatedAt": "2026-12-20T07:37:15.784Z",
   "notificationStatus": null,
   "schedulingType": "automatic",
   "sentAt": "2026-12-08T18:04:19.810Z",
@@ -203,7 +203,7 @@
   "text": "كيف تسوّق الجمعية لنفسها دون أن تكتفي بطلب التبرع؟ 🎯 مقطع من لقاء «القطاع الرابح» على قناة ذا ستيج عن التسويق للقطاع غير الربحي. شاهد المقطع وشاركنا رأيك في التعليقات 👇 إن كنت مهتمًا بالقطاع غير الربحي، فقناتنا على واتساب تعرض كل ما يخصه: https://whatsapp.com/channel/0029VaDG6R49Gv7Okjpy860R #التسويق_الخيري #تسويق #القطاع_غير_الربحي #ذا_ستيج #اكسبلور #explore #fyp #foryou #foryoupage #viral #ترند #السعودية #تيك_توك_السعودية",
   "via": "buffer",
   "createdAt": "2026-12-08T04:00:26.589Z",
-  "updatedAt": "2026-12-20T04:10:13.454Z",
+  "updatedAt": "2026-12-20T07:37:15.784Z",
   "metrics": [
    {
     "description": "Also called Likes on TikTok. This shows how many people reacted to your post.",
@@ -231,7 +231,7 @@
     "name": "Video Views",
     "type": "views",
     "unit": "count",
-    "value": 1882
+    "value": 1887
    },
    {
     "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
@@ -245,21 +245,21 @@
     "name": "Reach",
     "type": "reach",
     "unit": "count",
-    "value": 1717
+    "value": 1753
    },
    {
     "description": "The total time people spent watching your video, added up over every view.",
     "name": "Watch Time (min)",
     "type": "totalTimeWatched",
     "unit": "count",
-    "value": 272.57
+    "value": 274.72
    },
    {
     "description": "How long people watched your video for on average. Shows how well the video holds attention.",
     "name": "Avg. Watch Time (sec)",
     "type": "averageTimeWatched",
     "unit": "count",
-    "value": 8.1
+    "value": 7.99
    }
   ]
  },
@@ -281,7 +281,7 @@
   "externalLink": "https://www.tiktok.com/@hamedalthiabi/video/7716252732734197000?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
   "ideaId": null,
   "isCustomScheduled": true,
-  "metricsUpdatedAt": "2026-12-20T04:10:13.474Z",
+  "metricsUpdatedAt": "2026-12-20T07:37:15.784Z",
   "notificationStatus": null,
   "schedulingType": "automatic",
   "sentAt": "2026-12-06T18:03:05.663Z",
@@ -291,7 +291,7 @@
   "text": "الصندوق العائلي كيان منظم يضمن التكافل الاجتماعي بين أفراد العائلة، وهو اليوم من أشكال القطاع غير الربحي 🤝 الحلقة الرابعة من «سلسلة القطاع الجديد»: الصناديق العائلية. إن كنت مهتمًا بالقطاع غير الربحي، فقناتنا على واتساب تعرض كل ما يخصه: https://whatsapp.com/channel/0029VaDG6R49Gv7Okjpy860R #الصناديق_العائلية #صندوق_عائلي #القطاع_غير_الربحي #اكسبلور #explore #fyp #foryou #foryoupage #viral #ترند #السعودية #تيك_توك_السعودية",
   "via": "buffer",
   "createdAt": "2026-12-06T03:06:43.301Z",
-  "updatedAt": "2026-12-20T04:10:13.474Z",
+  "updatedAt": "2026-12-20T07:37:15.784Z",
   "metrics": [
    {
     "description": "Also called Likes on TikTok. This shows how many people reacted to your post.",
@@ -319,7 +319,7 @@
     "name": "Video Views",
     "type": "views",
     "unit": "count",
-    "value": 54700
+    "value": 54703
    },
    {
     "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
@@ -333,14 +333,14 @@
     "name": "Reach",
     "type": "reach",
     "unit": "count",
-    "value": 53711
+    "value": 53715
    },
    {
     "description": "The total time people spent watching your video, added up over every view.",
     "name": "Watch Time (min)",
     "type": "totalTimeWatched",
     "unit": "count",
-    "value": 3030.75
+    "value": 3033
    },
    {
     "description": "How long people watched your video for on average. Shows how well the video holds attention.",
@@ -369,7 +369,7 @@
   "externalLink": "https://www.tiktok.com/@hamedalthiabi/video/7715511048912162068?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
   "ideaId": null,
   "isCustomScheduled": true,
-  "metricsUpdatedAt": "2026-12-20T04:10:13.447Z",
+  "metricsUpdatedAt": "2026-12-20T07:37:15.784Z",
   "notificationStatus": null,
   "schedulingType": "automatic",
   "sentAt": "2026-12-04T18:04:02.579Z",
@@ -379,7 +379,7 @@
   "text": "صفات المسوّق الناجح في القطاعات غير الربحية، من فيديوهاتنا عن المنتج التسويقي 🎯 شاهد للنهاية وشاركنا رأيك 👇 إن كنت مهتمًا بالقطاع غير الربحي، فقناتنا على واتساب تعرض كل ما يخصه: https://whatsapp.com/channel/0029VaDG6R49Gv7Okjpy860R #التسويق #تسويق #مسوق #القطاع_غير_الربحي #اكسبلور #explore #fyp #foryou #foryoupage #viral #ترند #السعودية #تيك_توك_السعودية",
   "via": "buffer",
   "createdAt": "2026-12-04T03:12:56.896Z",
-  "updatedAt": "2026-12-20T04:10:13.447Z",
+  "updatedAt": "2026-12-20T07:37:15.784Z",
   "metrics": [
    {
     "description": "Also called Likes on TikTok. This shows how many people reacted to your post.",
@@ -421,21 +421,21 @@
     "name": "Reach",
     "type": "reach",
     "unit": "count",
-    "value": 232
+    "value": 235
    },
    {
     "description": "The total time people spent watching your video, added up over every view.",
     "name": "Watch Time (min)",
     "type": "totalTimeWatched",
     "unit": "count",
-    "value": 17.67
+    "value": 17.72
    },
    {
     "description": "How long people watched your video for on average. Shows how well the video holds attention.",
     "name": "Avg. Watch Time (sec)",
     "type": "averageTimeWatched",
     "unit": "count",
-    "value": 3.57
+    "value": 3.53
    }
   ]
  },
@@ -457,7 +457,7 @@
   "externalLink": "https://www.tiktok.com/@hamedalthiabi/video/7713655128540204308?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
   "ideaId": null,
   "isCustomScheduled": true,
-  "metricsUpdatedAt": "2026-12-20T04:10:13.463Z",
+  "metricsUpdatedAt": "2026-12-20T07:37:15.784Z",
   "notificationStatus": null,
   "schedulingType": "automatic",
   "sentAt": "2026-11-29T18:02:21.811Z",
@@ -467,7 +467,7 @@
   "text": "مقطع «استراتيجيات المنتج التسويقي» من فيديوهاتنا عن المنتج التسويقي. شاهد للنهاية وشاركنا رأيك 👇 إن كنت مهتمًا بالقطاع غير الربحي، فقناتنا على واتساب تعرض كل ما يخصه: https://whatsapp.com/channel/0029VaDG6R49Gv7Okjpy860R #التسويق #القطاع_غير_الربحي #اكسبلور #fyp #foryou #ترند #تيك_توك_السعودية",
   "via": "buffer",
   "createdAt": "2026-11-29T07:06:02.668Z",
-  "updatedAt": "2026-12-20T04:10:13.463Z",
+  "updatedAt": "2026-12-20T07:37:15.784Z",
   "metrics": [
    {
     "description": "Also called Likes on TikTok. This shows how many people reacted to your post.",
@@ -488,14 +488,14 @@
     "name": "Eng. Rate",
     "type": "engagementRate",
     "unit": "percentage",
-    "value": 2.34
+    "value": 2.33
    },
    {
     "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
     "name": "Video Views",
     "type": "views",
     "unit": "count",
-    "value": 1327
+    "value": 1328
    },
    {
     "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
@@ -516,14 +516,14 @@
     "name": "Watch Time (min)",
     "type": "totalTimeWatched",
     "unit": "count",
-    "value": 118.77
+    "value": 118.98
    },
    {
     "description": "How long people watched your video for on average. Shows how well the video holds attention.",
     "name": "Avg. Watch Time (sec)",
     "type": "averageTimeWatched",
     "unit": "count",
-    "value": 4.88
+    "value": 4.87
    }
   ]
  },
@@ -545,7 +545,7 @@
   "externalLink": "https://www.tiktok.com/@hamedalthiabi/video/7712913279986830599?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
   "ideaId": null,
   "isCustomScheduled": true,
-  "metricsUpdatedAt": "2026-12-20T04:10:13.416Z",
+  "metricsUpdatedAt": "2026-12-20T07:37:15.784Z",
   "notificationStatus": null,
   "schedulingType": "automatic",
   "sentAt": "2026-11-27T18:03:42.338Z",
@@ -555,7 +555,7 @@
   "text": "في الأزمات، القطاع غير الربحي أول من يتحرك. المتطوعون أسرع من ينزل للميدان، وفي جائحة كورونا رأينا جمعيات تعمل مع وزارة الصحة وتصنع مبادرات صحية. مقطع من حلقتنا في بودكاست «اكتفاء» لتمكين الأسر. إن كنت مهتمًا بالقطاع غير الربحي، فقناتنا على واتساب تعرض كل ما يخصه: https://whatsapp.com/channel/0029VaDG6R49Gv7Okjpy860R #القطاع_غير_الربحي #التطوع #اكسبلور #fyp #foryou #ترند #تيك_توك_السعودية",
   "via": "buffer",
   "createdAt": "2026-11-27T03:01:03.474Z",
-  "updatedAt": "2026-12-20T04:10:13.416Z",
+  "updatedAt": "2026-12-20T07:37:15.784Z",
   "metrics": [
    {
     "description": "Also called Likes on TikTok. This shows how many people reacted to your post.",
@@ -583,7 +583,7 @@
     "name": "Video Views",
     "type": "views",
     "unit": "count",
-    "value": 871
+    "value": 872
    },
    {
     "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
@@ -633,7 +633,7 @@
   "externalLink": "https://www.tiktok.com/@hamedalthiabi/video/7711800133846977798?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
   "ideaId": null,
   "isCustomScheduled": true,
-  "metricsUpdatedAt": "2026-12-20T04:10:13.397Z",
+  "metricsUpdatedAt": "2026-12-20T07:37:15.784Z",
   "notificationStatus": null,
   "schedulingType": "automatic",
   "sentAt": "2026-11-24T18:09:39.039Z",
@@ -643,7 +643,7 @@
   "text": "العطاء قيمة أصيلة في مجتمعنا، والمطلوب من الجهات تجربة سهلة وفرص قريبة ودافع إنساني. مقطع من حلقتنا في بودكاست «حكاية القطاع»: «كنا محل شبهة وصرنا مليون متطوع». شاهد للنهاية وشاركنا رأيك 👇 #المتبرع #العطاء #اكسبلور #fyp #foryou #ترند #تيك_توك_السعودية",
   "via": "buffer",
   "createdAt": "2026-11-24T03:38:30.631Z",
-  "updatedAt": "2026-12-20T04:10:13.397Z",
+  "updatedAt": "2026-12-20T07:37:15.784Z",
   "metrics": [
    {
     "description": "Also called Likes on TikTok. This shows how many people reacted to your post.",
@@ -685,21 +685,21 @@
     "name": "Reach",
     "type": "reach",
     "unit": "count",
-    "value": 623
+    "value": 626
    },
    {
     "description": "The total time people spent watching your video, added up over every view.",
     "name": "Watch Time (min)",
     "type": "totalTimeWatched",
     "unit": "count",
-    "value": 72.03
+    "value": 72.15
    },
    {
     "description": "How long people watched your video for on average. Shows how well the video holds attention.",
     "name": "Avg. Watch Time (sec)",
     "type": "averageTimeWatched",
     "unit": "count",
-    "value": 5.75
+    "value": 5.73
    }
   ]
  },
@@ -721,7 +721,7 @@
   "externalLink": "https://www.tiktok.com/@hamedalthiabi/video/7711057640083737877?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
   "ideaId": null,
   "isCustomScheduled": true,
-  "metricsUpdatedAt": "2026-12-20T04:10:13.443Z",
+  "metricsUpdatedAt": "2026-12-20T07:37:15.784Z",
   "notificationStatus": null,
   "schedulingType": "automatic",
   "sentAt": "2026-11-22T18:04:34.829Z",
@@ -731,7 +731,7 @@
   "text": "ما مراحل الحملة التسويقية لجمعيتك؟ 📣 من تحديد المنتج التسويقي إلى حساب كلفة الحملة، مقطع من فيديوهاتنا عن المنتج التسويقي. شاهد للنهاية وشاركنا رأيك 👇 إن كنت مهتمًا بالقطاع غير الربحي، فقناتنا على واتساب تعرض كل ما يخصه: https://whatsapp.com/channel/0029VaDG6R49Gv7Okjpy860R #التسويق #القطاع_غير_الربحي #اكسبلور #fyp #foryou #ترند #تيك_توك_السعودية",
   "via": "buffer",
   "createdAt": "2026-11-22T04:58:37.653Z",
-  "updatedAt": "2026-12-20T04:10:13.443Z",
+  "updatedAt": "2026-12-20T07:37:15.784Z",
   "metrics": [
    {
     "description": "Also called Likes on TikTok. This shows how many people reacted to your post.",
@@ -773,14 +773,14 @@
     "name": "Reach",
     "type": "reach",
     "unit": "count",
-    "value": 10080
+    "value": 10087
    },
    {
     "description": "The total time people spent watching your video, added up over every view.",
     "name": "Watch Time (min)",
     "type": "totalTimeWatched",
     "unit": "count",
-    "value": 303.98
+    "value": 304.05
    },
    {
     "description": "How long people watched your video for on average. Shows how well the video holds attention.",
@@ -809,7 +809,7 @@
   "externalLink": "https://www.tiktok.com/@hamedalthiabi/video/7710315709695364370?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
   "ideaId": null,
   "isCustomScheduled": true,
-  "metricsUpdatedAt": "2026-12-20T04:10:13.491Z",
+  "metricsUpdatedAt": "2026-12-20T07:37:15.784Z",
   "notificationStatus": null,
   "schedulingType": "automatic",
   "sentAt": "2026-11-20T18:04:20.520Z",
@@ -819,7 +819,7 @@
   "text": "ليس كل مشروع تنموي يحقق الأثر! فما الذي يصنع الفرق؟ شاهد للنهاية 👇 مقطع من حلقتنا في بودكاست «اكتفاء» لتمكين الأسر. رؤى وأدوات أسبوعية في قناتنا على واتساب: https://whatsapp.com/channel/0029VaDG6R49Gv7Okjpy860R #الأثر #القطاع_غير_الربحي #اكسبلور #fyp #foryou #ترند #تيك_توك_السعودية",
   "via": "buffer",
   "createdAt": "2026-11-20T05:18:14.611Z",
-  "updatedAt": "2026-12-20T04:10:13.491Z",
+  "updatedAt": "2026-12-20T07:37:15.784Z",
   "metrics": [
    {
     "description": "Also called Likes on TikTok. This shows how many people reacted to your post.",
