@@ -1,0 +1,47 @@
+<!doctype html><html dir="rtl" lang="ar"><head><meta charset="utf-8"><style>
+/* هوية حامد الذيابي: كحلي #002544، نحاسي #BB6841، كريمي #F8F5EE، فحمي #292F3B — IBM Plex Arabic وAvenir */
+@font-face{font-family:Ar;src:url(../brand/identity-kit/IBMPlexArabic-SemiBold.ttf);font-weight:600}
+@font-face{font-family:Ar;src:url(../brand/identity-kit/IBMPlexArabic-Regular.ttf);font-weight:400}
+@font-face{font-family:La;src:url(../brand/identity-kit/avenir-800.ttf);font-weight:800}
+@font-face{font-family:La;src:url(../brand/identity-kit/avenir-500.ttf);font-weight:500}
+*{margin:0;box-sizing:border-box}html,body{width:1600px;height:900px;overflow:hidden}
+body{font-family:Ar;background:#F8F5EE;color:#002544;position:relative}
+.panel{position:absolute;left:0;top:0;bottom:0;width:700px;background:#002544}
+.corner{position:absolute;right:0;bottom:0;width:0;height:0;border-bottom:90px solid #BB6841;border-left:90px solid transparent}
+.logo{position:absolute;top:58px;right:80px;width:210px}
+.tag{position:absolute;top:160px;right:80px;font-size:26px;font-weight:600;color:#BB6841;border:2px solid #BB6841;border-radius:999px;padding:6px 24px}
+.title{position:absolute;top:250px;right:80px;width:760px;font-size:68px;font-weight:600;line-height:1.3}
+.title em{font-style:normal;color:#BB6841}
+.n{font-family:La;font-weight:800}
+.sub{position:absolute;top:560px;right:80px;width:740px;font-size:32px;font-weight:400;line-height:1.5;color:#292F3B}
+.foot{position:absolute;right:80px;bottom:56px;font-size:26px;font-weight:600;color:#BB6841}
+.big{position:absolute;left:0;width:700px;top:120px;text-align:center;color:#F8F5EE}
+.big b{font-family:La;font-weight:800;font-size:200px;line-height:1;color:#BB6841}
+.big span{display:block;font-size:40px;font-weight:600;margin-top:10px}
+.strip-l{position:absolute;left:0;width:700px;top:625px;text-align:center;font-size:32px;font-weight:600;color:#F8F5EE}
+.url{position:absolute;left:0;width:700px;bottom:50px;text-align:center;font-family:La;font-weight:500;font-size:24px;color:#F8F5EE;opacity:.8;direction:ltr}
+svg{position:absolute;left:0;top:0}
+</style></head><body>
+<div class="panel"></div>
+<svg width="700" height="900" viewBox="0 0 700 900">
+  <!-- 12 أشهر: أول ثلاثة مضيئة ثم ينطفئ الباقي -->
+  <g transform="translate(350,560)">
+    <g id="row"></g>
+  </g>
+</svg>
+<div class="big"><b>3</b><span>أشهر أو أقل</span></div>
+<div class="strip-l">مدة صمود نحو ثلث المنظمات</div>
+<div class="url">hamedalthiabi.com</div>
+<img class="logo" src="../brand/logo_navy.png">
+<div class="tag">اليوم الدولي للتضامن الإنساني</div>
+<div class="title">لو توقفت التبرعات اليوم،<br><em>كم شهرًا</em><br>تصمد منظمتك؟</div>
+<div class="sub">والتضامن لا يكتمل إلا بمنظمات تبقى<br>حين تأتي الأزمة التالية.</div>
+<div class="foot">استدامة العطاء وأثرٌ يمتد</div>
+<div class="corner"></div>
+<script>
+var g=document.getElementById('row'),s='',w=44,gap=8,tot=12*w+11*gap,x0=-tot/2;
+for(var i=0;i<12;i++){var cx=x0+i*(w+gap)+w/2;var lit=i>=9; /* RTL: أول الأشهر من اليمين */
+ s+='<path d="M'+cx+' -22 L'+(cx+20)+' 0 L'+cx+' 22 L'+(cx-20)+' 0 Z" '+(lit?'fill="#BB6841"':'fill="none" stroke="#F8F5EE" stroke-opacity=".45" stroke-width="2"')+'/>';}
+g.innerHTML=s;
+</script>
+</body></html>
