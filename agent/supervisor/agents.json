@@ -313,6 +313,20 @@
       "employee": [
         "strategy"
       ]
+    },
+    {
+      "key": "ga4-reminder",
+      "name": "تذكير ربط GA4 بموقع حامد",
+      "kind": "scheduled",
+      "trigger": "trig_01DMa3WCD3V2fZKqWM4PtTri",
+      "every": "once",
+      "max_gap_hours": null,
+      "instructions": "نص المهمة",
+      "role": "تذكير لمرة واحدة (٢٢ ديسمبر ١٠ص) بخطوات ربط GA4 بموقع hamedalthiabi.com",
+      "check": "نجاح التشغيل",
+      "employee": [
+        "tech"
+      ]
     }
   ],
   "retired": {

@@ -146,7 +146,8 @@
         "site-engineer",
         "site-deploy",
         "site-backup",
-        "search-console"
+        "search-console",
+        "ga4-reminder"
       ],
       "trigger": "trig_01UjqCbkjLB3eRfoTrhkpEfY"
     },

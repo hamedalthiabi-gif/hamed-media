@@ -45,3 +45,4 @@
 - .github/workflows/hamed-site-deploy.yml
 
 ## دروس المدير التنفيذي
+- 2026-12-21: عند فشل workflow اقرأ سطر الخطأ الفعلي الناتج عن التشغيل (مثل «Error: Unauthorized») لا نص السكربت المطبوع في السجل، واذكره حرفيًا في التقرير. (السبب: تقرير ٢١ ديسمبر نسب فشل hamed-site-deploy إلى غياب أسرار Netlify، والسجل يقول «Unauthorized: could not retrieve site» أي أن الرمز موجود لكنه غير صالح)
