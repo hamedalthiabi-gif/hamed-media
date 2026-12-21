@@ -3,52 +3,39 @@
 @font-face{font-family:Ar;src:url(../brand/identity-kit/IBMPlexArabic-SemiBold.ttf);font-weight:600}
 @font-face{font-family:Ar;src:url(../brand/identity-kit/IBMPlexArabic-Regular.ttf);font-weight:400}
 @font-face{font-family:Ar;src:url(../brand/identity-kit/IBMPlexArabic-Bold.ttf);font-weight:700}
+@font-face{font-family:Ar;src:url(../brand/identity-kit/IBMPlexArabic-Light.ttf);font-weight:300}
 @font-face{font-family:La;src:url(../brand/identity-kit/avenir-500.ttf)}
 *{margin:0;box-sizing:border-box}html,body{width:1080px;height:1350px;overflow:hidden}
 body{font-family:Ar,La;background:#002544;color:#F8F5EE;position:relative}
-.logo{position:absolute;top:62px;right:80px;width:200px}
-.tag{position:absolute;top:70px;left:80px;font-size:23px;font-weight:600;color:#BB6841;border:2px solid #BB6841;border-radius:999px;padding:6px 22px}
-.title{position:absolute;top:180px;right:80px;left:80px;font-size:70px;font-weight:700;line-height:1.25}
-.title em{font-style:normal;color:#BB6841}
-.sub{position:absolute;top:378px;right:80px;font-size:28px;font-weight:400;color:#F8F5EE;opacity:.75}
-svg.w{position:absolute;left:0;top:0}
-.st{position:absolute;width:300px;text-align:center}
-.st i{display:block;font-style:normal;font-size:24px;font-weight:600;color:#BB6841;margin-bottom:8px}
-.st b{display:block;font-size:31px;font-weight:600;line-height:1.35;color:#F8F5EE}
+.logo{position:absolute;top:66px;right:80px;width:190px}
+.kick{position:absolute;top:84px;left:80px;font-size:22px;font-weight:600;color:#BB6841;letter-spacing:.5px}
+.rule{position:absolute;top:190px;right:80px;width:90px;height:4px;background:#BB6841}
+.hero{position:absolute;top:240px;right:80px;left:80px;font-size:96px;font-weight:700;line-height:1.22;letter-spacing:-1px}
+.hero em{font-style:normal;color:#BB6841}
+.lede{position:absolute;top:610px;right:80px;width:880px;font-size:32px;font-weight:300;line-height:1.6;color:#F8F5EE;opacity:.85}
+.track{position:absolute;left:80px;right:80px;top:880px;height:250px}
+.track .ln{position:absolute;top:28px;left:0;right:0;height:2px;background:#F8F5EE;opacity:.3}
+.step{position:absolute;top:0;width:290px}
+.step .dm{width:22px;height:22px;transform:rotate(45deg);margin:18px 0 34px 0;border:3px solid #F8F5EE;background:#002544}
+.step.on .dm{background:#BB6841;border-color:#BB6841;width:30px;height:30px;margin:14px 0 30px 0}
+.step i{display:block;font-style:normal;font-size:22px;font-weight:600;color:#BB6841;margin-bottom:10px}
+.step b{display:block;font-size:30px;font-weight:600;line-height:1.4}
 .foot{position:absolute;left:80px;right:80px;bottom:44px;display:flex;justify-content:space-between;align-items:center;border-top:1px solid rgba(248,245,238,.25);padding-top:26px}
 .url{font-family:La;font-size:22px;color:#F8F5EE;direction:ltr}
 .slog{font-size:24px;font-weight:600;color:#BB6841}
+.dia{position:absolute;left:-230px;top:1010px;width:380px;height:380px;border:2px solid #BB6841;transform:rotate(45deg);opacity:1}
 </style></head><body>
+
 <img class="logo" src="../brand/logo_white.png">
-<div class="tag">قصة سلطان</div>
-<div class="title">قصةٌ يعود إليها<br><em>المتبرع</em></div>
-<div class="sub">قبل، ولحظة التغيير، وبعد: ثلاث خانات تروي الأثر</div>
-<svg class="w" width="1080" height="1350" viewBox="0 0 1080 1350">
-  <!-- منحنى الرحلة من أسفل اليمين إلى أعلى اليسار -->
-  <path d="M900 1010 C 760 1010, 700 900, 540 860 S 290 700, 180 640" fill="none" stroke="#BB6841" stroke-width="6" stroke-linecap="round"/>
-  <path d="M900 1010 C 760 1010, 700 900, 540 860 S 290 700, 180 640" fill="none" stroke="#F8F5EE" stroke-opacity=".18" stroke-width="40" stroke-linecap="round"/>
-  <!-- معيّنات المحطات -->
-  <rect x="880" y="990" width="40" height="40" transform="rotate(45 900 1010)" fill="#002544" stroke="#F8F5EE" stroke-width="4"/>
-  <rect x="512" y="832" width="56" height="56" transform="rotate(45 540 860)" fill="#BB6841"/>
-  <rect x="160" y="620" width="40" height="40" transform="rotate(45 180 640)" fill="#F8F5EE"/>
-  <!-- الحقيبة المدرسية: رسم خطي فوق لحظة التغيير -->
-  <g transform="translate(455,560) scale(1.2)" fill="none" stroke="#F8F5EE" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M52 28 c0 -18 36 -18 36 0"/>
-    <path d="M22 70 c0 -26 20 -42 48 -42 s48 16 48 42 v88 c0 12 -8 20 -20 20 h-56 c-12 0 -20 -8 -20 -20z"/>
-    <path d="M30 78 h80" />
-    <rect x="38" y="104" width="64" height="52" rx="12" stroke="#BB6841"/>
-    <path d="M38 122 h64" stroke="#BB6841"/>
-    <circle cx="70" cy="113" r="2.5" fill="#BB6841" stroke="#BB6841"/>
-    <path d="M22 96 h-8 c-6 0 -8 4 -8 10 v36 c0 6 4 10 10 10 h6"/>
-    <path d="M118 96 h8 c6 0 8 4 8 10 v36 c0 6 -4 10 -10 10 h-6"/>
-  </g>
-  <!-- نجمة صغيرة فوق «بعد» -->
-  <path d="M180 540 l10 22 24 3 -18 16 5 24 -21 -12 -21 12 5 -24 -18 -16 24 -3z" fill="#BB6841"/>
-  <!-- شريط المعيّنات والنقاط -->
-  <g fill="#BB6841"><rect x="80" y="1170" width="16" height="16" transform="rotate(45 88 1178)"/><circle cx="128" cy="1178" r="6" fill="#F8F5EE"/><rect x="160" y="1170" width="16" height="16" transform="rotate(45 168 1178)"/><circle cx="208" cy="1178" r="6" fill="#F8F5EE"/><rect x="240" y="1170" width="16" height="16" transform="rotate(45 248 1178)"/></g>
-</svg>
-<div class="st" style="left:750px;top:1060px"><i>قبل</i><b>يتعثر دراسيًا</b></div>
-<div class="st" style="left:390px;top:915px"><i>لحظة التغيير</i><b>حقيبة مدرسية<br>موّلها المتبرعون</b></div>
-<div class="st" style="left:40px;top:690px"><i>بعد</i><b>متفوق، يتطلع<br>إلى عامه القادم</b></div>
+<div class="kick">قصة تقرير المتبرعين</div>
+<div class="rule"></div>
+<div class="hero">واليوم سلطان<br><em>متفوق، واثق بنفسه</em></div>
+<div class="lede">جملة واحدة في تقريرك تُري المتبرع أثر عطائه<br>في حياة إنسان، فيبقى معك.</div>
+<div class="track">
+  <div class="ln"></div>
+  <div class="step" style="right:0"><div class="dm"></div><i>قبل</i><b>يتعثر دراسيًا</b></div>
+  <div class="step on" style="right:355px"><div class="dm"></div><i>لحظة التغيير</i><b>حقيبة مدرسية<br>موّلها المتبرعون</b></div>
+  <div class="step" style="right:710px"><div class="dm"></div><i>بعد</i><b>يتطلع إلى<br>عامه القادم</b></div>
+</div>
 <div class="foot"><div class="slog">استدامة العطاء وأثرٌ يمتد</div><div class="url">hamedalthiabi.com</div></div>
 </body></html>
