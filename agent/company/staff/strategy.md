@@ -7,6 +7,9 @@
 | المؤشر | المصدر |
 |---|---|
 | الدخل | agent/company/scorecard.json (revenue) |
+| المنتجات المسمّاة | scorecard.json (revenue): مجموع ما كان named_product صحيحًا ÷ مجموع الدخل |
+| عقود مصدرها المحتوى | scorecard.json (revenue): العقود التي مصدرها source منشور أو ظهور |
+| اللقاءات الفردية | scorecard.json (meetings) |
 | الظهور | بيانات التقرير الأسبوعي (agent/engagement/api/{x,linkedin,tiktok}.json): المجموع، والمتوسط الشهري، والمعدل السنوي |
 | المتابعون | آخر قراءة في scorecard.json (audience): إكس + لينكدإن + تيك توك + يوتيوب + النشرة + قناة الواتساب |
 | الإصدارات | scorecard.json (releases) أو صفحة الإصدارات في الموقع، مقابل جدول «الإصدارات كل سنة» (كتاب، دليل، بحثان أو دراستان، تقرير) |
