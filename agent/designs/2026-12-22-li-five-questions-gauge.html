@@ -1,0 +1,61 @@
+<!doctype html><html dir="rtl" lang="ar"><head><meta charset="utf-8"><style>
+/* هوية حامد الذيابي: كحلي #002544، نحاسي #BB6841، كريمي #F8F5EE، فحمي #292F3B — IBM Plex Arabic وAvenir */
+@font-face{font-family:Ar;src:url(../brand/identity-kit/IBMPlexArabic-SemiBold.ttf);font-weight:600}
+@font-face{font-family:Ar;src:url(../brand/identity-kit/IBMPlexArabic-Regular.ttf);font-weight:400}
+@font-face{font-family:Ar;src:url(../brand/identity-kit/IBMPlexArabic-Bold.ttf);font-weight:700}
+@font-face{font-family:La;src:url(../brand/identity-kit/avenir-500.ttf)}
+*{margin:0;box-sizing:border-box}html,body{width:1080px;height:1350px;overflow:hidden}
+body{font-family:Ar,La;background:#002544;color:#F8F5EE;position:relative}
+.logo{position:absolute;top:66px;right:80px;width:190px}
+.tab{position:absolute;top:0;left:80px;width:120px;height:14px;background:#BB6841}
+.kick{position:absolute;top:84px;left:80px;font-size:24px;font-weight:600;color:#BB6841}
+.title{position:absolute;top:190px;right:80px;left:80px;font-size:70px;font-weight:700;line-height:1.25}
+.title em{font-style:normal;color:#BB6841}
+svg{position:absolute;top:420px;left:90px}
+.score{position:absolute;top:640px;left:0;right:0;text-align:center}
+.score b{display:block;font-size:130px;font-weight:700;color:#BB6841;line-height:1}
+.score span{display:block;font-size:30px;font-weight:600;color:rgba(248,245,238,.75);margin-top:6px}
+.list{position:absolute;top:880px;left:80px;right:80px;display:grid;grid-template-columns:1fr 1fr;column-gap:56px}
+.it{display:flex;align-items:center;gap:22px;padding:20px 0;border-top:1px solid rgba(248,245,238,.3)}
+.it i{flex:none;width:44px;height:44px;background:#BB6841;transform:rotate(45deg);display:flex;align-items:center;justify-content:center}
+.it i s{text-decoration:none;transform:rotate(-45deg);font-style:normal;font-size:24px;font-weight:700;color:#F8F5EE}
+.it b{font-size:31px;font-weight:600}
+.foot{position:absolute;left:80px;right:80px;bottom:44px;display:flex;justify-content:space-between;align-items:center;border-top:1px solid rgba(248,245,238,.4);padding-top:24px}
+.url{font-family:La;font-size:22px;color:#F8F5EE;direction:ltr}
+.slog{font-size:24px;font-weight:600;color:#BB6841}
+</style></head><body>
+<div class="tab"></div>
+<img class="logo" src="../brand/logo_white.png">
+<div class="kick">قبل أن يُغلق عام ٢٠٢٦</div>
+<div class="title">خمسة أسئلة تقيس<br><em>صمود جمعيتك</em></div>
+<svg id="g" width="900" height="470" viewBox="0 0 900 470"></svg>
+<div class="score"><b>؟</b><span>من ١٠٠</span></div>
+<div class="list">
+  <div class="it"><i><s>١</s></i><b>حصة أكبر مموّل</b></div>
+  <div class="it"><i><s>٢</s></i><b>الدخل الذاتي</b></div>
+  <div class="it"><i><s>٣</s></i><b>خطة على أشهر السنة</b></div>
+  <div class="it"><i><s>٤</s></i><b>الاحتياطي النقدي</b></div>
+  <div class="it"><i><s>٥</s></i><b>أصل مدرّ للدخل</b></div>
+  <div class="it"><i style="background:none;border:3px solid #F8F5EE"><s>+</s></i><b>وخمسة أخرى في المؤشر</b></div>
+</div>
+<div class="foot"><div class="slog">استدامة العطاء وأثرٌ يمتد</div><div class="url">hamedalthiabi.com</div></div>
+<script>
+const g=document.getElementById('g'),cx=450,cy=430,R=380,w=46,n=5,gap=3;
+const ar=['١','٢','٣','٤','٥'];
+function pt(r,a){return [cx+r*Math.cos(a),cy-r*Math.sin(a)]}
+let h='';
+for(let k=0;k<n;k++){
+  // من اليمين إلى اليسار ليتسق مع القراءة العربية
+  const a1=Math.PI*(k/n)+gap*Math.PI/180, a2=Math.PI*((k+1)/n)-gap*Math.PI/180;
+  const [x1,y1]=pt(R,a1),[x2,y2]=pt(R,a2),[x3,y3]=pt(R-w,a2),[x4,y4]=pt(R-w,a1);
+  const op=[.95,.75,.55,.38,.22][k];
+  h+=`<path d="M${x1},${y1} A${R},${R} 0 0 0 ${x2},${y2} L${x3},${y3} A${R-w},${R-w} 0 0 1 ${x4},${y4} Z" fill="rgba(248,245,238,${op})"/>`;
+  const am=(a1+a2)/2,[tx,ty]=pt(R+38,am);
+  h+=`<text x="${tx}" y="${ty+10}" text-anchor="middle" font-family="Ar" font-weight="700" font-size="30" fill="#BB6841">${ar[k]}</text>`;
+}
+// شريط معيّنات داخلي
+for(let k=0;k<=20;k++){const a=Math.PI*k/20,[x,y]=pt(R-90,a);
+  h+= k%2? `<circle cx="${x}" cy="${y}" r="4" fill="rgba(248,245,238,.45)"/>` : `<rect x="${x-6}" y="${y-6}" width="12" height="12" fill="#BB6841" transform="rotate(45 ${x} ${y})"/>`;}
+g.innerHTML=h;
+</script>
+</body></html>
