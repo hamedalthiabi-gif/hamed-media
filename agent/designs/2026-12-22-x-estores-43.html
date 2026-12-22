@@ -1,0 +1,29 @@
+<!doctype html><html dir="rtl" lang="ar"><head><meta charset="utf-8"><style>
+/* هوية حامد الذيابي: كحلي #002544، نحاسي #BB6841، كريمي #F8F5EE، فحمي #292F3B — IBM Plex Arabic وAvenir */
+@font-face{font-family:Ar;src:url(../brand/identity-kit/IBMPlexArabic-Regular.ttf);font-weight:400}
+@font-face{font-family:Ar;src:url(../brand/identity-kit/IBMPlexArabic-SemiBold.ttf);font-weight:600}
+@font-face{font-family:Ar;src:url(../brand/identity-kit/IBMPlexArabic-Bold.ttf);font-weight:700}
+@font-face{font-family:La;src:url(../brand/identity-kit/avenir-500.ttf)}
+*{margin:0;box-sizing:border-box}html,body{width:1200px;height:675px;overflow:hidden}
+body{font-family:Ar,La;background:#002544;color:#F8F5EE;position:relative}
+.top{position:absolute;top:0;right:70px;width:140px;height:10px;background:#BB6841}
+.logo{position:absolute;bottom:38px;left:70px;width:150px}
+.kick{position:absolute;top:60px;right:70px;font-size:20px;font-weight:600;color:#BB6841}
+.big{position:absolute;top:96px;right:66px;font-size:150px;font-weight:700;color:#BB6841;line-height:1}
+.h{position:absolute;top:290px;right:70px;width:520px;font-size:38px;font-weight:700;line-height:1.35}
+.d{position:absolute;top:452px;right:70px;width:520px;font-size:22px;color:rgba(248,245,238,.8);line-height:1.6;border-top:1px solid rgba(248,245,238,.35);padding-top:16px}
+.grid{position:absolute;top:60px;left:90px;width:450px;height:450px;display:grid;grid-template-columns:repeat(10,1fr);gap:12px;direction:rtl}
+.grid i{display:block;border:2px solid rgba(248,245,238,.45);transform:rotate(45deg) scale(.68)}
+.grid i.on{background:#BB6841;border-color:#BB6841}
+.slog{position:absolute;bottom:40px;right:70px;font-size:18px;font-weight:600;color:rgba(248,245,238,.8)}
+</style></head><body>
+<div class="top"></div>
+<div class="kick">قنوات الدخل الذاتي</div>
+<div class="big">٤٣٪</div>
+<div class="h">من الجمعيات الأهلية في المملكة تمتلك متجرًا إلكترونيًا</div>
+<div class="d">ودخل المتاجر بلغ ١٫٤ مليار ريال خلال ٢٠٢٢–٢٠٢٣</div>
+<div class="grid" id="g"></div>
+<img class="logo" src="../brand/logo_white.png">
+<div class="slog">استدامة العطاء وأثرٌ يمتد</div>
+<script>let h='';for(let k=0;k<100;k++)h+=`<i class="${k<43?'on':''}"></i>`;document.getElementById('g').innerHTML=h;</script>
+</body></html>
