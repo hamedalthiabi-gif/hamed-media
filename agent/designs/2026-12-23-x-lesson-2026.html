@@ -1,0 +1,37 @@
+<!doctype html><html dir="rtl" lang="ar"><head><meta charset="utf-8"><style>
+/* هوية حامد الذيابي: كحلي #002544، نحاسي #BB6841، كريمي #F8F5EE، فحمي #292F3B — IBM Plex Arabic وAvenir */
+@font-face{font-family:Ar;src:url(../brand/identity-kit/IBMPlexArabic-Regular.ttf);font-weight:400}
+@font-face{font-family:Ar;src:url(../brand/identity-kit/IBMPlexArabic-SemiBold.ttf);font-weight:600}
+@font-face{font-family:Ar;src:url(../brand/identity-kit/IBMPlexArabic-Bold.ttf);font-weight:700}
+@font-face{font-family:La;src:url(../brand/identity-kit/avenir-500.ttf)}
+*{margin:0;box-sizing:border-box}html,body{width:1080px;height:1350px;overflow:hidden}
+body{font-family:Ar,La;background:#F8F5EE;color:#002544;position:relative}
+.tab{position:absolute;top:0;right:80px;width:160px;height:12px;background:#BB6841}
+.year{position:absolute;top:70px;right:80px;display:flex;align-items:center;gap:16px;font-size:26px;font-weight:600;color:#BB6841}
+.year i{display:block;width:14px;height:14px;background:#BB6841;transform:rotate(45deg)}
+.h{position:absolute;top:120px;right:80px;left:80px;font-size:76px;font-weight:700;line-height:1.28;color:#002544}
+.h em{font-style:normal;color:#BB6841}
+.field{position:absolute;top:410px;right:80px;left:80px;height:470px;background:#002544;overflow:hidden}
+.dots{position:absolute;inset:40px 48px;display:grid;grid-template-columns:repeat(16,1fr);grid-auto-rows:1fr;gap:14px}
+.dots b{display:block;width:12px;height:12px;border-radius:50%;background:rgba(248,245,238,.35);margin:auto}
+.one{position:absolute;top:50%;left:50%;width:250px;height:250px;margin:-125px 0 0 -125px;background:#002544;border:3px solid #BB6841;transform:rotate(45deg)}
+.one svg{position:absolute;top:50%;left:50%;width:120px;height:150px;margin:-75px 0 0 -60px;transform:rotate(-45deg)}
+.lab{position:absolute;top:892px;right:80px;left:80px;display:flex;justify-content:space-between;font-size:24px;font-weight:600;color:#292F3B}
+.lab span:last-child{color:#BB6841}
+.lesson{position:absolute;top:975px;right:80px;left:80px;border-right:8px solid #BB6841;padding:6px 30px 6px 0}
+.lesson small{display:block;font-size:24px;font-weight:600;color:#BB6841;margin-bottom:8px}
+.lesson p{font-size:42px;font-weight:700;line-height:1.4;color:#002544}
+.logo{position:absolute;bottom:56px;left:80px;width:168px}
+.slog{position:absolute;bottom:64px;right:80px;font-size:20px;font-weight:600;color:#292F3B}
+</style></head><body>
+<div class="tab"></div>
+<div class="year"><i></i>وقفة نهاية ٢٠٢٦</div>
+<div class="h">ما أهم درس<br>تعلّمته منظمتك <em>هذا العام؟</em></div>
+<div class="field"><div class="dots" id="d"></div>
+<div class="one"><svg viewBox="0 0 120 150"><circle cx="60" cy="38" r="30" fill="#BB6841"/><path d="M8 150c0-40 22-68 52-68s52 28 52 68z" fill="#BB6841"/></svg></div></div>
+<div class="lab"><span>أرقام مبهمة</span><span>شخص واحد بقصته</span></div>
+<div class="lesson"><small>من دروسنا</small><p>الناس لا يتبرعون للإحصاءات المبهمة،<br>بل يتبرعون للأفراد.</p></div>
+<img class="logo" src="../brand/logo_navy.png">
+<div class="slog">استدامة العطاء وأثرٌ يمتد</div>
+<script>let h='';for(let k=0;k<16*9;k++)h+='<b></b>';document.getElementById('d').innerHTML=h;</script>
+</body></html>
