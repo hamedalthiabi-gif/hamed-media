@@ -5,39 +5,51 @@
 @font-face{font-family:Ar;src:url(../brand/identity-kit/IBMPlexArabic-Bold.ttf);font-weight:700}
 @font-face{font-family:La;src:url(../brand/identity-kit/avenir-500.ttf)}
 *{margin:0;box-sizing:border-box}html,body{width:1080px;height:1350px;overflow:hidden}
-body{font-family:Ar,La;background:#F8F5EE;color:#002544;position:relative}
+body{font-family:Ar,La;background:#002544;color:#F8F5EE;position:relative}
 .tab{position:absolute;top:0;right:80px;width:160px;height:12px;background:#BB6841}
 .kick{position:absolute;top:76px;right:80px;font-size:26px;font-weight:600;color:#BB6841}
-.h{position:absolute;top:124px;right:80px;left:80px;font-size:66px;font-weight:700;line-height:1.3}
+.h{position:absolute;top:122px;right:80px;left:80px;font-size:68px;font-weight:700;line-height:1.28}
 .h em{font-style:normal;color:#BB6841}
-.cmp{position:absolute;top:420px;left:50%;margin-left:-260px;width:520px;height:520px}
-.lb{position:absolute;font-size:30px;font-weight:700;color:#002544;text-align:center;width:300px;line-height:1.35}
-.lb small{display:block;font-size:22px;font-weight:400;color:#292F3B}
-.l1{top:380px;right:80px}.l2{top:380px;left:80px}.l3{top:960px;left:50%;margin-left:-150px}
-.cta{position:absolute;top:1090px;right:80px;left:80px;border-top:2px solid #002544;padding-top:26px;font-size:32px;font-weight:700;line-height:1.45}
-.cta span{color:#BB6841}
+/* الصفحة */
+.page{position:absolute;top:350px;right:80px;width:600px;height:740px;background:#F8F5EE;color:#002544;padding:38px 40px;box-shadow:0 24px 60px rgba(0,0,0,.35)}
+.page .t{font-size:40px;font-weight:700;line-height:1.1}
+.page .s{font-size:19px;color:#292F3B;margin:6px 0 22px}
+.sec{border:2px solid #002544;padding:28px 16px 12px;margin-bottom:24px;position:relative}
+.sec b{position:absolute;top:-17px;right:16px;background:#002544;color:#F8F5EE;font-size:18px;font-weight:600;padding:2px 14px}
+.row{display:flex;gap:8px;justify-content:flex-start;flex-wrap:wrap}
+.it{width:108px;text-align:center;font-size:15px;line-height:1.3;color:#292F3B}
+.q{display:block;width:46px;height:46px;margin:0 auto 6px;color:#002544}
+.q.c{color:#BB6841}
+.list{font-size:16px;line-height:1.6;color:#292F3B;flex:1}
+/* الرقم */
+.num{position:absolute;top:420px;left:70px;width:290px;text-align:center}
+.num strong{display:block;font-family:La;font-size:200px;color:#BB6841;line-height:1}
+.num span{display:block;font-size:34px;font-weight:700;line-height:1.35;margin-top:4px}
+.num small{display:block;font-size:22px;color:rgba(248,245,238,.8);margin-top:10px;line-height:1.5}
+.dia{position:absolute;top:900px;left:135px;display:flex;gap:16px}
+.dia i{width:16px;height:16px;transform:rotate(45deg);background:#BB6841}.dia i:nth-child(even){background:none;border:2px solid #F8F5EE;border-radius:50%;transform:none}
+.foot{position:absolute;top:960px;left:70px;width:300px;font-size:27px;font-weight:600;line-height:1.5;color:#F8F5EE}
+.foot em{font-style:normal;color:#BB6841}
 .logo{position:absolute;bottom:56px;left:80px;width:168px}
-.slog{position:absolute;bottom:64px;right:80px;font-size:20px;font-weight:600;color:#292F3B}
+.slog{position:absolute;bottom:64px;right:80px;font-size:20px;font-weight:600;color:rgba(248,245,238,.8)}
 </style></head><body>
 <div class="tab"></div>
-<div class="kick">للمنضمين حديثًا إلى القطاع غير الربحي</div>
-<div class="h">ما الدرس الذي تتمنى<br>لو عرفته <em>في أول يوم؟</em></div>
-<svg class="cmp" viewBox="0 0 520 520">
- <circle cx="260" cy="260" r="236" fill="none" stroke="#002544" stroke-width="3"/>
- <circle cx="260" cy="260" r="200" fill="none" stroke="#002544" stroke-width="1.5" stroke-dasharray="3 12"/>
- <g fill="#002544">
-  <path d="M260 40 L290 260 L260 280 L230 260Z" fill="#BB6841"/>
-  <path d="M260 480 L290 260 L260 240 L230 260Z"/>
-  <path d="M40 260 L260 232 L280 260 L260 288Z"/>
-  <path d="M480 260 L260 232 L240 260 L260 288Z"/>
- </g>
- <g fill="#BB6841"><rect x="250" y="250" width="20" height="20" transform="rotate(45 260 260)"/></g>
- <g fill="#002544"><circle cx="105" cy="105" r="6"/><circle cx="415" cy="105" r="6"/><circle cx="105" cy="415" r="6"/><circle cx="415" cy="415" r="6"/></g>
-</svg>
-<div class="lb l1">رحلة حول القطاع<small>مقدمات ولمحة عن القطاع في المملكة</small></div>
-<div class="lb l2">التعلم في القطاع<small>برامج وجهات تدريبية وملتقيات</small></div>
-<div class="lb l3">أبرز التقارير<small>ومصادر أخرى للمتابعة</small></div>
-<div class="cta"><span>«بوصلة البداية»</span> خارطة في صفحة واحدة لمن بدأ رحلته في القطاع.</div>
-<img class="logo" src="../brand/logo_navy.png">
+<div class="kick">دليل مصوّر من إصداراتنا</div>
+<div class="h">سنتك الأولى في القطاع غير الربحي<br><em>في صفحة واحدة</em></div>
+<div class="page">
+ <div class="t">بوصلة البداية</div><div class="s">خارطة موجّهة للمنضمين حديثًا</div>
+ <div class="sec"><b>رحلة حول القطاع</b><div class="row">
+  <div class="it"><svg class="q c" viewBox="0 0 52 52"><g fill="none" stroke="currentColor" stroke-width="4"><rect x="2" y="2" width="16" height="16"/><rect x="34" y="2" width="16" height="16"/><rect x="2" y="34" width="16" height="16"/></g><g fill="currentColor"><rect x="7" y="7" width="6" height="6"/><rect x="39" y="7" width="6" height="6"/><rect x="7" y="39" width="6" height="6"/><rect x="24" y="4" width="5" height="5"/><rect x="24" y="14" width="5" height="9"/><rect x="34" y="26" width="5" height="5"/><rect x="44" y="26" width="6" height="10"/><rect x="26" y="34" width="10" height="5"/><rect x="40" y="42" width="10" height="8"/><rect x="26" y="44" width="6" height="6"/><rect x="4" y="24" width="10" height="5"/></g></svg>مقدمة حول القطاع</div><div class="it"><svg class="q" viewBox="0 0 52 52"><g fill="none" stroke="currentColor" stroke-width="4"><rect x="2" y="2" width="16" height="16"/><rect x="34" y="2" width="16" height="16"/><rect x="2" y="34" width="16" height="16"/></g><g fill="currentColor"><rect x="7" y="7" width="6" height="6"/><rect x="39" y="7" width="6" height="6"/><rect x="7" y="39" width="6" height="6"/><rect x="24" y="4" width="5" height="5"/><rect x="24" y="14" width="5" height="9"/><rect x="34" y="26" width="5" height="5"/><rect x="44" y="26" width="6" height="10"/><rect x="26" y="34" width="10" height="5"/><rect x="40" y="42" width="10" height="8"/><rect x="26" y="44" width="6" height="6"/><rect x="4" y="24" width="10" height="5"/></g></svg>لمحة عنه في المملكة</div><div class="it"><svg class="q" viewBox="0 0 52 52"><g fill="none" stroke="currentColor" stroke-width="4"><rect x="2" y="2" width="16" height="16"/><rect x="34" y="2" width="16" height="16"/><rect x="2" y="34" width="16" height="16"/></g><g fill="currentColor"><rect x="7" y="7" width="6" height="6"/><rect x="39" y="7" width="6" height="6"/><rect x="7" y="39" width="6" height="6"/><rect x="24" y="4" width="5" height="5"/><rect x="24" y="14" width="5" height="9"/><rect x="34" y="26" width="5" height="5"/><rect x="44" y="26" width="6" height="10"/><rect x="26" y="34" width="10" height="5"/><rect x="40" y="42" width="10" height="8"/><rect x="26" y="44" width="6" height="6"/><rect x="4" y="24" width="10" height="5"/></g></svg>مقدمات في القطاع</div><div class="it"><svg class="q" viewBox="0 0 52 52"><g fill="none" stroke="currentColor" stroke-width="4"><rect x="2" y="2" width="16" height="16"/><rect x="34" y="2" width="16" height="16"/><rect x="2" y="34" width="16" height="16"/></g><g fill="currentColor"><rect x="7" y="7" width="6" height="6"/><rect x="39" y="7" width="6" height="6"/><rect x="7" y="39" width="6" height="6"/><rect x="24" y="4" width="5" height="5"/><rect x="24" y="14" width="5" height="9"/><rect x="34" y="26" width="5" height="5"/><rect x="44" y="26" width="6" height="10"/><rect x="26" y="34" width="10" height="5"/><rect x="40" y="42" width="10" height="8"/><rect x="26" y="44" width="6" height="6"/><rect x="4" y="24" width="10" height="5"/></g></svg>مسائل العمل الخيري</div></div></div>
+ <div class="sec"><b>التعلم في القطاع</b><div class="row" style="align-items:center"><div class="it" style="width:70px"><svg class="q c" viewBox="0 0 52 52"><g fill="none" stroke="currentColor" stroke-width="4"><rect x="2" y="2" width="16" height="16"/><rect x="34" y="2" width="16" height="16"/><rect x="2" y="34" width="16" height="16"/></g><g fill="currentColor"><rect x="7" y="7" width="6" height="6"/><rect x="39" y="7" width="6" height="6"/><rect x="7" y="39" width="6" height="6"/><rect x="24" y="4" width="5" height="5"/><rect x="24" y="14" width="5" height="9"/><rect x="34" y="26" width="5" height="5"/><rect x="44" y="26" width="6" height="10"/><rect x="26" y="34" width="10" height="5"/><rect x="40" y="42" width="10" height="8"/><rect x="26" y="44" width="6" height="6"/><rect x="4" y="24" width="10" height="5"/></g></svg></div>
+  <div class="list">برامج تعليمية · جهات تدريبية<br>جهات مانحة للتعليم · الأيام العالمية<br>محتوى صوتي ومرئي · معارض وملتقيات</div></div></div>
+ <div class="sec"><b>أبرز التقارير</b><div class="row">
+  <div class="it" style="width:200px"><svg class="q c" viewBox="0 0 52 52"><g fill="none" stroke="currentColor" stroke-width="4"><rect x="2" y="2" width="16" height="16"/><rect x="34" y="2" width="16" height="16"/><rect x="2" y="34" width="16" height="16"/></g><g fill="currentColor"><rect x="7" y="7" width="6" height="6"/><rect x="39" y="7" width="6" height="6"/><rect x="7" y="39" width="6" height="6"/><rect x="24" y="4" width="5" height="5"/><rect x="24" y="14" width="5" height="9"/><rect x="34" y="26" width="5" height="5"/><rect x="44" y="26" width="6" height="10"/><rect x="26" y="34" width="10" height="5"/><rect x="40" y="42" width="10" height="8"/><rect x="26" y="44" width="6" height="6"/><rect x="4" y="24" width="10" height="5"/></g></svg>تقرير آفاق القطاع غير الربحي</div><div class="it" style="width:200px"><svg class="q" viewBox="0 0 52 52"><g fill="none" stroke="currentColor" stroke-width="4"><rect x="2" y="2" width="16" height="16"/><rect x="34" y="2" width="16" height="16"/><rect x="2" y="34" width="16" height="16"/></g><g fill="currentColor"><rect x="7" y="7" width="6" height="6"/><rect x="39" y="7" width="6" height="6"/><rect x="7" y="39" width="6" height="6"/><rect x="24" y="4" width="5" height="5"/><rect x="24" y="14" width="5" height="9"/><rect x="34" y="26" width="5" height="5"/><rect x="44" y="26" width="6" height="10"/><rect x="26" y="34" width="10" height="5"/><rect x="40" y="42" width="10" height="8"/><rect x="26" y="44" width="6" height="6"/><rect x="4" y="24" width="10" height="5"/></g></svg>التقرير السنوي للمركز الوطني</div></div></div>
+ <div class="sec" style="margin-bottom:0"><b>مصادر أخرى</b><div class="row">
+  <div class="it" style="width:140px"><svg class="q" viewBox="0 0 52 52"><g fill="none" stroke="currentColor" stroke-width="4"><rect x="2" y="2" width="16" height="16"/><rect x="34" y="2" width="16" height="16"/><rect x="2" y="34" width="16" height="16"/></g><g fill="currentColor"><rect x="7" y="7" width="6" height="6"/><rect x="39" y="7" width="6" height="6"/><rect x="7" y="39" width="6" height="6"/><rect x="24" y="4" width="5" height="5"/><rect x="24" y="14" width="5" height="9"/><rect x="34" y="26" width="5" height="5"/><rect x="44" y="26" width="6" height="10"/><rect x="26" y="34" width="10" height="5"/><rect x="40" y="42" width="10" height="8"/><rect x="26" y="44" width="6" height="6"/><rect x="4" y="24" width="10" height="5"/></g></svg>منصة أثر</div><div class="it" style="width:140px"><svg class="q" viewBox="0 0 52 52"><g fill="none" stroke="currentColor" stroke-width="4"><rect x="2" y="2" width="16" height="16"/><rect x="34" y="2" width="16" height="16"/><rect x="2" y="34" width="16" height="16"/></g><g fill="currentColor"><rect x="7" y="7" width="6" height="6"/><rect x="39" y="7" width="6" height="6"/><rect x="7" y="39" width="6" height="6"/><rect x="24" y="4" width="5" height="5"/><rect x="24" y="14" width="5" height="9"/><rect x="34" y="26" width="5" height="5"/><rect x="44" y="26" width="6" height="10"/><rect x="26" y="34" width="10" height="5"/><rect x="40" y="42" width="10" height="8"/><rect x="26" y="44" width="6" height="6"/><rect x="4" y="24" width="10" height="5"/></g></svg>المجتمعات المهنية</div><div class="it" style="width:140px"><svg class="q" viewBox="0 0 52 52"><g fill="none" stroke="currentColor" stroke-width="4"><rect x="2" y="2" width="16" height="16"/><rect x="34" y="2" width="16" height="16"/><rect x="2" y="34" width="16" height="16"/></g><g fill="currentColor"><rect x="7" y="7" width="6" height="6"/><rect x="39" y="7" width="6" height="6"/><rect x="7" y="39" width="6" height="6"/><rect x="24" y="4" width="5" height="5"/><rect x="24" y="14" width="5" height="9"/><rect x="34" y="26" width="5" height="5"/><rect x="44" y="26" width="6" height="10"/><rect x="26" y="34" width="10" height="5"/><rect x="40" y="42" width="10" height="8"/><rect x="26" y="44" width="6" height="6"/><rect x="4" y="24" width="10" height="5"/></g></svg>حساب المركز الوطني</div></div></div>
+</div>
+<div class="num"><strong>10</strong><span>روابط مباشرة<br>تمسحها بكاميرتك</span><small>إلى مقدمات القطاع وفرص التعلم وأبرز تقاريره</small></div>
+<div class="dia"><i></i><i></i><i></i><i></i><i></i></div>
+<div class="foot">ابدأ من هنا،<br>و<em>شارك الدليل</em> مع زميل انضم حديثًا.</div>
+<img class="logo" src="../brand/logo_white.png">
 <div class="slog">استدامة العطاء وأثرٌ يمتد</div>
 </body></html>
