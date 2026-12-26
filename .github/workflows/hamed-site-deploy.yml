@@ -2,6 +2,8 @@ name: نشر موقع حامد الذيابي على Netlify
 
 on:
   workflow_dispatch:
+  schedule:
+    - cron: "37 0 * * *"  # يوميًا 3:37 ص بتوقيت الرياض، بطلب تغريد ٢٦ ديسمبر
   push:
     branches: [main]
     paths:
