@@ -15,7 +15,7 @@
    {
     "hour": 11,
     "posts": 3,
-    "median": 32
+    "median": 21
    },
    {
     "hour": 10,
@@ -23,19 +23,14 @@
     "median": 16.0
    },
    {
-    "hour": 18,
-    "posts": 3,
-    "median": 15
-   },
-   {
     "hour": 9,
-    "posts": 11,
-    "median": 11
+    "posts": 10,
+    "median": 11.0
    },
    {
     "hour": 12,
-    "posts": 5,
-    "median": 7
+    "posts": 4,
+    "median": 8.0
    }
   ]
  },
@@ -54,8 +49,8 @@
   "evidence": [
    {
     "hour": 21,
-    "posts": 13,
-    "median": 29
+    "posts": 11,
+    "median": 32
    }
   ]
  },
@@ -75,22 +70,27 @@
    {
     "hour": 11,
     "posts": 4,
-    "median": 37.5
+    "median": 44.0
    },
    {
     "hour": 9,
-    "posts": 10,
-    "median": 15.0
+    "posts": 9,
+    "median": 13
+   },
+   {
+    "hour": 18,
+    "posts": 3,
+    "median": 12
+   },
+   {
+    "hour": 17,
+    "posts": 4,
+    "median": 11.0
    },
    {
     "hour": 12,
     "posts": 8,
-    "median": 9.5
-   },
-   {
-    "hour": 18,
-    "posts": 4,
-    "median": 8.5
+    "median": 9.0
    },
    {
     "hour": 16,
@@ -99,5 +99,5 @@
    }
   ]
  },
- "updated": "2026-12-20T04:39:48.787200+00:00"
+ "updated": "2026-12-27T04:38:29.171793+00:00"
 }
