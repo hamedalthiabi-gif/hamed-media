@@ -1,5 +1,51 @@
 [
  {
+  "id": "6b309abbc0bef71c690f3faf",
+  "allowedActions": [
+   "viewPost",
+   "sharePostLink",
+   "copyPostLink",
+   "updatePostTags",
+   "addPostNote",
+   "duplicatePost",
+   "updateShopGridLink"
+  ],
+  "channelId": "6a4bdb7040483446287754cf",
+  "channelService": "linkedin",
+  "contentItemId": null,
+  "dueAt": "2026-12-27T08:00:00.000Z",
+  "externalLink": "https://www.linkedin.com/feed/update/urn:li:share:7542861965698793472",
+  "ideaId": null,
+  "isCustomScheduled": true,
+  "metricsUpdatedAt": "2026-12-27T04:57:31.371Z",
+  "notificationStatus": null,
+  "schedulingType": "automatic",
+  "sentAt": "2026-12-27T08:00:32.585Z",
+  "sharedNow": false,
+  "shareMode": "customScheduled",
+  "status": "sent",
+  "text": "🗓️ في خطة ٢٠٢٧ لجمعيتك تقويم واضح للطلب: حملات ومواسم ومواعيد إطلاق.\nفهل فيها تقويم للشكر؟\n\nالمتبرع الشهري يلتزم دون مقابل فوري، ويبقى بقدر ما يشعر أن التزامه محل تقدير. ولهذا يوصي دليلنا «الدعم المستدام: كيف تبني قاعدة متبرعيك الشهريين» بسبع نقاط تواصل ذات معنى على الأقل خلال العام:\n\n◆ شكر فوري: رسالة شكر شخصية فور التبرع\n◆ تقرير أثر ربع سنوي، أو قصة تبرز الفرق الذي يصنعه\n◆ كواليس العمل: مقطع أو تحديث من فريقك\n◆ رسالة في المناسبات تعبّر عن الامتنان\n◆ ذكرى الانضمام: رسالة شخصية في يوم انضمامه متبرعًا\n◆ لقاء مع القيادة: لقاء افتراضي حصري أو جلسة أسئلة وأجوبة\n◆ إبراز المتبرعين المميزين في مجتمعك، بعد إذنهم\n\n📌 ويذكّر الدليل بأن الشكر ليس ذوقًا فحسب: فقد وجدت دراسة غرانت وجينو (٢٠١٠) أن الامتنان يزيد استعداد الناس للمساعدة مجددًا. فكل «شكرًا» استراتيجية نمو.\n\nضع هذه النقاط السبع في تقويم خطتك بجانب مواعيد الحملات، وأرسل نداءات أقل عددًا وأكثر إحكامًا.\n\nوفي الدليل خطوات عملية أخرى لتنمية قاعدة متبرعيك الشهريين، منها طريقة تحويل التبرع لمرة واحدة إلى مساهمة شهرية ميسورة:\nhttps://hamedalthiabi.com/?utm_source=linkedin&utm_medium=social&utm_campaign=site-content#pubs/pub15\n\nكم نقطة من هذه السبع في تقويم جمعيتكم لعام ٢٠٢٧؟\n\nإن كنت مهتمًا بالقطاع غير الربحي، فقناتنا على واتساب تعرض كل ما يخصه: https://whatsapp.com/channel/0029VaDG6R49Gv7Okjpy860R\n\n#تنمية_الموارد #التبرع_الشهري #تجربة_المتبرع #الاستدامة_المالية #القطاع_غير_الربحي",
+  "via": "buffer",
+  "createdAt": "2026-12-27T04:57:31.231Z",
+  "updatedAt": "2026-12-27T04:57:31.376Z",
+  "metrics": [
+   {
+    "description": "How many people reacted to your post. Includes Like, Celebrate, Support, and more.",
+    "name": "Reactions",
+    "type": "reactions",
+    "unit": "count",
+    "value": 0
+   },
+   {
+    "description": "The number of comments your post received (including nested replies). Shows when your post is starting conversations, not just getting seen.",
+    "name": "Comments",
+    "type": "comments",
+    "unit": "count",
+    "value": 0
+   }
+  ]
+ },
+ {
   "id": "6b2c97392880381f19314dbb",
   "allowedActions": [
    "viewPost",
@@ -1735,93 +1781,6 @@
     "type": "reach",
     "unit": "count",
     "value": 381
-   }
-  ]
- },
- {
-  "id": "6af6211f61b7e1a75ec551dd",
-  "allowedActions": [
-   "viewPost",
-   "sharePostLink",
-   "copyPostLink",
-   "updatePostTags",
-   "addPostNote",
-   "updateShopGridLink"
-  ],
-  "channelId": "6a4bdb7040483446287754cf",
-  "channelService": "linkedin",
-  "contentItemId": null,
-  "dueAt": "2026-11-12T07:10:50.639Z",
-  "externalLink": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7526541966617210880",
-  "ideaId": null,
-  "isCustomScheduled": true,
-  "metricsUpdatedAt": "2026-12-26T21:22:45.734Z",
-  "notificationStatus": null,
-  "schedulingType": "automatic",
-  "sentAt": "2026-11-12T07:10:50.639Z",
-  "sharedNow": false,
-  "shareMode": "customScheduled",
-  "status": "sent",
-  "text": "القيم نفسها\n   بتعبيرٍ جديد.\n\nهويتنا 🔸🔹\n‫{hashtag|#|استدامة_العطاء}‬\n‫{hashtag|#|القطاع_غير_الربحي}‬",
-  "via": "network",
-  "createdAt": "2026-11-12T07:10:41.411Z",
-  "updatedAt": "2026-12-26T21:22:45.734Z",
-  "metrics": [
-   {
-    "description": "How many people reacted to your post. Includes Like, Celebrate, Support, and more.",
-    "name": "Reactions",
-    "type": "reactions",
-    "unit": "count",
-    "value": 6
-   },
-   {
-    "description": "The number of comments your post received (including nested replies). Shows when your post is starting conversations, not just getting seen.",
-    "name": "Comments",
-    "type": "comments",
-    "unit": "count",
-    "value": 0
-   },
-   {
-    "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
-    "name": "Eng. Rate",
-    "type": "engagementRate",
-    "unit": "percentage",
-    "value": 1.76
-   },
-   {
-    "description": "How many times your post was shown on screen. This can include multiple views by the same person. Useful for spotting how often your content gets surfaced.",
-    "name": "Impressions",
-    "type": "impressions",
-    "unit": "count",
-    "value": 340
-   },
-   {
-    "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
-    "name": "Reach",
-    "type": "reach",
-    "unit": "count",
-    "value": 180
-   },
-   {
-    "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
-    "name": "Video Views",
-    "type": "views",
-    "unit": "count",
-    "value": 66
-   },
-   {
-    "description": "Total time watched in minutes",
-    "name": "Watch Time (min)",
-    "type": "totalTimeWatched",
-    "unit": "count",
-    "value": 12.78
-   },
-   {
-    "description": "Unique Viewers",
-    "name": "Unique Viewers",
-    "type": "viewers",
-    "unit": "count",
-    "value": 57
    }
   ]
  }
