@@ -1,0 +1,59 @@
+<!doctype html><html dir="rtl" lang="ar"><head><meta charset="utf-8"><style>
+/* هوية حامد الذيابي: كحلي #002544، نحاسي #BB6841، كريمي #F8F5EE، فحمي #292F3B — IBM Plex Arabic وAvenir للأرقام
+   فكرة: شريط التبرعات كحلي في معظمه، وشريحة نحاسية رفيعة في طرفه (غير المقيد)، وعدسة مكبّرة مرسومة تكشف ما بداخلها:
+   الرواتب والتشغيل والتطوير. الهامش الصغير يحمل ما يُبقي المنظمة قائمة. على الكريمي، مع غلاف الدراسة */
+@font-face{font-family:Ar;src:url(../brand/identity-kit/IBMPlexArabic-Regular.ttf);font-weight:400}
+@font-face{font-family:Ar;src:url(../brand/identity-kit/IBMPlexArabic-SemiBold.ttf);font-weight:600}
+@font-face{font-family:Ar;src:url(../brand/identity-kit/IBMPlexArabic-Bold.ttf);font-weight:700}
+@font-face{font-family:Av;src:url(../brand/identity-kit/avenir-800.ttf)}
+*{margin:0;box-sizing:border-box}html,body{width:1080px;height:1350px;overflow:hidden}
+body{font-family:Ar;background:#F8F5EE;color:#002544;position:relative}
+.tab{position:absolute;top:0;right:80px;width:160px;height:12px;background:#BB6841}
+.h{position:absolute;top:84px;right:80px;left:80px;font-size:58px;font-weight:700;line-height:1.42;color:#002544}
+.h em{font-style:normal;color:#BB6841}
+.art{position:absolute;top:0;left:0;width:1080px;height:1350px}
+.lens{position:absolute;left:150px;top:420px;width:360px;height:360px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#F8F5EE}
+.lens small{font-size:28px;font-weight:600;letter-spacing:0;opacity:.85;margin-bottom:6px}
+.lens b{display:block;font-size:44px;font-weight:700;line-height:1.45}
+.side{position:absolute;top:470px;right:80px;width:460px;font-size:36px;white-space:nowrap;font-weight:600;line-height:1.6;color:#292F3B}
+.side em{font-style:normal;color:#BB6841;font-weight:700}
+.side .dash{display:block;width:70px;height:6px;background:#BB6841;margin-bottom:26px}
+.barlbl{position:absolute;top:905px;right:120px;font-size:38px;font-weight:700;color:#F8F5EE}
+.cap{position:absolute;top:985px;left:60px;font-size:30px;font-weight:700;color:#BB6841;font-family:Ar}
+.cap i{font-style:normal;font-family:Av}
+.cover{position:absolute;top:1075px;right:80px;width:140px;height:187px;border:5px solid #002544;transform:rotate(3deg)}
+.cover img{width:100%;height:100%;display:block}
+.end{position:absolute;top:1090px;right:270px;left:80px;font-size:37px;font-weight:600;line-height:1.55;color:#002544;border-top:3px solid #002544;padding-top:20px}
+.end em{font-style:normal;color:#BB6841;font-family:Av}
+.logo{position:absolute;bottom:40px;left:80px;width:150px}
+</style></head><body>
+<div class="tab"></div>
+<div class="h">التبرع غير المقيد:<br><em>الحلقة الأضعف</em> في الاستدامة المالية للجمعيات</div>
+
+<svg class="art" viewBox="0 0 1080 1350" fill="none" stroke-linecap="round" stroke-linejoin="round">
+ <!-- شريط التبرعات -->
+ <rect x="80" y="880" width="920" height="96" fill="#002544"/>
+ <rect x="80" y="880" width="46" height="96" fill="#BB6841"/>
+ <!-- مخروط التكبير من الشريحة إلى العدسة، بخط يدوي متقطع -->
+ <path d="M82 878 C110 820 150 760 176 712" stroke="#292F3B" stroke-width="3" stroke-dasharray="3 10"/>
+ <path d="M124 878 C220 830 380 790 470 716" stroke="#292F3B" stroke-width="3" stroke-dasharray="3 10"/>
+ <!-- العدسة: إطار مرسوم باليد ومقبض -->
+ <circle cx="330" cy="600" r="180" fill="#BB6841"/>
+ <path d="M330 412 C440 410 522 490 520 602 C518 712 432 792 326 790 C214 788 138 702 142 596 C146 492 226 414 336 414" stroke="#292F3B" stroke-width="9"/>
+ <path d="M462 468 L548 382" stroke="#292F3B" stroke-width="22"/>
+ <path d="M548 382 L578 352" stroke="#002544" stroke-width="30"/>
+ <!-- لمعة على الزجاج -->
+ <path d="M214 520 C230 480 262 456 300 446" stroke="#F8F5EE" stroke-opacity=".7" stroke-width="7"/>
+</svg>
+
+<div class="lens"><small>غير مقيد</small><b>الرواتب<br>التشغيل<br>التطوير</b></div>
+
+<div class="side"><span class="dash"></span>التبرع المقيد <em>يبني مشروعًا</em>،<br>وغير المقيد <em>يُبقي المنظمة قائمة</em>.</div>
+
+<div class="barlbl">مقيد</div>
+<div class="cap">لا تتجاوز <i>5%</i></div>
+
+<div class="cover"><img src="assets-cover16.webp"></div>
+<div class="end">لدى <em>47%</em> من الجمعيات لا تتجاوز التبرعات غير المقيدة <em>5%</em> من إجمالي تبرعاتها.</div>
+<img class="logo" src="../brand/logo_navy.png">
+</body></html>
