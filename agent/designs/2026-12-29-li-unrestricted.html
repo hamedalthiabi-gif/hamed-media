@@ -1,60 +1,47 @@
 <!doctype html><html dir="rtl" lang="ar"><head><meta charset="utf-8"><style>
 /* هوية حامد الذيابي: كحلي #002544، نحاسي #BB6841، كريمي #F8F5EE، فحمي #292F3B — IBM Plex Arabic وAvenir للأرقام
-   فكرة: صرّة تبرعات كبيرة مربوطة بحبل نحاسي وبطاقة «مقيد»، وعملة صغيرة طليقة خارجها ببطاقة «غير مقيد»، وغلاف الدراسة */
+   فكرة مباشرة: شريط واحد يمثّل تبرعات الجمعية؛ معظمه «مقيد» والشريحة النحاسية الرفيعة في طرفه «غير مقيد»،
+   وسهم مرسوم باليد يشير إليها: منها الرواتب والتشغيل والتطوير. على الكحلي، مع غلاف الدراسة الحقيقي */
 @font-face{font-family:Ar;src:url(../brand/identity-kit/IBMPlexArabic-Regular.ttf);font-weight:400}
 @font-face{font-family:Ar;src:url(../brand/identity-kit/IBMPlexArabic-SemiBold.ttf);font-weight:600}
 @font-face{font-family:Ar;src:url(../brand/identity-kit/IBMPlexArabic-Bold.ttf);font-weight:700}
 @font-face{font-family:Av;src:url(../brand/identity-kit/avenir-800.ttf)}
 *{margin:0;box-sizing:border-box}html,body{width:1080px;height:1350px;overflow:hidden}
-body{font-family:Ar;background:#F8F5EE;color:#002544;position:relative}
-.tab{position:absolute;top:0;left:80px;width:160px;height:12px;background:#BB6841}
-.h{position:absolute;top:96px;right:80px;left:80px;font-size:66px;font-weight:700;line-height:1.4;color:#292F3B}
-.h em{font-style:normal;color:#002544;position:relative;display:inline-block}
-.h em svg{position:absolute;right:-6px;bottom:-14px;width:calc(100% + 12px);height:26px}
-.pouch{position:absolute;top:330px;right:100px;width:520px;height:600px}
-.coin{position:absolute;top:690px;left:150px;width:150px;height:150px}
-.trail{position:absolute;top:615px;left:290px;width:200px;height:150px}
-.tag{position:absolute;font-size:34px;font-weight:600;color:#002544;background:#F8F5EE;border:3px solid #292F3B;padding:12px 22px;line-height:1.45}
-.tag b{font-weight:700;color:#BB6841;display:block;font-size:30px}
-.t1{top:420px;left:80px;transform:rotate(-3deg)}
-.t2{transform:rotate(3deg)}
-.tp{position:absolute;top:-17px;right:42%;width:84px;height:28px;background:#BB6841;transform:rotate(-4deg)}
-.cover{position:absolute;top:1080px;left:80px;width:150px;height:200px;border:6px solid #002544;transform:rotate(-4deg)}
+body{font-family:Ar;background:#002544;color:#F8F5EE;position:relative}
+.tab{position:absolute;top:0;right:80px;width:160px;height:12px;background:#BB6841}
+.h{position:absolute;top:110px;right:80px;left:80px;font-size:68px;font-weight:700;line-height:1.4}
+.h em{font-style:normal;color:#BB6841}
+.sub{position:absolute;top:340px;right:80px;left:80px;font-size:36px;font-weight:400;line-height:1.6;color:rgba(248,245,238,.78)}
+/* الشريط */
+.bar{position:absolute;top:560px;right:80px;left:80px;height:150px;display:flex;flex-direction:row}
+.res{flex:95;background:#F8F5EE;display:flex;align-items:center;padding-right:44px}
+.res span{font-size:46px;font-weight:700;color:#002544}
+.res small{font-size:30px;font-weight:600;color:#292F3B;margin-right:18px}
+.unr{flex:5;background:#BB6841;outline:4px solid #F8F5EE;outline-offset:6px}
+.lbl{position:absolute;top:732px;left:64px;font-size:34px;font-weight:700;color:#BB6841;text-align:left;line-height:1.4}
+.lbl small{display:block;font-size:30px;font-weight:600;color:#F8F5EE}
+.arrow{position:absolute;top:790px;left:120px;width:380px;height:250px}
+.note{position:absolute;top:915px;left:440px;font-size:38px;font-weight:600;color:#F8F5EE;line-height:1.5;transform:rotate(-2deg)}
+.note u{text-decoration:none;border-bottom:4px solid #BB6841;padding-bottom:2px}
+.cover{position:absolute;top:1070px;right:80px;width:150px;height:200px;border:6px solid #F8F5EE;transform:rotate(3deg)}
 .cover img{width:100%;height:100%;display:block}
-.end{position:absolute;top:1070px;right:80px;left:290px;font-size:38px;font-weight:600;line-height:1.55;border-top:3px solid #002544;padding-top:22px}
-.end em{font-style:normal;color:#BB6841;font-weight:700;font-family:Av}
-.logo{position:absolute;top:44px;right:80px;width:150px;display:none}
-.logo2{position:absolute;bottom:38px;right:80px;width:150px}
+.end{position:absolute;top:1080px;right:280px;left:80px;font-size:38px;font-weight:600;line-height:1.55;border-top:3px solid rgba(248,245,238,.5);padding-top:22px}
+.end em{font-style:normal;color:#BB6841;font-family:Av}
+.logo{position:absolute;bottom:40px;left:80px;width:150px}
 </style></head><body>
 <div class="tab"></div>
-<div class="h">ليس كل ريال في حساب جمعيتك <em>ملكًا لقرارها<svg viewBox="0 0 400 26" preserveAspectRatio="none" fill="none"><path d="M4 16 C110 6 250 22 396 9" stroke="#BB6841" stroke-width="5" stroke-linecap="round"/></svg></em></div>
+<div class="h">ليس كل ريال في حساب جمعيتك <em>ملكًا لقرارها</em></div>
+<div class="sub">التبرع المقيد يبني مشروعًا،<br>وغير المقيد يُبقي المنظمة قائمة.</div>
 
-<svg class="pouch" viewBox="0 0 520 600" fill="none" stroke-linecap="round" stroke-linejoin="round">
- <!-- صرّة كبيرة مرسومة باليد -->
- <path d="M190 150 C150 120 140 70 170 60 C200 52 220 90 260 86 C300 82 320 48 352 58 C380 68 372 122 330 152" fill="#002544" stroke="#292F3B" stroke-width="6"/>
- <path d="M196 168 C90 230 40 330 52 430 C64 530 160 572 262 570 C366 568 462 528 470 420 C478 320 420 226 324 168 Z" fill="#002544" stroke="#292F3B" stroke-width="6"/>
- <!-- الحبل النحاسي المعقود -->
- <path d="M178 160 C230 178 290 178 342 158" stroke="#BB6841" stroke-width="16"/>
- <path d="M262 172 C232 210 206 236 178 262" stroke="#BB6841" stroke-width="10"/>
- <path d="M262 172 C290 214 300 246 298 286" stroke="#BB6841" stroke-width="10"/>
- <circle cx="262" cy="170" r="16" fill="#BB6841"/>
- <!-- خياطة على الصرّة -->
- <path d="M110 420 C200 452 330 452 420 416" stroke="#F8F5EE" stroke-opacity=".55" stroke-width="4" stroke-dasharray="12 10"/>
- <!-- رمز الريال المبسّط: خطوط عملة -->
- <circle cx="262" cy="380" r="62" stroke="#F8F5EE" stroke-opacity=".8" stroke-width="5"/>
- <path d="M236 352 v56 M262 346 v68 M288 352 v56" stroke="#F8F5EE" stroke-opacity=".8" stroke-width="5"/>
- <!-- خيط يصل البطاقة بالحبل -->
- <path d="M178 262 C140 250 100 200 30 140" stroke="#292F3B" stroke-width="3" stroke-dasharray="2 8"/>
+<div class="bar"><div class="res"><span>مقيد</span><small>يبني مشروعًا</small></div><div class="unr"></div></div>
+<div class="lbl">غير مقيد</div>
+<svg class="arrow" viewBox="0 0 380 250" fill="none" stroke="#BB6841" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M310 200 C210 200 90 160 40 50"/>
+ <path d="M40 50 L30 90 M40 50 L74 72"/>
 </svg>
-
-<div class="tag t1"><span class="tp"></span><b>مقيد</b>يبني مشروعًا</div>
-
-<!-- عملة صغيرة طليقة خرجت من الصرّة، بأثر حركة مرسوم -->
-<svg class="trail" viewBox="0 0 200 150" fill="none" stroke-linecap="round"><path d="M190 20 C150 40 120 80 60 110" stroke="#BB6841" stroke-width="4" stroke-dasharray="3 12"/><path d="M60 110 l20 -4 M60 110 l8 -18" stroke="#BB6841" stroke-width="4"/></svg>
-<svg class="coin" viewBox="0 0 150 150" fill="none"><circle cx="75" cy="75" r="58" fill="#BB6841" stroke="#292F3B" stroke-width="5"/><circle cx="75" cy="75" r="40" stroke="#F8F5EE" stroke-width="4"/><path d="M62 56 v38 M75 52 v46 M88 56 v38" stroke="#F8F5EE" stroke-width="4" stroke-linecap="round"/></svg>
-<div class="tag t2" style="top:875px;left:70px"><span class="tp"></span><b>غير مقيد</b>يُبقي المنظمة قائمة</div>
+<div class="note">من هذا <u>الهامش الضيق</u>:<br>الرواتب والتشغيل والتطوير</div>
 
 <div class="cover"><img src="assets-cover16.webp"></div>
-<div class="end"><em>47%</em> من الجمعيات لا تتجاوز التبرعات غير المقيدة فيها <em>5%</em> من إجمالي تبرعاتها.</div>
-<img class="logo2" src="../brand/logo_navy.png">
+<div class="end">لدى <em>47%</em> من الجمعيات لا تتجاوز التبرعات غير المقيدة <em>5%</em> من إجمالي تبرعاتها.</div>
+<img class="logo" src="../brand/logo_white.png">
 </body></html>
