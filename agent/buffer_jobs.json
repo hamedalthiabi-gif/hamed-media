@@ -1,10 +1,5 @@
 {
- "todo": [
-  {
-   "delete": "6b34b97dee76f8b08e5e22b3",
-   "why": "tiktok-2026-12-30-report-2026: حذف شارة الشعار من الفيديو بطلب تغريد"
-  }
- ],
+ "todo": [],
  "done": [
   {
    "draft": "linkedin-2026-11-18-wed12",
@@ -93,6 +88,12 @@
    "why": "tiktok-2026-12-30-report-2026: أوقفته تغريد ٢٩ ديسمبر، قد يُعدَّل الفيديو",
    "result": "DeletePostSuccess",
    "at": "2026-12-29T16:50:14Z"
+  },
+  {
+   "delete": "6b34b97dee76f8b08e5e22b3",
+   "why": "tiktok-2026-12-30-report-2026: حذف شارة الشعار من الفيديو بطلب تغريد",
+   "result": "DeletePostSuccess",
+   "at": "2026-12-30T08:02:43Z"
   }
  ]
 }
