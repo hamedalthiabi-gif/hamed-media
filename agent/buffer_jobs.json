@@ -1,5 +1,10 @@
 {
- "todo": [],
+ "todo": [
+  {
+   "delete": "6b35e0dc2d966fc1e3ff3749",
+   "why": "linkedin-2026-12-31 v3: حذف كلمة «أمس» بطلب تغريد"
+  }
+ ],
  "done": [
   {
    "draft": "linkedin-2026-11-18-wed12",
