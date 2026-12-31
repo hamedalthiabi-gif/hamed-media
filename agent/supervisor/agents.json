@@ -15,7 +15,8 @@
     "trig_018CKcLGJKpzZoCcDBqUoSpB": "الموجز الصباحي العام (Morning brief)، ليس خاصًا بحامد أو بوصلة",
     "trig_01Co25yrmRtaniz2pzsHAYoB": "متابعة دورية عامة كل ٣ ساعات (Heartbeat)، ليست خاصة بحامد أو بوصلة",
     "trig_01P5kag3BW7DPfKAYfiRs1H5": "إرجاع ميزانية تيك توك لجمعية البر (ليس حامد أو بوصلة)",
-    "trig_01LHxLccJRVxFDg8RCxZNVZp": "تقرير حملة «خلك سند» لجمعية البر في تيك توك (ليس حامد أو بوصلة)"
+    "trig_01LHxLccJRVxFDg8RCxZNVZp": "تقرير حملة «خلك سند» لجمعية البر في تيك توك (ليس حامد أو بوصلة)",
+    "trig_01C2NknrLtCKASsH5FE7tvN4": "زيادة ميزانية تيك توك لجمعية البر عند التبرعات (ليس حامد أو بوصلة)"
   },
   "agents": [
     {
@@ -328,6 +329,20 @@
       "check": "نجاح التشغيل",
       "employee": [
         "tech"
+      ]
+    },
+    {
+      "key": "bosla-ux",
+      "name": "وكيل تحليل بوصلة وتجربة المستخدم",
+      "kind": "scheduled",
+      "trigger": "trig_01BKtXpZrjq6c2pj8V2D3Knx",
+      "every": "daily",
+      "max_gap_hours": 26,
+      "instructions": "نص المهمة",
+      "role": "يحلل زيارات boslasa.org يوميًا ويطبّق تحسينًا صغيرًا في تجربة المستخدم ويكتب تقريرًا في مستودع بوصلة",
+      "check": "نجاح التشغيل، تقرير reports/daily/<التاريخ>.md في مستودع بوصلة",
+      "employee": [
+        "bosla-data"
       ]
     }
   ],

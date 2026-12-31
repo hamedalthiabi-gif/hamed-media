@@ -159,7 +159,8 @@
       "mode": "مجدول كل أحد 7:44 ص",
       "card": "agent/company/staff/bosla-data.md",
       "agents": [
-        "bosla-content"
+        "bosla-content",
+        "bosla-ux"
       ],
       "trigger": "trig_013DjJxNsrDr8eczWikuANEA"
     },

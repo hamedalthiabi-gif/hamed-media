@@ -10,5 +10,7 @@
   "missed:whatsapp-2026-12-03-consult-course": "2026-12-03: منشور واتساب تنشره تغريد يدويًا ولا يمر عبر Buffer؛ ليس فائتًا.",
   "missed:whatsapp-2026-12-10-book-get-copy": "2026-12-10: منشور واتساب تنشره تغريد يدويًا ولا يمر عبر Buffer؛ ليس فائتًا.",
   "missed:whatsapp-2026-12-17-launch-today": "2026-12-17: منشور واتساب تنشره تغريد يدويًا ولا يمر عبر Buffer؛ ليس فائتًا.",
-  "tiktok-reused:tiktok-2026-12-22-pro-volunteering, tiktok-2026-12-25-volunteering-value": "2026-12-25: مسودة ٢٢ ديسمبر لم تُعتمد ولم تُنشر، ومسودة ٢٥ ديسمبر بديلها بوصف جديد (مذكور في ملاحظتها)؛ ليس تكرارًا ما لم يُعتمد الاثنان."
+  "tiktok-reused:tiktok-2026-12-22-pro-volunteering, tiktok-2026-12-25-volunteering-value": "2026-12-25: مسودة ٢٢ ديسمبر لم تُعتمد ولم تُنشر، ومسودة ٢٥ ديسمبر بديلها بوصف جديد (مذكور في ملاحظتها)؛ ليس تكرارًا ما لم يُعتمد الاثنان.",
+  "dup-text:linkedin-2026-12-31-ramadan-stations-v3, linkedin-2026-12-31-ramadan-stations-v4": "2026-12-31: نسخة v3 أُلغيت وحُذفت من Buffer بطلب تغريد (buffer_jobs)، وv4 هي المعتمدة؛ ليس تكرارًا.",
+  "source-line:linkedin-2026-12-31-ramadan-stations-v2": "2026-12-31: نسخة v2 أُلغيت وحُذفت من Buffer بطلب تغريد، فلن تُنشر."
 }
