@@ -1,10 +1,5 @@
 {
- "todo": [
-  {
-   "delete": "6b35dfa01ce30ac4b749b5f7",
-   "why": "linkedin-2026-12-31 v2: نص أقصر يوضّح أنه ملخص ورشة المركز، بطلب تغريد"
-  }
- ],
+ "todo": [],
  "done": [
   {
    "draft": "linkedin-2026-11-18-wed12",
@@ -111,6 +106,12 @@
    "why": "linkedin-2026-12-31: نص جديد بطلب تغريد",
    "result": "DeletePostSuccess",
    "at": "2026-12-31T04:50:57Z"
+  },
+  {
+   "delete": "6b35dfa01ce30ac4b749b5f7",
+   "why": "linkedin-2026-12-31 v2: نص أقصر يوضّح أنه ملخص ورشة المركز، بطلب تغريد",
+   "result": "DeletePostSuccess",
+   "at": "2026-12-31T04:57:09Z"
   }
  ]
 }
