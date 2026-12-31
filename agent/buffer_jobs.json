@@ -1,14 +1,5 @@
 {
- "todo": [
-  {
-   "delete": "6b357b6c2d966fc1e3d7eae9",
-   "why": "x-2026-12-31: تنشره تغريد يدويًا بالصور الخمس"
-  },
-  {
-   "delete": "6b357b6bbb0f54f22d86ea9f",
-   "why": "linkedin-2026-12-31: نص جديد بطلب تغريد"
-  }
- ],
+ "todo": [],
  "done": [
   {
    "draft": "linkedin-2026-11-18-wed12",
@@ -103,6 +94,18 @@
    "why": "tiktok-2026-12-30-report-2026: حذف شارة الشعار من الفيديو بطلب تغريد",
    "result": "DeletePostSuccess",
    "at": "2026-12-30T08:02:43Z"
+  },
+  {
+   "delete": "6b357b6c2d966fc1e3d7eae9",
+   "why": "x-2026-12-31: تنشره تغريد يدويًا بالصور الخمس",
+   "result": "DeletePostSuccess",
+   "at": "2026-12-31T04:50:57Z"
+  },
+  {
+   "delete": "6b357b6bbb0f54f22d86ea9f",
+   "why": "linkedin-2026-12-31: نص جديد بطلب تغريد",
+   "result": "DeletePostSuccess",
+   "at": "2026-12-31T04:50:57Z"
   }
  ]
 }
