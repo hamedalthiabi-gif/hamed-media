@@ -344,6 +344,20 @@
       "employee": [
         "bosla-data"
       ]
+    },
+    {
+      "key": "activity-weekly",
+      "name": "راصد الأعمال",
+      "kind": "scheduled",
+      "trigger": "pending",
+      "every": "weekly-thu",
+      "max_gap_hours": 170,
+      "instructions": "agent/company/staff/activity.md",
+      "role": "يرصد من تقويم أ. حامد الدورات والجلسات واللقاءات والملتقيات في سجل سنوي، ويكتب مسودة «مختصر أسبوعنا» كل خميس",
+      "check": "agent/company/activity/<السنة>.json بلا تكرار، مسودة draft فقط، لا أسماء أشخاص أو عملاء في المنشور",
+      "employee": [
+        "activity"
+      ]
     }
   ],
   "retired": {
