@@ -319,7 +319,7 @@
       "name": "راصد الأعمال",
       "dept": "إدارة المشاريع والأعمال",
       "status": "جديد",
-      "mode": "مجدول كل خميس 12:43 م",
+      "mode": "مجدول الخميس والسبت 12:43 م",
       "card": "agent/company/staff/activity.md",
       "agents": [
         "activity-weekly"
